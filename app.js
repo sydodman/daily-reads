@@ -34,19 +34,12 @@
   const MIN_WORDS = 15; // per written answer
   // `reflect` may be one prompt (older weeks: optional) or a list of prompts (each needs a real answer).
   const prompts = (s) => Array.isArray(s.reflect) ? s.reflect : (s.reflect ? [s.reflect] : []);
-  // A prompt is either plain text, or a marked question: { q, marks, points: [{ idea, keys: [[alternatives], …] }], model }.
-  // A point is awarded when every group in `keys` has at least one alternative in the answer.
+  // A prompt is either plain text, or { q, marks, points, model }. Only q and marks are shown; points and
+  // model are the mark scheme used when answers are marked at the end of the week.
   const promptText = (p) => (typeof p === "string" ? p : p.q);
-  const isMarked = (p) => p && typeof p === "object" && Array.isArray(p.points);
-  const minWords = (p) => (isMarked(p) ? Math.max(5, 5 * (p.marks || p.points.length)) : MIN_WORDS);
-  const norm = (t) => " " + String(t || "").toLowerCase().replace(/[‘’]/g, "'").replace(/[^a-z0-9'%.]+/g, " ") + " ";
-  function markAnswer(p, answer) {
-    const t = norm(answer);
-    const has = (phrase) => t.includes(" " + norm(phrase).trim());
-    const hits = p.points.map((pt) => (pt.keys || []).every((group) => group.some(has)));
-    const marks = p.marks || p.points.length;
-    return { got: Math.min(marks, hits.filter(Boolean).length), marks, hits };
-  }
+  const isMarked = (p) => p && typeof p === "object" && p.marks > 0;
+  const marksLabel = (p) => p.marks + (p.marks === 1 ? " mark" : " marks");
+  const minWords = (p) => (isMarked(p) ? Math.max(5, 5 * p.marks) : MIN_WORDS);
   const fmtClock = (sec) => Math.floor(sec / 60) + ":" + String(Math.floor(sec % 60)).padStart(2, "0");
 
   // ---------- content ----------
@@ -248,7 +241,7 @@
     if (!Array.isArray(run.reflections)) run.reflections = ps.map((_, k) => (k === 0 && run.reflection) || "");
     let h = header(s, "In your own words", 0.95);
     h += ps.map((p, k) => '<p class="q">' + (ps.length > 1 ? (k + 1) + ". " : "") + inline(promptText(p)) +
-      (isMarked(p) ? ' <span class="marks">(' + p.marks + (p.marks === 1 ? " mark" : " marks") + ")</span>" : "") +
+      (isMarked(p) ? ' <span class="marks">(' + marksLabel(p) + ")</span>" : "") +
       '</p><textarea data-k="' + k + '" placeholder="' + (isMarked(p) ? "Aim for one clear point per mark…" : "A few sentences is plenty…") + '">' + esc(run.reflections[k] || "") + "</textarea>" +
       (required ? '<p class="small muted" id="wc' + k + '"></p>' : "")).join("");
     h += '<button class="btn" id="fin">Finish ›</button>';
@@ -269,8 +262,7 @@
     }));
     check();
     fin.addEventListener("click", () => {
-      run.written = ps.map((p, k) => (isMarked(p) ? markAnswer(p, run.reflections[k]) : null));
-      const tag = (k) => (run.written[k] ? " [" + run.written[k].got + "/" + run.written[k].marks + "]" : "");
+      const tag = (k) => (isMarked(ps[k]) ? " (" + marksLabel(ps[k]) + ")" : "");
       run.reflection = ps.length > 1 ? ps.map((p, k) => (k + 1) + ". " + promptText(p) + tag(k) + "\n" + (run.reflections[k] || "").trim()).join("\n\n") : (run.reflections[0] || "") + tag(0);
       finish(s);
     });
@@ -286,31 +278,10 @@
       awayCount: run.awayCount || 0, score, total: s.questions.length, reflection: run.reflection || "",
       answers: run.answers.map((a, i) => ({ n: i + 1, tag: a.tag, chosen: "ABCD"[a.chosen], correct: "ABCD"[a.correct], ok: a.ok, question: s.questions[i].q }))
     };
-    result.written = run.written || [];
-    result.texts = run.reflections || [];
-    const done = store.get("done", {}); done[s.id] = { score, total: result.total, activeSec: result.activeSec, answers: run.answers, written: result.written, texts: result.texts }; store.set("done", done);
+    const done = store.get("done", {}); done[s.id] = { score, total: result.total, activeSec: result.activeSec, answers: run.answers }; store.set("done", done);
     store.del("inprogress"); run = null;
     queue(result);
     renderResult(s, result);
-  }
-
-  function writtenFeedback(s, r) {
-    const ps = prompts(s), w = r.written || [];
-    const marked = ps.map((p, k) => [p, w[k], k]).filter(([p, m]) => isMarked(p) && m);
-    if (!marked.length) return "";
-    const got = marked.reduce((a, [, m]) => a + m.got, 0), of = marked.reduce((a, [, m]) => a + m.marks, 0);
-    return "<h2>Your written answers: " + got + "/" + of + "</h2>" + marked.map(([p, m, k]) =>
-      '<div class="card"><p style="margin-top:0"><strong>' + inline(p.q) + '</strong> <span class="marks">' + m.got + "/" + m.marks + "</span></p>" +
-      ((r.texts || [])[k] ? '<p class="small muted yours">' + esc(r.texts[k]) + "</p>" : "") +
-      (m.marks < p.points.length ? '<p class="small muted" style="margin-bottom:0">Mark scheme: any ' + m.marks + " of these " + p.points.length + " points.</p>" : "") +
-      // Once full marks are reached, unused points are extras, not mistakes.
-      '<ul class="points">' + p.points.map((pt, i) => {
-        const cls = m.hits[i] ? "hit" : (m.got >= m.marks ? "extra" : "miss");
-        return '<li class="' + cls + '">' + ({ hit: "✓ ", miss: "✗ ", extra: "+ " })[cls] + inline(pt.idea) + "</li>";
-      }).join("") + "</ul>" +
-      (p.model ? '<p class="small"><strong>Model answer:</strong> ' + inline(p.model) + "</p>" : "") +
-      '<p class="small muted" style="margin-bottom:0">Marked automatically by looking for key words. If you made a point in different words, compare with the model answer.</p></div>'
-    ).join("");
   }
 
   function renderResult(s, r) {
@@ -326,14 +297,13 @@
         return '<div class="card"><p style="margin-top:0"><strong>' + inline(q.q) + "</strong></p><p class=\"small\">Answer: " + inline(q.options[q.answer]) + '</p><p class="small muted" style="margin-bottom:0">' + inline(q.explain || "") + "</p></div>";
       }).join("");
     }
-    h += writtenFeedback(s, r);
     h += '<button class="btn secondary" id="reread">Re-read the article</button><button class="btn" id="home2">Done</button>';
     app.innerHTML = h;
     document.getElementById("home").onclick = document.getElementById("home2").onclick = renderHome;
     document.getElementById("reread").onclick = () => renderArticleOnly(s);
   }
   function renderReview(s, d) {
-    const r = { score: d.score, total: d.total, activeSec: d.activeSec, answers: (d.answers || []).map((a, i) => ({ n: i + 1, ok: a.ok })), written: d.written, texts: d.texts };
+    const r = { score: d.score, total: d.total, activeSec: d.activeSec, answers: (d.answers || []).map((a, i) => ({ n: i + 1, ok: a.ok })) };
     renderResult(s, r);
   }
   function renderArticleOnly(s) {
