@@ -54,4 +54,10 @@ textarea{width:100%;min-height:120px;font:inherit;padding:12px;border-radius:12p
 .dots{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .dots span{width:14px;height:14px;border-radius:50%;background:var(--line)}
 .dots span.done{background:var(--good)}
+.marks{font-weight:600;font-size:.85rem;color:var(--accent);white-space:nowrap}
+.points{list-style:none;padding:0;margin:8px 0}
+.points li{padding:6px 10px;border-radius:8px;margin:4px 0;font-size:.95rem}
+.points li.hit{background:var(--good-bg);color:var(--good)} .points li.miss{background:var(--bad-bg);color:var(--bad)}
+.points li.extra{background:var(--line);color:var(--muted)}
+.yours{white-space:pre-wrap;border-left:3px solid var(--line);padding-left:10px}
 .timer{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}

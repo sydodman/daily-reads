@@ -1,1901 +1,256 @@
 {
-  "week": "2026-11-09",
-  "title": "Week 1 — Cells, Evolution & Brazil",
+  "week": "2026-11-16",
+  "title": "Week 2 — Science test revision",
   "days": [
     {
-      "date": "2026-11-09",
+      "date": "2026-11-15",
       "sessions": [
         {
-          "id": "2026-11-09-am",
-          "slot": "Morning",
+          "id": "2026-11-15-rev1",
+          "slot": "Revision 1",
           "subject": "Science",
-          "topic": "Mitosis: how one cell becomes two",
+          "topic": "Test revision: inheritance, twins and variation",
           "minutes": 20,
           "read": {
-            "title": "Mitosis: the copying machine inside you",
-            "intro": "Every second, millions of your cells are splitting in two. Here's how — and why it has to be done perfectly.",
+            "title": "Inheritance: why you look like your parents (but not exactly)",
+            "intro": "Revision for Monday's test. Exam questions on this topic are about explaining — so pay attention to the key words in bold.",
             "body": [
-              "You started life as a single cell, smaller than the full stop at the end of this sentence. Today your body is made of around 30 trillion cells. Every one of them came from that first cell, by a process of splitting in two, again and again and again. The type of cell division that builds and repairs your body is called **mitosis**, and it is happening inside you right now, millions of times a second.",
-              "## Why do cells need to divide?",
-              "There are three main reasons your body needs mitosis.",
-              "The first is **growth**. A baby does not grow by making its cells bigger. Cells have a size limit, because a cell that is too big cannot move food and oxygen in and waste out quickly enough. Instead, a growing body makes *more* cells. When you grow taller, it is because cells near the ends of your bones are dividing.",
-              "The second is **repair**. When you graze your knee, the cells around the wound divide to fill the gap. Within a week or two, new skin has replaced the damaged area. If you break a bone, mitosis builds new bone tissue to knit the pieces together.",
-              "The third is **replacement**. Many of your cells are worn out and replaced constantly. You lose tens of thousands of dead skin cells every minute; much of the dust in your house is actually old skin. The cells lining your stomach are replaced every few days, because stomach acid is so harsh. Your body makes millions of new blood cells every second, from special cells in your bone marrow that keep dividing.",
-              "Single-celled organisms, such as amoebas, use cell division in a different way: when an amoeba divides, it makes two complete new organisms. This is a kind of **asexual reproduction** — reproduction with only one parent.",
-              "## The instructions inside the nucleus",
-              "To understand mitosis, you need to know what is inside the **nucleus**, the control centre of the cell. The nucleus contains long threads called **chromosomes**. Each chromosome is made of a chemical called **DNA**, and along it are thousands of **genes**: sections of DNA that carry the instructions for making the body work, from your eye colour to the enzymes that digest your lunch.",
-              "Human body cells contain **46 chromosomes**, arranged in **23 pairs**. One chromosome in each pair came from your mother and one from your father. Every body cell — a skin cell, a muscle cell, a cell in your liver — has a full copy of these 46 chromosomes. This is crucial: if a new cell got the wrong number of chromosomes, it would have the wrong instructions, and it might not work properly or might die.",
-              "## The steps of mitosis",
-              "Mitosis has one job: to turn one cell into **two identical cells**, each with a complete set of 46 chromosomes. It happens in a set order.",
-              "**1. Copying.** Before the cell divides, it makes an exact copy of every chromosome. Each chromosome now consists of two identical strands joined in the middle, which gives chromosomes their famous X shape under a microscope. At this point, the cell is also growing and making more of the other parts it needs, such as mitochondria.",
-              "**2. Lining up.** The membrane around the nucleus breaks down, and the copied chromosomes line up across the middle of the cell.",
-              "**3. Pulling apart.** Tiny fibres attach to each chromosome and pull the two copies apart, so that one copy of every chromosome moves to each end of the cell.",
-              "**4. Two new nuclei.** A new membrane forms around each set of chromosomes, making two nuclei.",
-              "**5. Splitting.** Finally, the cytoplasm and cell membrane divide, pinching the cell in two. In plant cells, which have a rigid cell wall, a new wall forms down the middle instead.",
-              "The result is two **daughter cells**. Each has 46 chromosomes, and each is **genetically identical** to the original cell and to each other. Scientists call the whole repeating pattern of growing, copying and dividing the **cell cycle**.",
-              "## Seeing it for yourself",
-              "You can watch mitosis in a school laboratory using the tip of an onion root. Plants grow at the tips of their roots and shoots, where cells divide rapidly, so if you squash a root tip, stain it and look under a microscope, you can spot cells caught at different stages: some with chromosomes lined up in the middle, others being pulled apart. It is a little like looking at a photograph of a busy street and seeing people frozen mid-step.",
-              "## When mitosis goes wrong",
-              "Normally, mitosis is tightly controlled. Cells divide only when the body needs them to, and stop when the job is done. Sometimes, though, a cell's DNA becomes damaged — for example by ultraviolet light from the sun or by chemicals in cigarette smoke — and the cell starts dividing out of control. The growing lump of cells is called a **tumour**, and when it can invade other parts of the body, it is **cancer**. Many cancer treatments work by attacking cells that are dividing quickly, which is why they can also cause side effects such as hair loss: hair cells divide quickly too.",
-              "## The big picture",
-              "Mitosis is how one cell becomes a whole person, and how that person heals, grows and stays alive. It produces cells that are identical copies, which is exactly what the body needs for growth and repair. But identical copies are not always what living things need. In the next science session, you will meet **meiosis**, a different type of cell division that makes cells which are deliberately *not* identical — and discover why that makes every person unique."
+              "Look at a family photo. A daughter might have her father's brown hair and her mother's blue eyes. Her brother might have curly hair like their grandmother. Characteristics passed from parents to children are called **inherited characteristics**, and exam questions love asking you to explain exactly how that happens. The good news is that the explanation always uses the same handful of key words. Learn them, and you can pick up marks on almost any inheritance question.",
+              "## Where genetic information is kept",
+              "Start from the biggest structure and work down. Inside almost every cell is a **nucleus**. Inside the nucleus are **chromosomes**: 46 of them in a human body cell, arranged in 23 pairs. Each chromosome is a long molecule of **DNA**. Along the DNA are sections called **genes**, and each gene carries the instructions for a characteristic, such as eye colour.",
+              "A useful way to remember the order: nucleus → chromosome → DNA → gene. It's like a library (nucleus) containing books (chromosomes) written in a language (DNA), with each recipe in the book being a gene.",
+              "## How it gets from parents to a child",
+              "This is the explanation examiners are looking for, so learn it almost word for word.",
+              "Genetic information is carried in **genes**, on the chromosomes in the **nucleus** of the **sperm** cell and the **egg** cell. Sperm and egg cells are made by meiosis, so each one carries only **half** the normal number of chromosomes: 23 instead of 46. At **fertilisation**, the nucleus of the sperm **joins** with the nucleus of the egg. The fertilised egg now has a full set of 46 chromosomes — **half from the mother and half from the father**. It then divides again and again by mitosis, so every cell in the baby's body gets a copy of those same genes.",
+              "Notice how many key words are in that paragraph: genes, chromosomes, nucleus, sperm, egg, half, fertilisation, join. In a two-mark question, a typical mark scheme gives one mark for saying the information is in the sperm and egg (or in genes or chromosomes), and one mark for saying they join at fertilisation.",
+              "## Why children have characteristics of both parents",
+              "Because half of a child's genes come from the mother and half from the father, the child inherits instructions from both of them. That is why a girl can have her father's brown hair *and* her mother's blue eyes. For each characteristic, she has genes from both parents, and the mixture decides what she looks like.",
+              "Brothers and sisters are not identical because every sperm and every egg carries a **different mixture** of the parent's genes, thanks to the shuffling in meiosis. So each child gets a different combination.",
+              "## Identical twins",
+              "Identical twins are the big exception. They come from **one fertilised egg** which splits into two, and each half grows into a baby. Because they started as the same cell, they have **exactly the same genes**. That is the answer to the classic one-mark question: 'Why do identical twins have identical inherited characteristics?' — *because they have the same genes, as they developed from the same fertilised egg*.",
+              "Non-identical twins come from two different eggs fertilised by two different sperm. They are no more alike than any other brothers and sisters, and they can even be a boy and a girl.",
+              "## Nature and nurture: two causes of variation",
+              "Differences between people are called **variation**, and they have two causes.",
+              "**Inherited variation** is caused by genes. Examples include natural eye colour, natural hair colour, blood group and whether your earlobes are attached.",
+              "**Environmental variation** is caused by your surroundings and the way you live: your diet, exercise, the climate you live in, accidents and so on. Examples include scars, tattoos, dyed hair, the language you speak and how many languages you know.",
+              "Many characteristics are affected by **both**. Your genes affect how tall you could grow, but so does your diet as a child. Your genes give you a natural skin colour, but sunlight makes your skin produce more of a dark pigment, so you **tan**. Your genes affect your build, but your **weight** depends a lot on what you **eat** and how much **exercise** you do.",
+              "## Twin studies",
+              "Identical twins are perfect for working out whether a characteristic is inherited or environmental, because their genes are the same. **Any difference between identical twins must be caused by the environment.**",
+              "Imagine identical twins, Amy and Beth. Amy moves abroad to work outdoors in a hot, sunny country, while Beth works in an office in Manchester. Years later, their eye colour is still exactly the same, because eye colour is controlled **only by genes**, and the environment can't change it. But Amy's skin is darker, because she spends much more time in the **sun**, which makes her skin tan. And their weights are different, because they have different **diets** and do different amounts of **exercise**. Same genes, different environments.",
+              "## Continuous and discontinuous variation",
+              "Scientists also sort variation by the kind of data it gives. **Discontinuous** variation falls into separate groups, with nothing in between: blood group (A, B, AB or O), or attached and unattached earlobes. You show it on a **bar chart**. **Continuous** variation can take any value within a range: height, weight, arm span. You show it on a **histogram** or line graph. Characteristics affected by the environment are usually continuous.",
+              "## Exam technique: count the marks",
+              "Every written question in a science test shows the number of marks. **One mark usually means one clear point.** For a two-mark question, make two separate points. For a three-mark 'explain' question, give three linked points, using the key words. The written questions in this app now work the same way, so use them as practice for Monday."
             ],
             "keywords": [
-              {
-                "term": "Mitosis",
-                "def": "Cell division that makes two genetically identical cells, used for growth, repair and replacement."
-              },
-              {
-                "term": "Chromosome",
-                "def": "A long thread of DNA found in the nucleus, carrying many genes. Human body cells have 46."
-              },
-              {
-                "term": "Gene",
-                "def": "A section of DNA that carries the instructions for one characteristic or protein."
-              },
-              {
-                "term": "Daughter cells",
-                "def": "The new cells produced when a cell divides."
-              },
-              {
-                "term": "Cell cycle",
-                "def": "The repeating pattern of a cell growing, copying its chromosomes and dividing."
-              },
-              {
-                "term": "Tumour",
-                "def": "A lump of cells formed when cell division gets out of control."
-              }
+              { "term": "Gene", "def": "A section of DNA on a chromosome that carries the instructions for a characteristic." },
+              { "term": "Fertilisation", "def": "When the nucleus of a sperm joins with the nucleus of an egg." },
+              { "term": "Inherited variation", "def": "Differences caused by genes, e.g. natural eye colour or blood group." },
+              { "term": "Environmental variation", "def": "Differences caused by surroundings or lifestyle, e.g. scars, tanning, weight from diet." },
+              { "term": "Identical twins", "def": "Twins from one fertilised egg that split in two, so they have the same genes." },
+              { "term": "Continuous / discontinuous", "def": "Variation with any value in a range (height) / variation in separate groups (blood group)." }
             ]
           },
           "questions": [
-            {
-              "q": "What is the main purpose of mitosis in the human body?",
-              "options": [
-                "To make sex cells such as sperm and eggs",
-                "To digest food",
-                "To make new cells for growth, repair and replacement",
-                "To make cells bigger"
-              ],
-              "answer": 2,
-              "tag": "Mitosis",
-              "explain": "Mitosis makes identical new cells so the body can grow, heal and replace worn-out cells. Sex cells are made by a different process, meiosis, which you'll meet next session."
-            },
-            {
-              "q": "How many chromosomes are in a normal human body cell?",
-              "options": [
-                "46",
-                "23",
-                "92",
-                "12"
-              ],
-              "answer": 0,
-              "tag": "Chromosomes and DNA",
-              "explain": "Human body cells have 46 chromosomes, arranged in 23 pairs — one of each pair from each parent."
-            },
-            {
-              "q": "What are chromosomes made of?",
-              "options": [
-                "Protein and fat",
-                "Cytoplasm",
-                "Cell membrane",
-                "DNA"
-              ],
-              "answer": 3,
-              "tag": "Chromosomes and DNA",
-              "explain": "Chromosomes are long threads of DNA. Sections of the DNA called genes carry instructions for the body."
-            },
-            {
-              "q": "What happens first, before a cell divides by mitosis?",
-              "options": [
-                "The cell splits in two",
-                "Each chromosome is copied",
-                "The nucleus disappears for ever",
-                "The cell loses half its chromosomes"
-              ],
-              "answer": 1,
-              "tag": "Mitosis",
-              "explain": "The cell copies every chromosome first, so that there is a full set for each of the two new cells. That copying is why chromosomes look X-shaped just before division."
-            },
-            {
-              "q": "A skin cell with 46 chromosomes divides by mitosis. How many chromosomes does each daughter cell have?",
-              "options": [
-                "23",
-                "46",
-                "92",
-                "It varies"
-              ],
-              "answer": 1,
-              "tag": "Mitosis",
-              "explain": "Mitosis makes identical copies, so each new cell has the full 46. A common mistake is to think the chromosomes are shared out in half — but they were copied first, so each cell gets a complete set."
-            },
-            {
-              "q": "Why can't a growing body just make its existing cells bigger?",
-              "options": [
-                "Cells are not allowed to change size",
-                "Bigger cells would have too many chromosomes",
-                "Bigger cells would be too heavy",
-                "A very big cell can't move food and oxygen in and waste out quickly enough"
-              ],
-              "answer": 3,
-              "tag": "Mitosis",
-              "explain": "Substances have to travel across the cell membrane and through the cell. In a cell that is too big, this takes too long, so the body grows by making more cells instead."
-            },
-            {
-              "q": "Why do scientists look at onion root tips to see mitosis?",
-              "options": [
-                "Root tips grow quickly, so many cells there are dividing",
-                "Onion cells have no nucleus",
-                "Onions don't have chromosomes",
-                "Root tips contain sex cells"
-              ],
-              "answer": 0,
-              "tag": "Mitosis",
-              "explain": "Plants grow at the tips of roots and shoots, so lots of cells there are in the middle of dividing — ideal for spotting the different stages."
-            },
-            {
-              "q": "What is a tumour?",
-              "options": [
-                "A cell that has stopped dividing",
-                "A type of chromosome",
-                "A lump of cells formed when cell division gets out of control",
-                "A plant cell wall"
-              ],
-              "answer": 2,
-              "tag": "Mitosis",
-              "explain": "If a cell's DNA is damaged, it may divide uncontrollably. The resulting lump is a tumour; if it spreads into other tissues, it is cancer."
-            },
-            {
-              "q": "One cell divides by mitosis, then each new cell divides again, and so on. How many cells will there be after 5 rounds of division?",
-              "options": [
-                "10",
-                "32",
-                "25",
-                "16"
-              ],
-              "answer": 1,
-              "tag": "Data skills",
-              "explain": "The number doubles each time: 1 → 2 → 4 → 8 → 16 → 32. That's 2 × 2 × 2 × 2 × 2 = 32. Doubling is why cell numbers can grow so quickly."
-            },
-            {
-              "q": "Recap from last week: why are saucepans made of metal?",
-              "options": [
-                "Metals are good conductors of heat",
-                "Metals are good conductors of electricity",
-                "Metals are brittle",
-                "Metals have low melting points"
-              ],
-              "answer": 0,
-              "tag": "Metals and non-metals",
-              "explain": "A saucepan needs to carry heat from the hob to the food, so it's about conducting heat (thermal conduction). Metals also conduct electricity — but that's why we use them in wires, not pans. The handle is a non-metal because non-metals are poor conductors of heat."
-            }
+            { "q": "Where in a cell is genetic information stored?", "options": ["In the cell membrane", "In the cytoplasm", "In the nucleus", "In the cell wall"], "answer": 2, "tag": "Inheritance", "explain": "Genes are on chromosomes, which are found in the nucleus — the cell's control centre." },
+            { "q": "Which list goes in order from largest to smallest?", "options": ["Nucleus → chromosome → gene", "Gene → chromosome → nucleus", "Chromosome → nucleus → gene", "Gene → nucleus → chromosome"], "answer": 0, "tag": "Inheritance", "explain": "The nucleus contains chromosomes, and each chromosome carries many genes. Library → book → recipe." },
+            { "q": "Which sentence best describes how genetic information is passed from parents to a child?", "options": ["The baby's blood mixes with the mother's blood", "Genes are carried in the sperm and egg, which join at fertilisation", "The child copies its parents while growing up", "Genes are passed on through breast milk"], "answer": 1, "tag": "Inheritance", "explain": "This is the two-mark answer: the information is in genes in the sperm and egg (1 mark), and they join at fertilisation (1 mark)." },
+            { "q": "What fraction of a child's genes come from its mother?", "options": ["All of them", "A quarter", "Three-quarters", "Half"], "answer": 3, "tag": "Inheritance", "explain": "The egg carries 23 chromosomes and the sperm 23, so half of the child's genes come from each parent." },
+            { "q": "Why do identical twins have identical inherited characteristics?", "options": ["They live in the same house", "They eat the same food", "They developed from the same fertilised egg, so they have the same genes", "They were born on the same day"], "answer": 2, "tag": "Variation", "explain": "One fertilised egg split into two, so both babies have exactly the same genes. Living together or eating the same food are environmental, not inherited." },
+            { "q": "Which characteristic is caused only by the environment?", "options": ["A scar", "Natural eye colour", "Blood group", "Natural hair colour"], "answer": 0, "tag": "Variation", "explain": "A scar is caused by an injury — nothing to do with your genes. The other three are inherited." },
+            { "q": "Which characteristic is affected by both genes and the environment?", "options": ["Blood group", "Weight", "Natural eye colour", "Having attached earlobes"], "answer": 1, "tag": "Variation", "explain": "Genes affect your build, but diet and exercise have a big effect on weight. The others are controlled by genes alone." },
+            { "q": "Identical twins have different skin colours after one of them works outdoors in a hot country for years. What is the best explanation?", "options": ["Their genes have changed", "They were never really identical", "Skin colour is controlled only by genes", "Sunlight made one twin's skin tan, which is environmental variation"], "answer": 3, "tag": "Variation", "explain": "Identical twins have the same genes, so any difference must come from the environment. Sunlight makes skin produce more dark pigment, so the outdoor twin is tanned." },
+            { "q": "Which of these is an example of continuous variation?", "options": ["Blood group", "Height", "Attached or unattached earlobes", "Eye colour group (blue, green or brown)"], "answer": 1, "tag": "Variation", "explain": "Height can be any value within a range, so it is continuous. The others fall into separate groups, so they are discontinuous." },
+            { "q": "In a class of 30 pupils, 6 have blue eyes. What percentage is that?", "options": ["6%", "30%", "20%", "18%"], "answer": 2, "tag": "Data skills", "explain": "6 out of 30 = 6 ÷ 30 = 0.2 = 20%. Quick check: 10% of 30 is 3, so 6 is 20%." }
           ],
           "reflect": [
-            "Explain why your body needs mitosis. Give two different examples of it happening.",
-            "A friend says: 'When a cell divides by mitosis, each new cell gets half the chromosomes.' Explain what's wrong with this."
+            {
+              "q": "Describe how genetic information is passed on from parents to their child.",
+              "marks": 2,
+              "points": [
+                { "idea": "Genetic information (genes / chromosomes / DNA) is carried in the sperm and the egg", "keys": [["sperm", "egg", "gamete", "sex cell"], ["gene", "chromosome", "dna", "genetic"]] },
+                { "idea": "The sperm and egg join at fertilisation", "keys": [["fertilis", "fertiliz", "join", "fuse", "combine", "meet"]] },
+                { "idea": "The child gets half its genes from each parent", "keys": [["half", "23", "50%", "each parent"]] }
+              ],
+              "model": "Genetic information is carried in genes on the chromosomes in the nucleus of the **sperm** and the **egg**. At **fertilisation** the sperm and egg **join**, so the child gets **half** its genes from each parent."
+            },
+            {
+              "q": "Identical twins Amy and Beth have the same eye colour. Amy works outdoors in a hot, sunny country and Beth works in an office in England. Amy now has darker skin and weighs less. Explain why their eye colour is the same, but their skin colour and weight are different.",
+              "marks": 3,
+              "points": [
+                { "idea": "They have the same genes, because they came from the same fertilised egg", "keys": [["same gene", "identical gene", "same dna", "same genetic", "same chromosome", "same egg", "one egg", "same fertilised", "identical twin"]] },
+                { "idea": "Eye colour is controlled only by genes, so the environment can't change it", "keys": [["eye"], ["only", "just", "inherit", "not affected", "isn't affected", "can't change", "cannot change", "can't be changed", "doesn't change"]] },
+                { "idea": "Skin colour is affected by the environment: the sun makes Amy's skin tan", "keys": [["sun", "uv", "tan", "heat", "hot"]] },
+                { "idea": "Weight is affected by the environment: diet and exercise", "keys": [["diet", "food", "eat", "exercise", "active", "lifestyle", "activit", "work"]] }
+              ],
+              "model": "Amy and Beth are identical twins, so they have the **same genes**. Eye colour is controlled **only by genes**, so it is the same. Skin colour and weight are also affected by the **environment**: Amy's skin is darker because the **sun** has made it tan, and their weights differ because of different **diets** and amounts of **exercise**."
+            }
           ]
         },
         {
-          "id": "2026-11-09-pm",
-          "slot": "Afternoon",
-          "subject": "Geography",
-          "topic": "Brazil: a country of contrasts",
+          "id": "2026-11-15-rev2",
+          "slot": "Revision 2",
+          "subject": "Science",
+          "topic": "Test revision: selective breeding",
           "minutes": 20,
           "read": {
-            "title": "Brazil: one country, many worlds",
-            "intro": "Rainforest and skyscrapers, great wealth and deep poverty: meet the giant of South America.",
+            "title": "Selective breeding: when humans do the choosing",
+            "intro": "Revision for Monday's test. Learn the three steps — they come up again and again.",
             "body": [
-              "Brazil is enormous. It covers almost half of South America and is the fifth-largest country in the world by area — big enough to fit the UK inside it about 35 times. More than 200 million people live there, making it one of the most populated countries on Earth. It has the largest part of the Amazon rainforest, some of the world's biggest cities, and one of the largest economies in the world. Yet it also has some of the sharpest differences between rich and poor you will find anywhere. Geographers often describe it as a **country of contrasts**.",
-              "## A short history",
-              "Before Europeans arrived, Brazil was home to millions of **indigenous** people, living in hundreds of different groups. In 1500, Portuguese explorers landed on the coast and claimed the land for Portugal. That is why Brazilians speak **Portuguese**, not Spanish like most of their neighbours. The Portuguese set up huge sugar plantations along the north-east coast and forced around 4 to 5 million enslaved Africans across the Atlantic to work on them — more than any other country in the Americas. Brazil was also the last country in the Americas to abolish slavery, in 1888. Brazil became independent in 1822. Today its population is one of the most diverse in the world, with indigenous, European, African and Asian roots.",
-              "## Five regions, five different worlds",
-              "Brazil is usually divided into five regions, and they could hardly be more different.",
-              "The **North** is mostly covered by the **Amazon rainforest**. It is the largest region but has the fewest people, many of them living along the rivers. The Amazon River carries more water than any other river on Earth.",
-              "The **Northeast** was the first area the Portuguese settled. Its coast has beautiful beaches and historic cities such as Salvador, but inland is the **sertão**, a hot, dry area that suffers long droughts. The Northeast is the poorest region, and for decades millions of people have left it to look for work in the cities further south.",
-              "The **Southeast** is Brazil's economic heart. It contains **São Paulo**, the largest city in South America, with over 20 million people in its wider area, and **Rio de Janeiro**, famous for its beaches, its carnival and its favelas. Most of Brazil's factories, banks and big companies are here, and average incomes are more than double those in the Northeast.",
-              "The **South** is cooler, with a climate closer to Europe's. Many people here are descended from Italian and German immigrants, and the region is known for its farms and well-paid industries.",
-              "The **Centre-West** is a vast area of tropical grassland called the **cerrado**, which has been turned into huge farms growing soya beans and raising cattle. It is also home to **Brasília**, the capital. Brasília was built from scratch in the 1950s and opened in 1960 to encourage people and businesses to move inland, away from the crowded coast. From the air, its central plan looks like an aeroplane.",
-              "## How developed is Brazil?",
-              "Brazil is a **newly emerging economy** (NEE). It is not as wealthy as high-income countries like the UK, but its economy has grown quickly and it is far richer than low-income countries.",
-              "Look at the indicators. Brazil's **GNI per capita** is around $9,000 a year, compared with around $49,000 in the UK and only a few hundred dollars in the poorest countries. Life expectancy is about 76 years, only a few years less than in the UK. Its HDI is just under 0.8, which the United Nations counts as 'high' human development.",
-              "Brazil's economy is varied. It is the world's largest producer of **coffee** and the largest exporter of **soya beans**. It exports huge amounts of iron ore, oil, beef, sugar and orange juice. But it also makes cars and aircraft: Embraer, a Brazilian company, is one of the world's biggest makers of passenger jets.",
-              "## A deeply unequal country",
-              "The figures above are national averages, and as you learned last week, averages can hide a lot. Brazil is one of the most **unequal** countries in the world. The richest tenth of the population receives around 40% of all the income, while millions of people live in poverty. In cities like Rio and São Paulo, luxury apartment blocks with swimming pools can stand within sight of crowded informal settlements called **favelas**, where homes may lack proper sewers or safe electricity.",
-              "Inequality also follows the regions. A child born in the Southeast is likely to have better schools, healthcare and job chances than a child born in the rural Northeast. Indigenous peoples, and many Black Brazilians, still face discrimination and poverty.",
-              "## Fighting poverty",
-              "Brazil has tried hard to close these gaps. In 2003 the government launched **Bolsa Família**, which gives poor families a small monthly payment — on condition that their children go to school and get vaccinated. It is one of the largest programmes of its kind in the world. Supporters say it has helped lift millions of people out of extreme poverty and kept children in education, though critics argue it does not tackle the deeper causes of poverty, such as low wages and poor housing.",
-              "## Why Brazil matters",
-              "Brazil shows that development is not a simple ladder that every country climbs in the same way. It is a country where world-class companies and some of the most advanced farming on Earth exist alongside favelas and drought-hit villages. Over the next sessions you will zoom in on two of its most famous places: the city of **Rio de Janeiro**, and the **Amazon rainforest**."
+              "Ten thousand years ago, the ancestor of maize (corn) was a scrappy wild grass called teosinte, with a tiny 'cob' of a dozen or so hard seeds. Today, an ear of sweetcorn can have hundreds of fat, juicy kernels. Wild cabbage, a straggly plant from the coasts of Europe, has been turned into cabbages, broccoli, cauliflower, kale and Brussels sprouts. And every breed of dog, from a Chihuahua to a Great Dane, is descended from wolves. None of this happened by accident. It happened through **selective breeding**.",
+              "## What is selective breeding?",
+              "Selective breeding (also called **artificial selection**) is when **humans choose** which plants or animals breed together, so that the offspring have the characteristics people want. Farmers have done it for thousands of years, long before anyone knew what a gene was. They simply noticed that offspring tend to resemble their parents. So if you only let your best plants or animals breed, the next generation will be a bit better — and if you keep doing it, the improvements build up.",
+              "## The three steps",
+              "This is the part that exam questions ask about most. There are three steps.",
+              "**Step 1: choose the parents.** Select parent plants or animals that have the characteristic you want. If you want cows that produce lots of milk, choose the cows that give the most milk and a bull whose mother gave lots of milk.",
+              "**Step 2: breed them and select the best offspring.** Breed the chosen parents together. Then look at the offspring and **select** the ones that show the wanted characteristic most strongly.",
+              "**Step 3: repeat over many generations.** Breed those best offspring together, then choose the best of *their* offspring, and so on, for many **generations**. Eventually, all the offspring reliably have the characteristic. Breeders say the variety now 'breeds true'.",
+              "## Combining two characteristics",
+              "Often a breeder wants to combine the good points of two different varieties. Imagine a wheat breeder with two varieties. Variety P has **short stalks** but produces only a little grain. Variety Q produces **lots of grain** but has long stalks. The breeder wants a variety with short stalks *and* lots of grain.",
+              "The steps are the same. First, **cross** (breed) variety P with variety Q. Some of the offspring will, by chance, have inherited both short stalks and high grain. Second, **select** only those offspring with both characteristics. Third, breed them together and keep selecting the ones with both characteristics, over many generations, until all the offspring have short stalks and high grain every time.",
+              "A common mistake is to cross two varieties that *both* lack one of the wanted characteristics. If neither parent variety has short stalks, the offspring can't inherit short stalks. At least one parent must have each characteristic you want.",
+              "## Why short stalks? A lesson in glucose",
+              "In the 1950s and 1960s, scientists bred new varieties of wheat and rice with much shorter stalks. These 'dwarf' varieties helped to more than double crop harvests in countries such as India and Mexico, a change called the **Green Revolution**. Why did shorter stalks help?",
+              "Plants make **glucose** by photosynthesis. The glucose has several jobs: it provides energy (through respiration) for growth, it is used to make **cellulose** for cell walls, and it is turned into **starch**, which is stored in the grain. A plant only makes so much glucose. If it puts lots of glucose into growing a long stalk, with all the cell walls that needs, there is less left over to store as starch in the grain. A plant with a short stalk uses **less glucose** on the stalk, so **more glucose can be turned into starch and stored in the grain**. Short stalks have another advantage: tall plants heavy with grain tend to fall over in wind and rain, and grain that lies on wet ground can rot.",
+              "## Reading the data",
+              "Exam questions often give you a table. Here is one (with made-up figures). Old wheat variety: average stalk length 140 cm; grain produced 0.4 kg per square metre. Modern wheat variety: average stalk length 80 cm; grain produced 0.7 kg per square metre.",
+              "You can say the modern variety's stalk is 60 cm shorter (140 − 80), and that it produces 0.3 kg more grain per square metre (0.7 − 0.4). As a **percentage increase**, that's 0.3 ÷ 0.4 × 100 = 75% more grain. Always quote numbers from the table, with units, when you describe data.",
+              "## What else do farmers breed for?",
+              "If an exam asks for **one other characteristic** farmers might want, think about what increases the amount of food produced: **resistance to disease**, **resistance to pests**, **drought resistance** (surviving with little water), **faster growth**, **more grains per ear**, or **bigger fruit**. For animals: more milk, more meat, more eggs, a gentle temperament, or resistance to disease.",
+              "## Selective breeding vs natural selection",
+              "These two ideas are closely related. In both, individuals with certain characteristics breed and pass them on, so the population changes over generations. The difference is **who does the choosing**. In natural selection, the environment does it: the individuals best suited to their surroundings survive and breed. In selective breeding, **humans** do it, choosing the characteristics that are useful to *us*, not necessarily to the plant or animal.",
+              "## The downsides",
+              "Selective breeding reduces **variation**, because breeders keep using the same few 'best' parents. If all the wheat in a region is genetically very similar, a new disease that attacks one plant can wipe out the whole crop. In the 1840s, Ireland relied on a small number of potato varieties; when potato blight arrived, crops failed across the country and around a million people died in the famine. Inbreeding can also cause health problems: some dog breeds, such as pugs and bulldogs, have been bred for flat faces and now often struggle to breathe."
             ],
             "keywords": [
-              {
-                "term": "NEE",
-                "def": "Newly emerging economy: a country whose economy is growing quickly, between low- and high-income, e.g. Brazil."
-              },
-              {
-                "term": "GNI per capita",
-                "def": "Gross national income per person: the total income of a country's people in a year, divided by its population."
-              },
-              {
-                "term": "Indigenous",
-                "def": "Belonging to the people who lived in a place first, before outsiders arrived."
-              },
-              {
-                "term": "Inequality",
-                "def": "Big differences in wealth or opportunities between different groups of people."
-              },
-              {
-                "term": "Favela",
-                "def": "An informal settlement in a Brazilian city, often built by residents on land they don't own."
-              },
-              {
-                "term": "Sertão",
-                "def": "The hot, dry inland area of north-east Brazil, which suffers from drought."
-              }
+              { "term": "Selective breeding", "def": "When humans choose plants or animals with wanted characteristics to breed together (artificial selection)." },
+              { "term": "Cross", "def": "To breed two different varieties together." },
+              { "term": "Generation", "def": "One step in a family line: parents, then offspring, then their offspring…" },
+              { "term": "Starch", "def": "A store of glucose, kept in grains, seeds and potatoes." },
+              { "term": "Yield", "def": "The amount of crop produced, e.g. kg of grain per square metre." },
+              { "term": "Variation", "def": "Differences between individuals. Selective breeding reduces variation." }
             ]
           },
           "questions": [
-            {
-              "q": "Why do most Brazilians speak Portuguese?",
-              "options": [
-                "Portuguese is the easiest language to learn",
-                "Brazil was colonised by Portugal from 1500",
-                "Brazil is next to Portugal",
-                "It was chosen by vote in 1960"
-              ],
-              "answer": 1,
-              "tag": "Brazil: context",
-              "explain": "Portuguese explorers claimed Brazil in 1500, and it was a Portuguese colony until independence in 1822. Most of its neighbours were colonised by Spain."
-            },
-            {
-              "q": "Which is Brazil's poorest region, affected by drought inland?",
-              "options": [
-                "The Southeast",
-                "The South",
-                "The Centre-West",
-                "The Northeast"
-              ],
-              "answer": 3,
-              "tag": "Brazil: regions",
-              "explain": "The Northeast includes the dry sertão, which suffers long droughts. It is the poorest region, and many people have migrated from it to cities in the Southeast."
-            },
-            {
-              "q": "What is the capital city of Brazil?",
-              "options": [
-                "Brasília",
-                "Rio de Janeiro",
-                "São Paulo",
-                "Salvador"
-              ],
-              "answer": 0,
-              "tag": "Brazil: context",
-              "explain": "Brasília was purpose-built inland and became the capital in 1960, taking over from Rio de Janeiro. São Paulo is the biggest city, but not the capital."
-            },
-            {
-              "q": "Why is Brazil classed as an NEE (newly emerging economy)?",
-              "options": [
-                "It has the lowest GNI per capita in the world",
-                "It has stopped developing",
-                "Its economy is growing quickly and it sits between low- and high-income countries",
-                "It is in the southern hemisphere"
-              ],
-              "answer": 2,
-              "tag": "Brazil: development",
-              "explain": "NEEs are countries whose economies have grown fast but which are not yet as wealthy as HICs. Brazil's GNI per capita (around $9,000) is well above LICs but well below the UK."
-            },
-            {
-              "q": "Brazil's HDI is just under 0.8. What does this suggest?",
-              "options": [
-                "Life in Brazil is identical to life in the UK",
-                "Brazil has very low life expectancy",
-                "Brazil has the highest HDI in the world",
-                "Most people have reasonably good health, education and income, though not as high as in the richest countries"
-              ],
-              "answer": 3,
-              "tag": "HDI",
-              "explain": "An HDI close to 0.8 counts as 'high' development. It's below the UK's (about 0.94), but far above the lowest countries (around 0.4)."
-            },
-            {
-              "q": "Brazil's average figures look quite good, yet millions of Brazilians live in poverty. Why?",
-              "options": [
-                "The averages hide very large inequality between rich and poor",
-                "The figures are made up",
-                "Poor people aren't counted in the figures",
-                "Brazil's figures are measured in a different currency"
-              ],
-              "answer": 0,
-              "tag": "Brazil: development",
-              "explain": "Brazil is one of the most unequal countries in the world. The richest tenth receive around 40% of all income, so a decent average can hide great poverty — just like the GNI point you made last week."
-            },
-            {
-              "q": "How does Bolsa Família try to reduce poverty?",
-              "options": [
-                "It builds new cities in the rainforest",
-                "It pays poor families a monthly sum if their children attend school and get vaccinated",
-                "It gives free land to every family",
-                "It bans people from moving to cities"
-              ],
-              "answer": 1,
-              "tag": "Brazil: development",
-              "explain": "Bolsa Família is a 'conditional cash transfer': families get money, and in return children go to school and get vaccinated. It tackles poverty now and invests in children's futures."
-            },
-            {
-              "q": "Which of these does NOT fit Brazil's economy?",
-              "options": [
-                "World's largest coffee producer",
-                "Major exporter of soya beans and iron ore",
-                "Its economy depends only on one crop",
-                "Makes passenger jets"
-              ],
-              "answer": 2,
-              "tag": "Brazil: development",
-              "explain": "Brazil's economy is varied: farming, mining, oil and manufacturing (including aircraft). That variety is one reason it is an NEE rather than an LIC dependent on one export."
-            },
-            {
-              "q": "GNI per capita is around $49,000 in the UK and around $9,000 in Brazil. Roughly how many times larger is the UK's?",
-              "options": [
-                "About 5 times",
-                "About 2 times",
-                "About 40 times",
-                "About 10 times"
-              ],
-              "answer": 0,
-              "tag": "Data skills",
-              "explain": "49,000 ÷ 9,000 ≈ 5.4, so about 5 times. Compare that with Niger (around 80 times smaller than the UK) and you can see why Brazil is an NEE, not an LIC."
-            },
-            {
-              "q": "Brazil's area is about 8.5 million km² and the UK's is about 0.24 million km². About how many times bigger is Brazil?",
-              "options": [
-                "About 3.5 times",
-                "About 8 times",
-                "About 350 times",
-                "About 35 times"
-              ],
-              "answer": 3,
-              "tag": "Data skills",
-              "explain": "8.5 ÷ 0.24 ≈ 35. You could fit the UK inside Brazil about 35 times."
-            }
+            { "q": "What is selective breeding?", "options": ["When animals choose their own mates", "When the environment decides which individuals survive", "When humans choose plants or animals with wanted characteristics to breed together", "When genes are changed in a laboratory"], "answer": 2, "tag": "Selective breeding", "explain": "In selective breeding, humans do the choosing. When the environment decides, it's natural selection. Changing genes in a lab is genetic engineering." },
+            { "q": "What is the first step in selective breeding?", "options": ["Choose parents that have the wanted characteristic", "Kill the weakest offspring", "Wait for a mutation", "Plant as many seeds as possible"], "answer": 0, "tag": "Selective breeding", "explain": "Step 1: choose parents with the characteristic. Step 2: breed them and select the best offspring. Step 3: repeat over many generations." },
+            { "q": "Why must selective breeding be repeated over many generations?", "options": ["Because the first offspring always die", "So that the wanted characteristic becomes reliable in all the offspring", "Because animals forget what they've learned", "To increase variation"], "answer": 1, "tag": "Selective breeding", "explain": "One round improves things a little. Repeating it over many generations makes the characteristic appear reliably in every offspring. (It actually reduces variation.)" },
+            { "q": "Variety P has short stalks and little grain. Variety Q has long stalks and lots of grain. How should a breeder get short stalks and lots of grain?", "options": ["Breed P with P for many generations", "Breed Q with Q for many generations", "Cut the stalks of variety Q", "Cross P with Q, select offspring with both features, and repeat"], "answer": 3, "tag": "Selective breeding", "explain": "Each parent variety supplies one wanted feature. Cross them, select offspring that have both, and keep breeding and selecting over many generations." },
+            { "q": "Why can a wheat plant with a short stalk store more starch in its grain?", "options": ["Short stalks get more sunlight", "Less glucose is used to make the stalk, so more can be turned into starch in the grain", "Short stalks contain starch", "Short plants need no glucose for growth"], "answer": 1, "tag": "Selective breeding", "explain": "Glucose is used for energy, for cell walls (cellulose) and for starch. Less glucose spent building a long stalk leaves more to store as starch in the grain." },
+            { "q": "Old wheat produces 0.4 kg of grain per m² and modern wheat 0.7 kg per m². How much more does modern wheat produce?", "options": ["0.3 kg per m²", "1.1 kg per m²", "0.03 kg per m²", "3 kg per m²"], "answer": 0, "tag": "Data skills", "explain": "0.7 − 0.4 = 0.3 kg per m². Always include units when you quote data." },
+            { "q": "Using the same figures (0.4 kg rising to 0.7 kg), what is the percentage increase?", "options": ["30%", "57%", "43%", "75%"], "answer": 3, "tag": "Data skills", "explain": "Percentage increase = increase ÷ original × 100 = 0.3 ÷ 0.4 × 100 = 75%. Divide by the ORIGINAL amount (0.4), not the new one." },
+            { "q": "Which characteristic would most help a farmer increase the amount of corn produced?", "options": ["Prettier leaves", "Taller stalks", "Resistance to disease", "Fewer grains per cob"], "answer": 2, "tag": "Selective breeding", "explain": "Disease resistance means fewer plants are damaged or killed, so more grain is harvested. Other good answers: pest resistance, drought resistance, faster growth, more grains per cob." },
+            { "q": "What is the main difference between selective breeding and natural selection?", "options": ["Only natural selection involves genes", "In selective breeding humans choose; in natural selection the environment 'chooses'", "Selective breeding takes longer", "Natural selection only happens to plants"], "answer": 1, "tag": "Natural selection", "explain": "Both change a population over generations. The difference is who selects: humans (for characteristics useful to us) or the environment (characteristics that help survival)." },
+            { "q": "Why can selective breeding make a crop more at risk from a new disease?", "options": ["It makes the plants grow too fast", "It removes all the genes", "It reduces variation, so if one plant is vulnerable, they all may be", "It makes the plants too tall"], "answer": 2, "tag": "Selective breeding", "explain": "With little variation, there may be no plants with resistance to a new disease, so the whole crop can fail — as happened with potatoes in the Irish famine." }
           ],
           "reflect": [
-            "Brazil is often called a 'country of contrasts'. Give two examples from the article that show why.",
-            "Using two development indicators, explain why Brazil is an NEE rather than an HIC or an LIC."
+            {
+              "q": "A farmer has one tomato variety that gives lots of fruit but catches disease easily, and another that resists disease but gives little fruit. Describe the three steps the farmer should use to breed a variety that always gives lots of fruit and resists disease.",
+              "marks": 3,
+              "points": [
+                { "idea": "Cross (breed) the two varieties together", "keys": [["cross", "breed", "pollinat", "mate", "reproduce", "combine"]] },
+                { "idea": "Select the offspring that have both characteristics", "keys": [["select", "choose", "pick", "keep", "take"]] },
+                { "idea": "Breed those together and repeat over many generations", "keys": [["repeat", "generation", "again", "over and over", "many times", "keep doing", "continue"]] }
+              ],
+              "model": "1. **Cross** the high-fruit variety with the disease-resistant variety. 2. **Select** the offspring that have both lots of fruit and disease resistance. 3. Breed these together and **repeat** for **many generations** until all the offspring always have both characteristics."
+            },
+            {
+              "q": "Modern wheat has much shorter stalks than old wheat, but it stores more starch in its grain. Use what you know about glucose to explain why.",
+              "marks": 2,
+              "points": [
+                { "idea": "Less glucose is used to make the stalk (its cell walls) / for growth", "keys": [["glucose", "energy", "sugar", "food"], ["stalk", "stem", "cell wall", "grow", "cellulose"]] },
+                { "idea": "So more glucose is turned into starch and stored in the grain", "keys": [["starch", "store"], ["grain", "seed"]] }
+              ],
+              "model": "A shorter stalk needs **less glucose** to grow it and make its **cell walls**, so **more glucose** is left to be turned into **starch** and **stored in the grain**."
+            }
           ]
         }
       ]
     },
     {
-      "date": "2026-11-10",
+      "date": "2026-11-16",
       "sessions": [
         {
-          "id": "2026-11-10-am",
+          "id": "2026-11-16-am",
           "slot": "Morning",
           "subject": "Science",
-          "topic": "Meiosis: why no two people are the same",
+          "topic": "Test day: peppered moths, natural selection and data",
           "minutes": 20,
           "read": {
-            "title": "Meiosis: the shuffle that makes you unique",
-            "intro": "Mitosis makes identical copies. Meiosis does the opposite — on purpose.",
+            "title": "Test day: natural selection and reading the data",
+            "intro": "Last revision before your test. Two things to nail: explaining natural selection step by step, and getting the marks for graphs and maps.",
             "body": [
-              "Look around your family. You might have your mum's eyes, your dad's laugh and your grandmother's curly hair. If you have brothers or sisters, you probably share some features with them, but you are certainly not identical. Why not? You all have the same two parents. The answer lies in a special kind of cell division called **meiosis**, which shuffles genes like a pack of cards every time a new sex cell is made.",
-              "## A problem with numbers",
-              "Humans, like most animals and plants, reproduce by **sexual reproduction**. A sex cell from the father (a **sperm** cell) joins with a sex cell from the mother (an **egg** cell). This joining is called **fertilisation**, and it produces a single new cell — the first cell of a new person. Sex cells have a special name: **gametes**.",
-              "Now think about chromosomes. You know from mitosis that normal human body cells contain **46 chromosomes**. Imagine if sperm and eggs were made by mitosis, so that they also had 46 each. When they joined at fertilisation, the new cell would have 92 chromosomes. In the next generation it would be 184, then 368, doubling every time. That would be a disaster: the instructions in the cell would be hopelessly muddled.",
-              "Meiosis solves this problem. It makes gametes that contain only **half** the normal number of chromosomes: **23** in humans, one from each pair. When a sperm with 23 chromosomes fertilises an egg with 23 chromosomes, the new cell has 23 + 23 = 46. The right number is restored, and the new cell can then grow into a baby by mitosis.",
-              "## Where and how meiosis happens",
-              "Meiosis takes place only in the reproductive organs: in the **testes**, which make sperm, and the **ovaries**, which make eggs. In flowering plants, it happens in the **anthers**, which make pollen, and the **ovules**, which contain the plant's egg cells. Everywhere else in the body, cells divide by mitosis.",
-              "Like mitosis, meiosis begins with the cell copying all its chromosomes. But then something different happens. The chromosomes line up in their **pairs** — your mother's chromosome 1 next to your father's chromosome 1, and so on — and the cell divides **twice**, not once.",
-              "In the first division, the pairs are separated, so each new cell gets one chromosome from each pair. In the second division, the copies are pulled apart, just as in mitosis. The result is **four cells**, each with **23 chromosomes**, and — crucially — each one **genetically different** from the others and from the parent cell.",
-              "## The great shuffle",
-              "Why are the four cells different? There are two main reasons.",
-              "The first is **random sorting**. When the pairs line up and separate, it is pure chance which chromosome from each pair goes into which cell. Think of it like tossing a coin for each of your 23 pairs: heads, the gamete gets the chromosome you inherited from your mum; tails, it gets the one from your dad. With 23 coin tosses, the number of possible combinations is 2 multiplied by itself 23 times — more than **8 million** different combinations from one person.",
-              "The second is **crossing over**. While the pairs are lined up side by side, they can swap sections of DNA with each other. This creates brand-new combinations of genes on each chromosome — combinations that never existed before.",
-              "Put those together, then remember that a baby is made from *two* gametes, one from each parent, and the number of possible genetic combinations becomes astronomically large. That's why, apart from identical twins, no two people who have ever lived have had exactly the same DNA.",
-              "## What about identical twins?",
-              "Identical twins are the exception that proves the rule. They form when a single fertilised egg divides by mitosis into two cells, and those two cells separate and grow into two babies. Because mitosis makes identical copies, the twins have the same DNA. Non-identical twins are different: they come from two separate eggs fertilised by two separate sperm, so they are no more alike genetically than any other brothers and sisters.",
-              "## Boy or girl?",
-              "Meiosis also explains why roughly half of babies are boys and half are girls. One of your 23 pairs is the **sex chromosomes**. Females usually have two X chromosomes (XX); males usually have one X and one Y (XY). When eggs are made by meiosis, every egg gets an X. When sperm are made, half get an X and half get a Y. So whether a baby is a boy or a girl depends on which kind of sperm fertilises the egg — a 50:50 chance each time.",
-              "## Mitosis and meiosis side by side",
-              "It is easy to mix the two up, so here is a summary. **Mitosis** happens all over the body; it involves one division; it makes **two** cells; they have the **full number** of chromosomes (46); and they are **identical**. Its job is growth and repair. **Meiosis** happens only in reproductive organs; it involves two divisions; it makes **four** cells; they have **half** the number of chromosomes (23); and they are all **different**. Its job is to make gametes for sexual reproduction. A memory trick: mi**t**osis makes **t**wo (both have a 't'), while **me**iosis is how you got to be **me** — a unique person.",
-              "## Why variation matters",
-              "Meiosis creates **variation**: differences between individuals of the same species. That might sound like a happy accident, but it is hugely important. If a disease sweeps through a population, or the climate changes, variation means that some individuals are likely to have features that help them survive. They pass on their genes, and the species carries on. Later this week, you will see how this variation is the raw material for **evolution** — the process that has shaped every living thing on Earth."
+              "Good luck today! This last session pulls together two things that often appear in science tests: explaining **natural selection** properly, and answering questions about **graphs, tables and maps**. You already know the story of the peppered moth. Today is about turning what you know into marks.",
+              "## Natural selection: chance and not chance",
+              "Last week, some of your answers said that whether a giraffe's neck is longer than its parent's 'is a chance'. That's half right, and it's worth sorting out because it could cost marks.",
+              "**The variation is down to chance.** Which genes an animal is born with depends on the random shuffle of meiosis and fertilisation, and occasionally on a random change in a gene, called a **mutation**. So whether a particular giraffe is born with a slightly longer neck is luck.",
+              "**The survival is not down to chance.** Once there is variation, the environment 'tests' it. Giraffes with longer necks can reach more leaves, especially when food is scarce, so they are **more likely to survive and breed**. That's why it's called *selection*: the environment selects which variations get passed on. Over many generations, the longer-neck genes become more common.",
+              "So a full natural selection answer always has these links. Learn them as a chain:",
+              "**1. Variation:** individuals in a population are different (e.g. some moths dark, some pale). **2. Advantage:** some variations help an individual survive in its environment (e.g. camouflage). **3. Survival:** those individuals are more likely to survive (e.g. fewer are eaten by birds). **4. Breeding and passing on:** they breed and pass on their genes to their offspring. **5. Over many generations:** the useful characteristic becomes more common in the population.",
+              "In a four-mark question, each of these links is likely to be worth a mark. If you only say 'it's chance', you get none of them.",
+              "## The peppered moth, using the chain",
+              "Before the 1800s, most peppered moths in Britain were pale and speckled, which camouflaged them on pale, lichen-covered trees. A few were dark (**variation**). During the Industrial Revolution, soot from factories blackened trees near cities. Now dark moths were **camouflaged** and pale ones stood out (**advantage**). Birds ate more of the pale moths, so more dark moths **survived** (**survival**). The dark moths bred and **passed on** the gene for dark wings to their offspring (**passing on**). Over many generations, dark moths became **more common** — by the 1890s, around 98% of the peppered moths near Manchester were dark (**over generations**). After the Clean Air Act of 1956 cut pollution, the trees became paler, and the chain ran the other way: pale moths became common again.",
+              "One trap: never write that soot made the moths turn dark, or that moths 'changed colour to hide'. Moths can't choose their colour, and soot doesn't change genes.",
+              "## Reading a line graph",
+              "Imagine a survey in one city recorded the percentage of dark moths every ten years (these figures are made up, but follow the real pattern): 1960: 95%. 1970: 90%. 1980: 70%. 1990: 30%. 2000: 10%.",
+              "**Reading a value:** in 1980, the percentage of dark moths was 70%. Every moth is either dark or speckled, so the percentages always add up to **100%**. That means in 1980, 100 − 70 = **30%** were speckled. Questions that give you one percentage and ask for the other are testing exactly this.",
+              "**Reading between points:** when were dark and speckled moths equally common (50% each)? It's between 1980 (70%) and 1990 (30%). 50% is exactly halfway between 70% and 30%, so it's about halfway between the years: **1985**. On a graph, you'd find 50% on the y-axis, go across to the line, then straight down to the x-axis.",
+              "**Describing a trend:** say what happened *and* quote numbers with units. A one-mark answer: 'The percentage of dark moths decreased.' A better answer: 'The percentage of dark moths **decreased from 95% in 1960 to 10% in 2000**, falling fastest between 1980 and 1990.'",
+              "**Continuing a line:** if a question asks you to sketch how the dark moths changed, remember it must mirror the speckled moths: when speckled go up, dark go down, and at every point they add up to 100%.",
+              "## Reading a map",
+              "Maps often show data as small **pie charts** at different places: the dark part of each circle shows the proportion of dark moths there. If a circle is completely dark, 100% of moths there were dark; if it is three-quarters dark, about 75%; half dark, 50%. Comparing two maps from different years lets you see how each place changed. For example, if a place went from a fully dark circle to a circle that is only a quarter dark, the percentage of dark moths **fell from about 100% to about 25%**.",
+              "## Graph or map: which is better?",
+              "This is a favourite exam question. Each type of data display has a strength.",
+              "A **line graph** for one place shows **how the numbers changed over time**, year by year, so you can see the **trend** and exactly *when* the change happened. But it only tells you about **one place**.",
+              "A set of **maps** shows the data at **many different places**, so you can compare areas — for example, cities against countryside, or east against west. But maps usually only show **a few years**, so you can't see what happened in between.",
+              "So: graph = more **years** (time), map = more **places** (locations).",
+              "## Quick data skills check",
+              "Last week, the questions you found hardest were the **data** ones, especially **doubling**. If something doubles each time, multiply by 2 each step and count the steps carefully: 1 → 2 → 4 → 8 → 16 → 32 is **five** doublings. Write the chain out; don't try to do it in your head. For **percentages**, remember: percentage = part ÷ whole × 100. And for 'how many times bigger', **divide**, don't subtract.",
+              "In the test, underline the command word. **Describe** means say what happens (with numbers). **Explain** means say *why* (use 'because'). And count the marks: one mark, one point. Good luck!"
             ],
             "keywords": [
-              {
-                "term": "Meiosis",
-                "def": "Cell division that makes four genetically different gametes, each with half the normal number of chromosomes."
-              },
-              {
-                "term": "Gamete",
-                "def": "A sex cell: sperm or egg in animals; pollen or egg cells in plants."
-              },
-              {
-                "term": "Fertilisation",
-                "def": "When the nucleus of a male gamete joins with the nucleus of a female gamete."
-              },
-              {
-                "term": "Crossing over",
-                "def": "When a pair of chromosomes swap sections of DNA during meiosis, creating new combinations of genes."
-              },
-              {
-                "term": "Sex chromosomes",
-                "def": "The pair that decides sex: usually XX in females and XY in males."
-              },
-              {
-                "term": "Variation",
-                "def": "Differences between individuals of the same species."
-              }
+              { "term": "Natural selection", "def": "Individuals best suited to their environment are more likely to survive, breed and pass on their genes." },
+              { "term": "Mutation", "def": "A random change in a gene. A source of new variation." },
+              { "term": "Camouflage", "def": "Colouring that helps an organism blend into its surroundings." },
+              { "term": "Trend", "def": "The general pattern in data — rising, falling or staying the same." },
+              { "term": "Describe / explain", "def": "Describe = say what happens, with data. Explain = say why, using 'because'." },
+              { "term": "Percentage", "def": "Part ÷ whole × 100." }
             ]
           },
           "questions": [
-            {
-              "q": "What does meiosis produce?",
-              "options": [
-                "Two identical body cells",
-                "Muscle cells for repair",
-                "Four identical cells",
-                "Gametes (sex cells) that are genetically different"
-              ],
-              "answer": 3,
-              "tag": "Meiosis",
-              "explain": "Meiosis makes four gametes, each with half the chromosomes and each genetically different. Two identical cells is mitosis."
-            },
-            {
-              "q": "How many chromosomes are in a human sperm or egg cell?",
-              "options": [
-                "46",
-                "23",
-                "92",
-                "12"
-              ],
-              "answer": 1,
-              "tag": "Meiosis",
-              "explain": "Gametes have half the normal number: 23. When sperm and egg join, 23 + 23 = 46, the normal number for a body cell."
-            },
-            {
-              "q": "Where does meiosis take place in humans?",
-              "options": [
-                "In the testes and ovaries",
-                "In the skin",
-                "In the bone marrow",
-                "In every cell of the body"
-              ],
-              "answer": 0,
-              "tag": "Meiosis",
-              "explain": "Meiosis only happens in reproductive organs, which make gametes. Everywhere else, cells divide by mitosis."
-            },
-            {
-              "q": "Why must gametes have half the normal number of chromosomes?",
-              "options": [
-                "So that they can swim faster",
-                "Because they are smaller than other cells",
-                "So that fertilisation restores the normal number, rather than doubling it",
-                "Because half the chromosomes are damaged"
-              ],
-              "answer": 2,
-              "tag": "Meiosis",
-              "explain": "If gametes had 46 chromosomes, the fertilised egg would have 92, and the number would double every generation. Halving then joining keeps it at 46."
-            },
-            {
-              "q": "A dog's body cells have 78 chromosomes. How many chromosomes are in a dog's sperm cell?",
-              "options": [
-                "39",
-                "78",
-                "156",
-                "23"
-              ],
-              "answer": 0,
-              "tag": "Meiosis",
-              "explain": "Gametes have half the body-cell number: 78 ÷ 2 = 39. (23 is the human number — different species have different numbers.)"
-            },
-            {
-              "q": "Which of these makes the cells produced by meiosis genetically different from each other?",
-              "options": [
-                "The cells copying their DNA exactly",
-                "Chromosome pairs being sorted randomly, and crossing over",
-                "The cells dividing only once",
-                "The cells being made in the skin"
-              ],
-              "answer": 1,
-              "tag": "Variation",
-              "explain": "Random sorting of chromosome pairs, plus crossing over (swapping sections of DNA), mixes up the genes in each gamete. That's why each one is unique."
-            },
-            {
-              "q": "Why are identical twins genetically identical?",
-              "options": [
-                "They come from two eggs fertilised by the same sperm",
-                "They were born on the same day",
-                "They come from two eggs and two sperm",
-                "They come from one fertilised egg that split in two by mitosis"
-              ],
-              "answer": 3,
-              "tag": "Variation",
-              "explain": "Identical twins come from a single fertilised egg that splits into two by mitosis, which makes identical copies. Non-identical twins come from two separate eggs and two separate sperm."
-            },
-            {
-              "q": "A baby's sex is decided by:",
-              "options": [
-                "The egg, because eggs carry either X or Y",
-                "The time of year it is born",
-                "Whether the sperm that fertilises the egg carries an X or a Y chromosome",
-                "How many chromosomes the egg has"
-              ],
-              "answer": 2,
-              "tag": "Inheritance",
-              "explain": "Every egg carries an X. Half of sperm carry an X (making a girl, XX) and half carry a Y (making a boy, XY). So it's the sperm that decides, with a 50:50 chance."
-            },
-            {
-              "q": "Which row correctly describes mitosis compared with meiosis?",
-              "options": [
-                "Mitosis: 4 different cells; meiosis: 2 identical cells",
-                "Mitosis: 2 identical cells; meiosis: 4 different cells",
-                "Both make 2 identical cells",
-                "Both make 4 different cells"
-              ],
-              "answer": 1,
-              "tag": "Meiosis",
-              "explain": "Mitosis — two identical cells with the full number of chromosomes (growth and repair). Meiosis — four different cells with half the number (gametes)."
-            },
-            {
-              "q": "Fruit flies have 4 pairs of chromosomes. With random sorting, the number of combinations in one gamete is 2 × 2 × 2 × 2. How many is that?",
-              "options": [
-                "8",
-                "32",
-                "4",
-                "16"
-              ],
-              "answer": 3,
-              "tag": "Data skills",
-              "explain": "2 × 2 × 2 × 2 = 16. For humans, with 23 pairs, it's 2 multiplied by itself 23 times — over 8 million — and that's before crossing over adds even more."
-            }
+            { "q": "In natural selection, which part is down to chance?", "options": ["Which variations an individual is born with", "Which individuals survive", "Which individuals the environment favours", "Whether useful characteristics spread"], "answer": 0, "tag": "Natural selection", "explain": "Variation comes from the random shuffle of genes in meiosis and fertilisation (and mutations). But survival isn't random: individuals with useful variations are more likely to survive — that's the 'selection'." },
+            { "q": "Which order shows natural selection correctly?", "options": ["Survival → variation → passing on", "Variation → survival of the best suited → breeding and passing on genes", "Passing on → variation → survival", "Survival → passing on → variation"], "answer": 1, "tag": "Natural selection", "explain": "There must be variation first. The best-suited individuals survive, then breed and pass on their genes. Over generations, the useful feature becomes more common." },
+            { "q": "Why did dark peppered moths become more common near cities in the 1800s?", "options": ["Soot dyed the moths' wings black", "The moths changed colour to hide", "Dark moths were camouflaged on sooty trees, so fewer were eaten and more survived to breed", "Birds preferred eating dark moths"], "answer": 2, "tag": "Natural selection", "explain": "Dark moths were already in the population (variation). On blackened trees they were camouflaged, so birds ate fewer of them; they survived, bred and passed on their genes." },
+            { "q": "In 1980, 70% of moths in a city were dark. All moths are either dark or speckled. What percentage were speckled?", "options": ["70%", "100%", "170%", "30%"], "answer": 3, "tag": "Data skills", "explain": "The percentages must add up to 100%, so 100 − 70 = 30% were speckled." },
+            { "q": "Dark moths were 70% in 1980 and 30% in 1990, falling steadily. In about which year were dark and speckled moths equally common?", "options": ["1985", "1980", "1990", "1995"], "answer": 0, "tag": "Data skills", "explain": "Equal means 50% each. 50% is halfway between 70% and 30%, so it happened about halfway between 1980 and 1990: around 1985." },
+            { "q": "Which is the best description of the trend? (Dark moths: 95% in 1960, 10% in 2000.)", "options": ["The moths changed", "The percentage of dark moths decreased from 95% in 1960 to 10% in 2000", "Dark moths went down", "The graph goes down then up"], "answer": 1, "tag": "Data skills", "explain": "A good 'describe' answer says what happened and quotes the data with units and years. The other answers are too vague to get full marks." },
+            { "q": "What is one advantage of a line graph for one city, compared with maps for two years?", "options": ["It shows many different places", "It is more colourful", "It shows how the percentage changed over many years", "It shows where the moths were caught"], "answer": 2, "tag": "Data skills", "explain": "A graph for one place shows the change over time, year by year, so you can see the trend. Graph = more years; map = more places." },
+            { "q": "What is one advantage of maps showing many places, compared with a graph for one city?", "options": ["They show every single year", "They are easier to draw", "They show the exact number of moths", "They let you compare the percentage of dark moths in different areas"], "answer": 3, "tag": "Data skills", "explain": "Maps let you compare locations, e.g. cities against countryside. But they only show a few years, so you can't see what happened in between." },
+            { "q": "A population of 50 moths doubles every year. How many will there be after 4 years?", "options": ["800", "200", "400", "250"], "answer": 0, "tag": "Data skills", "explain": "Write the chain: 50 → 100 (1 year) → 200 (2) → 400 (3) → 800 (4). Count the doublings carefully — this is where marks were lost last week." },
+            { "q": "In a sample of 40 moths, 10 are dark. What percentage are dark?", "options": ["10%", "25%", "40%", "4%"], "answer": 1, "tag": "Data skills", "explain": "Percentage = part ÷ whole × 100 = 10 ÷ 40 × 100 = 25%. Quick check: 10 is a quarter of 40, and a quarter is 25%." }
           ],
           "reflect": [
-            "Explain why sperm and egg cells must have only half the normal number of chromosomes. Use numbers in your answer.",
-            "Explain why you and a brother, sister or cousin look different, even though you share family. Use the words 'meiosis' and 'variation'."
-          ]
-        },
-        {
-          "id": "2026-11-10-pm",
-          "slot": "Afternoon",
-          "subject": "Maths",
-          "topic": "Finding x: solving equations",
-          "minutes": 20,
-          "read": {
-            "title": "Finding x: how to solve equations",
-            "intro": "Grab a pencil and some paper if you can — this one is best done by working through the examples.",
-            "body": [
-              "Algebra can look scary because of the letters, but finding x is really just solving a puzzle. Someone has hidden a number, and the equation gives you clues to find it. Once you know the rules, every equation can be solved the same way, step by step. By the end of this article you should be able to solve any of the types of equation you'll meet in Year 8.",
-              "## What is an equation?",
-              "An **equation** is a statement that two things are equal. The equals sign means 'is the same as'. For example, x + 3 = 10 means 'some number, plus 3, is the same as 10'. The letter x is called the **unknown** or the **variable**. To **solve** the equation means to find the value of x that makes the statement true. Here, x = 7, because 7 + 3 = 10.",
-              "## The balance idea",
-              "The best way to think about an equation is as a set of old-fashioned **balance scales**. Whatever is on the left side weighs exactly the same as whatever is on the right. If you take something off one side, the scales tip — unless you take exactly the same thing off the other side. So the golden rule of solving equations is:",
-              "**Whatever you do to one side, you must do to the other side.**",
-              "As long as you follow that rule, the equation stays balanced and stays true. Your aim is to get x on its own on one side.",
-              "## Undoing with inverse operations",
-              "To get x on its own, you **undo** whatever has been done to it, using **inverse operations** (opposites). Adding is undone by subtracting. Subtracting is undone by adding. Multiplying is undone by dividing. Dividing is undone by multiplying.",
-              "**Example 1:** x + 9 = 23. Something has been added to x (9), so subtract 9 from both sides: x = 23 − 9, so **x = 14**.",
-              "**Example 2:** 4x = 36. Remember, 4x means 4 × x. To undo multiplying by 4, divide both sides by 4: x = 36 ÷ 4, so **x = 9**.",
-              "**Example 3:** x ÷ 5 = 6 (often written as a fraction, x over 5). To undo dividing by 5, multiply both sides by 5: **x = 30**.",
-              "## Two-step equations",
-              "Many equations need two steps. Take 3x + 4 = 19. Think about what has happened to x: first it was multiplied by 3, then 4 was added. To undo it, work **backwards**, like taking off your shoes before your socks: undo the adding first, then the multiplying.",
-              "Step 1: subtract 4 from both sides. 3x = 15.",
-              "Step 2: divide both sides by 3. **x = 5**.",
-              "Now **check** by putting your answer back into the original equation. This is called **substitution**: 3 × 5 + 4 = 15 + 4 = 19. ✓ It works. Checking takes ten seconds and catches most mistakes, so make it a habit.",
-              "Another one: 5x − 7 = 18. Add 7 to both sides: 5x = 25. Divide by 5: **x = 5**. Check: 5 × 5 − 7 = 25 − 7 = 18 ✓.",
-              "## Unknowns on both sides",
-              "Sometimes x appears on both sides, as in 5x − 7 = 2x + 8. The trick is to collect all the x terms on one side first. Subtract 2x from both sides (the balance rule!): 3x − 7 = 8. Now it's a normal two-step equation. Add 7: 3x = 15. Divide by 3: **x = 5**. Check: left side 5 × 5 − 7 = 18; right side 2 × 5 + 8 = 18 ✓.",
-              "Tip: move the *smaller* number of x's, so you don't end up with negative x's.",
-              "## Equations with brackets",
-              "For an equation like 2(x + 3) = 18, you have two options. You can **expand** the brackets first, multiplying everything inside by 2: 2x + 6 = 18. Then subtract 6: 2x = 12. Divide by 2: **x = 6**. Or, because 2 lots of (x + 3) make 18, you can divide both sides by 2 straight away: x + 3 = 9, so x = 6. Both methods give the same answer, which is a nice way to check.",
-              "## Writing your own equations",
-              "In exams, word problems ask you to **form** an equation yourself. The key is to call the unknown number x (or n) and translate the words into maths, step by step.",
-              "'I think of a number. I multiply it by 4 and subtract 6. The answer is 30.' Let the number be n. Multiply by 4: 4n. Subtract 6: 4n − 6. The answer is 30: **4n − 6 = 30**. Now solve: add 6 to get 4n = 36, then divide by 4: **n = 9**.",
-              "Shapes work the same way. A rectangle is x cm wide and (x + 5) cm long, and its perimeter is 34 cm. The perimeter is all four sides added up: x + x + (x + 5) + (x + 5) = 34, which simplifies to 4x + 10 = 34. Subtract 10: 4x = 24. Divide by 4: **x = 6**. So the rectangle is 6 cm wide and 11 cm long. Check: 6 + 6 + 11 + 11 = 34 ✓.",
-              "## Common mistakes",
-              "The most common mistake is only doing something to one side. The second is undoing steps in the wrong order: in 3x + 4 = 19, dividing by 3 first is possible but messy, because you'd have to divide the 4 as well. The third is a sign slip: in x − 8 = 12, you **add** 8 (x = 20), not subtract. Write each step on a new line, keep the equals signs lined up, and always check your answer by substituting it back in."
-            ],
-            "keywords": [
-              {
-                "term": "Equation",
-                "def": "A statement that two expressions are equal, e.g. 3x + 4 = 19."
-              },
-              {
-                "term": "Unknown / variable",
-                "def": "A letter that stands for a number you need to find."
-              },
-              {
-                "term": "Solve",
-                "def": "Find the value of the unknown that makes the equation true."
-              },
-              {
-                "term": "Inverse operation",
-                "def": "The opposite operation that undoes another: + and −, × and ÷."
-              },
-              {
-                "term": "Substitution",
-                "def": "Putting a number in place of a letter — used to check your answer."
-              },
-              {
-                "term": "Expand",
-                "def": "Multiply out brackets, e.g. 2(x + 3) = 2x + 6."
-              }
-            ]
-          },
-          "questions": [
             {
-              "q": "Solve: x + 9 = 23",
-              "options": [
-                "x = 14",
-                "x = 32",
-                "x = 13",
-                "x = 207"
+              "q": "Use the idea of natural selection to explain why dark peppered moths became more common near industrial cities in the 1800s.",
+              "marks": 4,
+              "points": [
+                { "idea": "Variation: some moths were dark and some were pale", "keys": [["variation", "some were dark", "some moths were dark", "dark and pale", "pale and dark", "different colour", "some dark", "already dark"]] },
+                { "idea": "Dark moths were camouflaged on the soot-blackened trees", "keys": [["camouflag", "blend", "hidden", "hide", "harder to see", "hard to see", "couldn't see", "can't see", "cannot see", "not seen", "less visible", "stood out", "stand out"]] },
+                { "idea": "Birds ate more of the pale moths, so dark moths were more likely to survive", "keys": [["bird", "predator", "eaten", "eat"]] },
+                { "idea": "The dark moths bred and passed on their genes to their offspring", "keys": [["pass", "inherit", "offspring", "babies", "young", "reproduce", "breed"]] },
+                { "idea": "Over many generations, dark moths became more common", "keys": [["generation", "over time", "more common", "increase", "proportion", "population"]] }
               ],
-              "answer": 0,
-              "tag": "One-step equations",
-              "explain": "Subtract 9 from both sides: x = 23 − 9 = 14. Check: 14 + 9 = 23 ✓. (32 comes from adding instead of subtracting.)"
+              "model": "There was **variation**: some moths were dark and some pale. Soot made the trees dark, so dark moths were **camouflaged** while pale moths stood out. **Birds** ate more pale moths, so dark moths were more likely to **survive**. They **bred and passed on** their genes for dark wings, so over **many generations** dark moths became more common."
             },
             {
-              "q": "Solve: 6x = 42",
-              "options": [
-                "x = 36",
-                "x = 252",
-                "x = 7",
-                "x = 48"
+              "q": "One scientist drew a line graph of the percentage of dark moths in one city from 1960 to 2000. Another drew maps showing the percentage at 20 places across Britain in 1960 and 2000. Give one advantage of the graph and one advantage of the maps.",
+              "marks": 2,
+              "points": [
+                { "idea": "The graph shows how the percentage changed over many years (the trend over time)", "keys": [["year", "time", "trend", "decade", "every 10", "each 10", "over"]] },
+                { "idea": "The maps show many different places, so you can compare areas", "keys": [["place", "area", "location", "countr", "cities", "across", "region", "where", "britain"]] }
               ],
-              "answer": 2,
-              "tag": "One-step equations",
-              "explain": "6x means 6 × x, so divide both sides by 6: x = 42 ÷ 6 = 7. Check: 6 × 7 = 42 ✓."
-            },
-            {
-              "q": "Solve: x ÷ 4 = 9",
-              "options": [
-                "x = 2.25",
-                "x = 36",
-                "x = 13",
-                "x = 5"
-              ],
-              "answer": 1,
-              "tag": "One-step equations",
-              "explain": "To undo dividing by 4, multiply both sides by 4: x = 9 × 4 = 36. Check: 36 ÷ 4 = 9 ✓."
-            },
-            {
-              "q": "Solve: 2x + 5 = 17",
-              "options": [
-                "x = 11",
-                "x = 8.5",
-                "x = 24",
-                "x = 6"
-              ],
-              "answer": 3,
-              "tag": "Two-step equations",
-              "explain": "Subtract 5 first: 2x = 12. Then divide by 2: x = 6. Check: 2 × 6 + 5 = 17 ✓. (8.5 comes from dividing 17 by 2 before dealing with the + 5.)"
-            },
-            {
-              "q": "What should be the first step to solve 3x − 4 = 20?",
-              "options": [
-                "Add 4 to both sides",
-                "Subtract 4 from both sides",
-                "Divide only the left side by 3",
-                "Multiply both sides by 3"
-              ],
-              "answer": 0,
-              "tag": "Two-step equations",
-              "explain": "Undo the − 4 first by adding 4 to both sides: 3x = 24. Then divide by 3: x = 8. Work backwards: last thing done, first thing undone."
-            },
-            {
-              "q": "Sam says x = 3 is the solution to 4x + 1 = 15. Is Sam right?",
-              "options": [
-                "Yes, because 4 × 3 + 1 = 15",
-                "No, because 4 × 3 + 1 = 13, not 15",
-                "Yes, because 3 + 1 = 4",
-                "No, because the answer should be negative"
-              ],
-              "answer": 1,
-              "tag": "Checking by substitution",
-              "explain": "Substitute x = 3: 4 × 3 + 1 = 12 + 1 = 13, not 15, so Sam is wrong. The correct answer is x = 3.5 (4x = 14, so x = 14 ÷ 4). Checking catches mistakes like this."
-            },
-            {
-              "q": "Solve: 7x − 3 = 4x + 9",
-              "options": [
-                "x = 2",
-                "x = 12",
-                "x = 6",
-                "x = 4"
-              ],
-              "answer": 3,
-              "tag": "Unknowns on both sides",
-              "explain": "Subtract 4x from both sides: 3x − 3 = 9. Add 3: 3x = 12. Divide by 3: x = 4. Check: 7 × 4 − 3 = 25 and 4 × 4 + 9 = 25 ✓."
-            },
-            {
-              "q": "Solve: 3(x − 2) = 21",
-              "options": [
-                "x = 5",
-                "x = 7",
-                "x = 9",
-                "x = 23"
-              ],
-              "answer": 2,
-              "tag": "Equations with brackets",
-              "explain": "Divide both sides by 3: x − 2 = 7, so x = 9. Or expand: 3x − 6 = 21, 3x = 27, x = 9. Check: 3 × (9 − 2) = 3 × 7 = 21 ✓."
-            },
-            {
-              "q": "'I think of a number, multiply it by 5 and add 8. The answer is 43.' What is the number?",
-              "options": [
-                "7",
-                "10.2",
-                "35",
-                "51"
-              ],
-              "answer": 0,
-              "tag": "Forming equations",
-              "explain": "Form the equation: 5n + 8 = 43. Subtract 8: 5n = 35. Divide by 5: n = 7. Check: 5 × 7 + 8 = 43 ✓."
-            },
-            {
-              "q": "A rectangle is x cm wide and (x + 3) cm long. Its perimeter is 26 cm. What is x?",
-              "options": [
-                "x = 11.5",
-                "x = 6.5",
-                "x = 5",
-                "x = 23"
-              ],
-              "answer": 2,
-              "tag": "Forming equations",
-              "explain": "Perimeter = x + x + (x + 3) + (x + 3) = 4x + 6. So 4x + 6 = 26, 4x = 20, x = 5. The rectangle is 5 cm by 8 cm, and 5 + 5 + 8 + 8 = 26 ✓."
+              "model": "The **graph** shows how the percentage changed **year by year over time**, so you can see the trend. The **maps** show **many different places**, so you can compare areas of Britain."
             }
-          ],
-          "reflect": [
-            "Explain, step by step in words, how to solve 5x + 3 = 28. Say what you do to both sides at each step, and how you'd check your answer.",
-            "Make up your own 'I think of a number' puzzle. Write it as an equation, then solve it, showing each step."
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "sessions": [
-        {
-          "id": "2026-11-11-am",
-          "slot": "Morning",
-          "subject": "Geography",
-          "topic": "Rio de Janeiro and its favelas",
-          "minutes": 20,
-          "read": {
-            "title": "Rio de Janeiro: a city on the hillsides",
-            "intro": "Why did millions of people move to Rio — and what is life like in the favelas they built?",
-            "body": [
-              "Rio de Janeiro is one of the most recognisable cities on Earth. Picture Copacabana beach, the giant statue of Christ the Redeemer with its arms outstretched above the city, and Sugarloaf Mountain rising out of the bay. Rio hosted the football World Cup final in 2014 and the Olympic Games in 2016. But look up from the beaches at the steep green hills behind them and you will see something else: thousands of brick homes stacked on top of each other, climbing the slopes. These are Rio's **favelas**, and around one in five of the city's 6 million people live in them.",
-              "## A city that grew too fast",
-              "In 1950, most Brazilians lived in the countryside. Today, almost nine out of ten live in towns and cities. This growth in the proportion of people living in urban areas is called **urbanisation**, and in Brazil it happened at astonishing speed. Rio's population more than doubled in the second half of the twentieth century.",
-              "Cities grow in two ways. The first is **natural increase**: more babies are born than people die. In Rio, many migrants were young adults, so they had children in the city, adding to the growth. The second is **rural–urban migration**: people moving from the countryside to the city. Geographers explain migration using **push factors**, which drive people away from where they live, and **pull factors**, which attract them to a new place.",
-              "For millions of people in Brazil's poor, drought-hit Northeast, the push factors were strong. Long droughts in the sertão destroyed crops and livestock. Big landowners held most of the land, so many families had none of their own. Farms were becoming mechanised, so fewer workers were needed. Schools and health care were poor, and there were few jobs.",
-              "Rio's pull factors were just as powerful: the hope of a job in a factory, on a building site or in someone's home; better schools for children; hospitals; electricity; entertainment; and the stories of friends and relatives who had already made the move. Not everyone found the life they hoped for, but for many, the city still offered more chances than the countryside.",
-              "## Building a home with your own hands",
-              "When millions of migrants arrived, there was nowhere near enough housing, and what existed was far too expensive. So people built their own. They found empty land that nobody was using — often steep hillsides, swampy ground or land beside motorways — and put up shacks of wood and metal sheets. These **informal settlements** became the favelas. Because residents did not own the land, they could be evicted, and the city did not provide services like water pipes, sewers or rubbish collection.",
-              "Over the decades, the favelas changed. Families saved up and gradually replaced their shacks with brick and concrete, adding extra floors when they could afford it. Today, many favelas are permanent neighbourhoods, with shops, cafés, churches, schools and football pitches. **Rocinha**, Rio's largest favela, is officially home to around 70,000 people, though some estimates put it at twice that. It is almost a city in its own right.",
-              "## Life in the favelas",
-              "Life in a favela can be hard. Many homes are overcrowded, with a whole family in one or two rooms. Some areas still lack proper sewers, so waste runs in open channels, spreading diseases. Electricity may be taken illegally from overhead cables, which is dangerous. Homes built on steep slopes are at risk of **landslides** after heavy rain, and these have killed people in Rio. Many residents work in the **informal economy** — jobs such as street selling, cleaning or delivery, which are not officially registered — so they have no guaranteed wage, sick pay or pension. Some favelas are controlled by drug gangs, and violence between gangs and police is a serious problem.",
-              "But it would be wrong to see favelas only as places of problems. They are lively communities where neighbours know each other and help each other out. Residents have built their homes themselves, and many run small businesses. Favelas have produced famous musicians, dancers and footballers. And because they are close to the city centre and the rich neighbourhoods by the beaches, residents can reach jobs more easily than people who live on the city's outer edges.",
-              "## A divided city",
-              "Rio shows inequality in a way you can see with your own eyes. Rocinha's homes look down on São Conrado, a neighbourhood of luxury flats and a golf course. People from the favelas may clean the flats, guard the buildings and cook in the restaurants of wealthy areas, yet live with far fewer services themselves.",
-              "## Can the favelas be improved?",
-              "Rio has tried several approaches. In the past, the authorities sometimes simply bulldozed favelas and moved residents to new housing estates far from the centre. This often failed: people lost their homes, communities were broken up, and the new estates were hours away from work.",
-              "From the 1990s, the city tried a different approach: **upgrading** favelas rather than destroying them. A programme called **Favela-Bairro** (meaning 'favela to neighbourhood') paved streets, laid water and sewage pipes, built community centres and nurseries, and gave some residents legal rights to their land. **Self-help schemes** gave people materials to improve their own homes. Some favelas received new transport links, such as a cable car over the Complexo do Alemão, which opened in 2011 — though it was closed a few years later after money ran out.",
-              "Before the 2014 World Cup and 2016 Olympics, the government also sent special police units into some favelas to drive out drug gangs. At first, violence fell in some areas, but critics say the improvements did not last and that residents were not properly involved in decisions about their own neighbourhoods.",
-              "## What can we learn?",
-              "Rio's story shows the challenges facing fast-growing cities across the world, from Mumbai to Lagos. Rapid urbanisation brings opportunities, such as jobs and services, as well as serious problems. Most geographers now agree that the best solutions work *with* residents, improving the places where they already live, rather than simply clearing them away."
-            ],
-            "keywords": [
-              {
-                "term": "Urbanisation",
-                "def": "An increase in the proportion of people living in towns and cities."
-              },
-              {
-                "term": "Rural–urban migration",
-                "def": "People moving from the countryside to towns and cities."
-              },
-              {
-                "term": "Push factor",
-                "def": "Something that makes people want to leave a place, e.g. drought or lack of jobs."
-              },
-              {
-                "term": "Pull factor",
-                "def": "Something that attracts people to a place, e.g. jobs, schools or hospitals."
-              },
-              {
-                "term": "Informal settlement",
-                "def": "Housing built by residents on land they don't legally own, without official services."
-              },
-              {
-                "term": "Informal economy",
-                "def": "Work that isn't officially registered or taxed, e.g. street selling, with no guaranteed wage."
-              }
-            ]
-          },
-          "questions": [
-            {
-              "q": "What is urbanisation?",
-              "options": [
-                "Building new roads in the countryside",
-                "People moving from cities to villages",
-                "An increase in the proportion of people living in towns and cities",
-                "The growth of farming"
-              ],
-              "answer": 2,
-              "tag": "Urbanisation",
-              "explain": "Urbanisation is about the share of a country's population living in urban areas going up. In Brazil it has risen to almost 9 in 10 people."
-            },
-            {
-              "q": "Which of these is a push factor that made people leave north-east Brazil?",
-              "options": [
-                "Long droughts destroying crops",
-                "Jobs in Rio's factories",
-                "Better hospitals in the city",
-                "Friends who had already moved to Rio"
-              ],
-              "answer": 0,
-              "tag": "Urbanisation",
-              "explain": "Push factors drive people away. Drought in the sertão destroyed crops and incomes. The other three are pull factors that attract people to the city."
-            },
-            {
-              "q": "Which of these is a pull factor attracting people to Rio?",
-              "options": [
-                "Mechanised farming",
-                "The chance of a job and better schools",
-                "Big landowners owning most of the land",
-                "Poor health care in the countryside"
-              ],
-              "answer": 1,
-              "tag": "Urbanisation",
-              "explain": "Pull factors attract people to a place. Jobs and schools in Rio drew people in; the other options are reasons for leaving the countryside (push factors)."
-            },
-            {
-              "q": "Why did migrants build favelas on steep hillsides and swampy land?",
-              "options": [
-                "Because the views were better",
-                "Because the government ordered them to",
-                "Because the land was the safest in the city",
-                "Because it was empty land that nobody else was using, and they couldn't afford housing"
-              ],
-              "answer": 3,
-              "tag": "Favelas",
-              "explain": "There wasn't enough affordable housing, so people built on unused land — often unused precisely because it was steep or wet. That's why some favelas face landslide and flood risks."
-            },
-            {
-              "q": "What is the informal economy?",
-              "options": [
-                "Jobs in government offices",
-                "Work that isn't officially registered, such as street selling, with no guaranteed wage",
-                "Working in a large factory",
-                "Jobs that only happen at weekends"
-              ],
-              "answer": 1,
-              "tag": "Favelas",
-              "explain": "Informal jobs aren't registered or taxed, so workers have no contract, sick pay or pension. Many favela residents earn a living this way."
-            },
-            {
-              "q": "What did the Favela-Bairro programme do?",
-              "options": [
-                "Upgraded favelas with paved streets, water pipes, sewers and community centres",
-                "Bulldozed every favela in Rio",
-                "Built a new capital city",
-                "Moved all favela residents to the countryside"
-              ],
-              "answer": 0,
-              "tag": "Urban solutions",
-              "explain": "Favela-Bairro ('favela to neighbourhood') improved favelas where they stood, rather than destroying them — keeping communities together near their jobs."
-            },
-            {
-              "q": "Why did moving favela residents to new estates far from the centre often fail?",
-              "options": [
-                "The new homes were too big",
-                "Residents didn't like modern kitchens",
-                "Communities were broken up and the estates were far from people's jobs",
-                "The new estates were too close to the beach"
-              ],
-              "answer": 2,
-              "tag": "Urban solutions",
-              "explain": "Favelas may be poor, but they're close to work. Moving people far away meant long, expensive journeys and the loss of the neighbours and networks people relied on."
-            },
-            {
-              "q": "Which of these is a positive feature of many favelas?",
-              "options": [
-                "Open sewers",
-                "Landslide risk",
-                "Gang violence",
-                "Strong communities where neighbours help each other"
-              ],
-              "answer": 3,
-              "tag": "Favelas",
-              "explain": "Favelas face real problems, but they are also lively communities with businesses, culture and strong support networks. Good geography answers show both sides."
-            },
-            {
-              "q": "About 6 million people live in Rio, and around one in five live in favelas. Roughly how many is that?",
-              "options": [
-                "About 1.2 million",
-                "About 5 million",
-                "About 600,000",
-                "About 3 million"
-              ],
-              "answer": 0,
-              "tag": "Data skills",
-              "explain": "One in five means divide by 5: 6 million ÷ 5 = 1.2 million. That's more than the whole population of Birmingham."
-            },
-            {
-              "q": "In 1950, about 1 in 3 Brazilians lived in towns and cities. Today it's almost 9 in 10. What does this show?",
-              "options": [
-                "Brazil's population has fallen",
-                "Brazil has urbanised very rapidly",
-                "Most Brazilians now live in the Amazon",
-                "Brazil has become less developed"
-              ],
-              "answer": 1,
-              "tag": "Data skills",
-              "explain": "The share of people living in urban areas has risen from about a third to almost nine-tenths — that's rapid urbanisation, driven by rural–urban migration and natural increase."
-            }
-          ],
-          "reflect": [
-            "Give one push factor and one pull factor that brought migrants to Rio. Explain how each one affected people's decision to move.",
-            "Is it better to upgrade favelas where they are, or to knock them down and build new flats further away? Give your view and explain why."
-          ]
-        },
-        {
-          "id": "2026-11-11-pm",
-          "slot": "Afternoon",
-          "subject": "French",
-          "topic": "At the café, and what's in your town",
-          "minutes": 20,
-          "read": {
-            "title": "Au café et en ville: ordering and describing your town",
-            "intro": "Read the French phrases out loud in your head as you go — it really helps them stick.",
-            "body": [
-              "Imagine you are on holiday in France. It is a warm morning, you have just walked round the market, and you sit down at a table outside a café. A waiter comes over. What do you say? And later, when your French penfriend asks what there is to do in your town, how do you answer? This session gives you the key phrases for both — and the grammar that holds them together.",
-              "## Café culture",
-              "Cafés are a big part of everyday life in France. People meet friends there, read the newspaper, or simply sit and watch the world go by. Many cafés have tables outside on the pavement, called the **terrasse**. One important tip: in France, it is polite to say **Bonjour** when you walk into a café or shop, and **Au revoir** when you leave. Saying nothing can seem rude. When you speak to a waiter, use **vous**, the polite form of 'you', rather than **tu**, which is for friends, family and children.",
-              "## Ordering",
-              "The waiter might start with *Bonjour, vous désirez ?* ('Hello, what would you like?') or *Qu'est-ce que vous voulez boire ?* ('What would you like to drink?').",
-              "The most useful phrase for ordering is **Je voudrais…** which means 'I would like…'. It is polite and works for anything: *Je voudrais un chocolat chaud, s'il vous plaît* ('I would like a hot chocolate, please'). You can also say **Je vais prendre…** ('I'm going to have…') or, more casually, **Pour moi…** ('For me…'). Always finish with **s'il vous plaît** ('please').",
-              "Here are some drinks: *un café* (a coffee — in France, this usually means a small, strong espresso), *un thé* (a tea), *un chocolat chaud* (a hot chocolate), *un jus d'orange* (an orange juice), *une limonade* (a lemonade), *un coca* (a cola) and *une eau minérale* (a mineral water).",
-              "And some food: *un croissant*, *un pain au chocolat*, *une crêpe* (a thin pancake), *un croque-monsieur* (a toasted ham and cheese sandwich), *une glace* (an ice cream), *une omelette* and *un sandwich au fromage* (a cheese sandwich).",
-              "The waiter may then ask *Et avec ça ?* ('And with that?') or *C'est tout ?* ('Is that everything?'). You can answer *Oui, c'est tout, merci* ('Yes, that's all, thanks'). When you want to pay, say **L'addition, s'il vous plaît** ('The bill, please') or ask **C'est combien ?** ('How much is it?'). Prices are in euros: *trois euros cinquante* means €3.50.",
-              "## Un or une?",
-              "You will have noticed that some words have **un** and some have **une**. Both mean 'a' or 'an', but French nouns are either **masculine** or **feminine**. Masculine nouns take *un* (*un café*, *un croissant*) and feminine nouns take *une* (*une crêpe*, *une limonade*). There is not always a logical reason, so the best way is to learn each noun together with its *un* or *une*, as if they were one word. The words for 'the' work the same way: **le** for masculine (*le café*) and **la** for feminine (*la crêpe*). Before a vowel, both shorten to **l'** (*l'addition*, *l'omelette*), and in the plural, both become **les**.",
-              "## Describing your town",
-              "When someone asks *Qu'est-ce qu'il y a dans ta ville ?* ('What is there in your town?'), the key phrase is **Il y a…** which means both 'there is' and 'there are'. *Dans ma ville, il y a un cinéma et une piscine* ('In my town, there is a cinema and a swimming pool').",
-              "Useful places: *un cinéma*, *un parc*, *un marché* (a market), *un musée* (a museum), *un stade* (a stadium), *un centre commercial* (a shopping centre), *un château* (a castle), *une piscine* (a swimming pool), *une bibliothèque* (a library — not a bookshop, which is *une librairie*!), *une gare* (a train station), *une église* (a church), *une patinoire* (an ice rink), and *des magasins* (some shops). *Des* means 'some' and is used for plural nouns.",
-              "## Saying what there isn't",
-              "To say there isn't something, wrap **ne… pas** around the verb: *il n'y a pas*. But here's the rule that catches lots of people out: after a negative, *un*, *une* and *des* all change to **de** (or **d'** before a vowel). So: *Il y a un cinéma* becomes *Il **n'y a pas de** cinéma* ('There isn't a cinema'). *Il y a une piscine* becomes *Il n'y a pas de piscine*. *Il y a des magasins* becomes *Il n'y a pas de magasins*. And before a vowel: *Il n'y a pas d'église*.",
-              "## Saying where things are",
-              "To give directions or describe where things are, use: *à côté de* (next to), *en face de* (opposite), *près de* (near), *loin de* (far from) and *au centre-ville* (in the town centre). For example: *La bibliothèque est en face de la gare* ('The library is opposite the station').",
-              "## Giving your opinion",
-              "To get top marks, always add an opinion and a reason. You can describe your town with **C'est…** ('It's…'): *animé* (lively), *calme* (quiet), *joli* (pretty), *moderne* (modern), *historique* (historic), *ennuyeux* (boring) or *sale* (dirty). Use **parce que** ('because') to give a reason: *J'aime ma ville parce que c'est animé et il y a beaucoup de magasins* ('I like my town because it's lively and there are lots of shops'). Or be more critical: *Je n'aime pas ma ville parce qu'il n'y a pas de cinéma. C'est un peu ennuyeux pour les jeunes* ('I don't like my town because there isn't a cinema. It's a bit boring for young people').",
-              "## Putting it all together",
-              "Here's a short answer that would impress any French teacher: *J'habite à Bristol. C'est une grande ville historique. Il y a un musée, un stade et beaucoup de magasins, mais il n'y a pas de patinoire. J'aime aller au café avec mes amis. D'habitude, je prends un chocolat chaud et une crêpe !* Notice how it uses *il y a*, *il n'y a pas de*, an opinion and a connective. That's the formula: **what there is, what there isn't, and what you think**."
-            ],
-            "keywords": [
-              {
-                "term": "Je voudrais…",
-                "def": "I would like… (polite way to order)"
-              },
-              {
-                "term": "L'addition, s'il vous plaît",
-                "def": "The bill, please"
-              },
-              {
-                "term": "Il y a…",
-                "def": "There is… / There are…"
-              },
-              {
-                "term": "Il n'y a pas de…",
-                "def": "There isn't / aren't any… (un/une/des become de after a negative)"
-              },
-              {
-                "term": "un / une",
-                "def": "'a' — un for masculine nouns, une for feminine nouns"
-              },
-              {
-                "term": "en face de / à côté de",
-                "def": "opposite / next to"
-              }
-            ]
-          },
-          "questions": [
-            {
-              "q": "What is the most polite way to order a hot chocolate?",
-              "options": [
-                "Un chocolat chaud!",
-                "Je voudrais un chocolat chaud, s'il vous plaît.",
-                "Tu veux un chocolat chaud?",
-                "Donne-moi un chocolat chaud."
-              ],
-              "answer": 1,
-              "tag": "French: café",
-              "explain": "Je voudrais… s'il vous plaît ('I would like… please') is polite. 'Donne-moi' means 'give me', and 'Tu veux…?' means 'Do you want…?' — both wrong for ordering."
-            },
-            {
-              "q": "What does 'L'addition, s'il vous plaît' mean?",
-              "options": [
-                "Can I add sugar?",
-                "Another one, please",
-                "Where are the toilets?",
-                "The bill, please"
-              ],
-              "answer": 3,
-              "tag": "French: café",
-              "explain": "L'addition is the bill. A useful link: you 'add up' what you owe."
-            },
-            {
-              "q": "Which is correct?",
-              "options": [
-                "une café",
-                "un crêpe",
-                "une limonade",
-                "un piscine"
-              ],
-              "answer": 2,
-              "tag": "French: gender",
-              "explain": "Limonade is feminine, so it's une limonade. The others should be un café, une crêpe and une piscine. Learn each noun with its un or une."
-            },
-            {
-              "q": "What does 'Il y a' mean?",
-              "options": [
-                "There is / there are",
-                "He has",
-                "I like",
-                "It is"
-              ],
-              "answer": 0,
-              "tag": "French: town",
-              "explain": "Il y a means 'there is' or 'there are': Il y a un parc (there is a park), il y a des magasins (there are some shops)."
-            },
-            {
-              "q": "How do you say 'There isn't a swimming pool'?",
-              "options": [
-                "Il n'y a pas une piscine",
-                "Il y a pas piscine",
-                "Il n'y a une piscine pas",
-                "Il n'y a pas de piscine"
-              ],
-              "answer": 3,
-              "tag": "French: negatives",
-              "explain": "After a negative (ne… pas), un/une/des change to de. So it's il n'y a pas de piscine — not 'pas une piscine'."
-            },
-            {
-              "q": "What is 'une bibliothèque'?",
-              "options": [
-                "A bookshop",
-                "A cake shop",
-                "A library",
-                "A bakery"
-              ],
-              "answer": 2,
-              "tag": "French: town",
-              "explain": "Une bibliothèque is a library. Watch out: a bookshop is une librairie — a classic 'false friend'."
-            },
-            {
-              "q": "Why should you use 'vous' rather than 'tu' with a waiter?",
-              "options": [
-                "Vous is the polite form, used with adults you don't know",
-                "Tu is only used in writing",
-                "Vous means 'please'",
-                "Tu is only for talking about food"
-              ],
-              "answer": 0,
-              "tag": "French: café",
-              "explain": "Vous is polite (and also plural). Tu is for friends, family, children and pets. Using tu with a waiter can sound rude."
-            },
-            {
-              "q": "'La bibliothèque est en face de la gare.' Where is the library?",
-              "options": [
-                "Next to the station",
-                "Opposite the station",
-                "Far from the station",
-                "Inside the station"
-              ],
-              "answer": 1,
-              "tag": "French: town",
-              "explain": "En face de means 'opposite'. Next to is à côté de, and far from is loin de."
-            },
-            {
-              "q": "Which sentence includes an opinion and a reason?",
-              "options": [
-                "Il y a un parc.",
-                "J'habite à Leeds.",
-                "J'aime ma ville parce que c'est animé.",
-                "Il n'y a pas de cinéma."
-              ],
-              "answer": 2,
-              "tag": "French: town",
-              "explain": "J'aime… parce que c'est animé ('I like… because it's lively') gives an opinion (j'aime) and a reason (parce que…). Adding opinions and reasons is how to reach higher marks."
-            },
-            {
-              "q": "You order un café (€2.50) and un croissant (€1.50). The waiter says 'Ça fait quatre euros.' Is that right?",
-              "options": [
-                "Yes — €2.50 + €1.50 = €4",
-                "No — it should be quatorze euros",
-                "No — it should be trois euros",
-                "No — it should be cinq euros"
-              ],
-              "answer": 0,
-              "tag": "French: café",
-              "explain": "Quatre = 4, and €2.50 + €1.50 = €4.00. (Quatorze is 14, trois is 3 and cinq is 5.)"
-            }
-          ],
-          "reflect": [
-            "Write three sentences in French about a town you know: one with 'il y a', one with 'il n'y a pas de', and one giving your opinion with 'parce que'.",
-            "In English, explain the rule for what happens to un, une and des after 'il n'y a pas', and give an example."
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "sessions": [
-        {
-          "id": "2026-11-12-am",
-          "slot": "Morning",
-          "subject": "PRE",
-          "topic": "Is it rational to believe in God?",
-          "minutes": 20,
-          "read": {
-            "title": "Is it rational to believe in God?",
-            "intro": "One of the oldest questions people have asked. This isn't about who's right — it's about weighing up the arguments.",
-            "body": [
-              "Billions of people around the world believe in God, and billions do not. Thoughtful, intelligent people are found on both sides. Philosophers have argued about God's existence for thousands of years, and the debate is still going. In PRE, the aim is not to tell you what to believe. It is to understand the arguments, weigh them up, and be able to explain your own view and the views of people who disagree with you.",
-              "## What does 'rational' mean?",
-              "To be **rational** means to base your beliefs on **reasons**: logic and evidence. So the question is not 'Is God real?' — which nobody can prove either way — but 'Are there good reasons to believe in God, or good reasons not to?'",
-              "It helps to know some key words. A **theist** believes in God. An **atheist** believes there is no God. An **agnostic** believes we cannot know whether God exists — the word was invented by the biologist Thomas Huxley, a friend of Darwin, in 1869. The God most often discussed in these arguments is the God of Christianity, Judaism and Islam: all-powerful (**omnipotent**), all-knowing (**omniscient**), all-loving (**omnibenevolent**), and the creator of the universe.",
-              "## Argument 1: the first cause",
-              "Everything we see has a cause. You exist because of your parents; a tree exists because of a seed. But what caused the universe? If every cause has a cause before it, you get a never-ending chain going back for ever. Many philosophers find that idea impossible. So, the argument goes, there must have been a **first cause** that was not itself caused — and that, believers say, is God. This is called the **cosmological argument**. One famous version was written by **Thomas Aquinas**, an Italian monk and philosopher, in the 13th century.",
-              "Some believers point out that science supports part of this. The **Big Bang theory** says the universe had a beginning around 13.8 billion years ago. Interestingly, the scientist who first proposed it, **Georges Lemaître**, was a Catholic priest.",
-              "Critics reply with a simple question: if everything needs a cause, **what caused God?** If believers say God doesn't need a cause, why can't the universe itself just exist without one? Others argue that just because things *inside* the universe have causes, we can't be sure the universe as a whole needs one.",
-              "## Argument 2: design",
-              "In 1802, an English clergyman called **William Paley** asked his readers to imagine finding a watch lying on the ground. Unlike a stone, its parts fit together so precisely for a purpose — telling the time — that you would conclude it had a designer. Paley argued that living things, such as the human eye, are far more complex than any watch, so they must have a designer too: God. This is the **design argument** (or **teleological argument**). Some modern believers add that the laws of physics seem 'fine-tuned' for life: if gravity were slightly stronger or weaker, stars and planets could never have formed.",
-              "The biggest challenge to Paley came from science — you'll meet it properly in this afternoon's session. **Darwin's theory of natural selection** explains how complex living things can develop gradually, without anyone designing them, through small changes over millions of years. Critics also point out that nature contains things that seem badly designed — and a great deal of suffering. Some believers respond that God could have *used* evolution as a way of creating, so there's no contradiction between science and faith.",
-              "## Argument 3: religious experience",
-              "Many people say they have experienced God directly: through prayer, through a sense of overwhelming peace, or through a life-changing moment, such as Saul's conversion on the road to Damascus in the Bible. For believers, this is powerful personal evidence. If you trust your experience that a table is in front of you, why not trust your experience of God?",
-              "Critics say experiences can be explained in other ways — tiredness, emotion, the power of suggestion, or even brain chemistry — and that people of different religions experience very different things, which makes it hard to know which, if any, is real.",
-              "## Argument against: evil and suffering",
-              "The strongest argument against God's existence for many people is the **problem of evil**. It goes back to the ancient Greek philosopher **Epicurus**. If God is all-powerful, God could stop suffering. If God is all-loving, God would want to stop suffering. Yet suffering exists: children die of disease, earthquakes kill thousands. So, the argument says, an all-powerful, all-loving God cannot exist.",
-              "Believers have several replies. One is **free will**: God gave humans the freedom to choose, and much suffering comes from humans choosing to do wrong. Another is that suffering can help people develop courage, compassion and patience. Others say that humans are simply too limited to understand God's reasons. Critics answer that free will doesn't explain natural disasters or disease.",
-              "## Faith and reason",
-              "Some believers say the whole question misses the point. For them, belief in God is a matter of **faith**: trust that goes beyond what can be proved. The 19th-century Danish philosopher **Søren Kierkegaard** called it a 'leap of faith'. The French mathematician **Blaise Pascal** argued that believing is a sensible bet: if God exists, believers gain everything; if not, they lose very little. Critics reply that you can't simply choose to believe something, and that faith without evidence could justify believing anything at all. The philosopher **Bertrand Russell** made this point with his imaginary teapot orbiting the Sun — too small to be seen with any telescope. You can't disprove it, he said, but that doesn't make it reasonable to believe in it.",
-              "## Where does that leave us?",
-              "In the 2021 census, 46% of people in England and Wales described themselves as Christian and 37% said they had no religion — up from 25% ten years earlier. Belief is changing, but the arguments remain. A strong PRE answer doesn't just give one side: it explains the arguments **for** and **against**, evaluates how convincing each is, and reaches a reasoned conclusion of its own."
-            ],
-            "keywords": [
-              {
-                "term": "Rational",
-                "def": "Based on reasons — logic and evidence."
-              },
-              {
-                "term": "Theist / atheist / agnostic",
-                "def": "Believes in God / believes there is no God / believes we can't know."
-              },
-              {
-                "term": "Cosmological argument",
-                "def": "The universe must have a first cause, which is God."
-              },
-              {
-                "term": "Design argument",
-                "def": "The complexity and order of the world suggest a designer, which is God (e.g. Paley's watch)."
-              },
-              {
-                "term": "Problem of evil",
-                "def": "If God is all-powerful and all-loving, why does suffering exist?"
-              },
-              {
-                "term": "Faith",
-                "def": "Trust or belief that goes beyond what can be proved."
-              }
-            ]
-          },
-          "questions": [
-            {
-              "q": "What does it mean for a belief to be 'rational'?",
-              "options": [
-                "It is based on reasons: logic and evidence",
-                "It is believed by most people",
-                "It has been proved true",
-                "It comes from a religious book"
-              ],
-              "answer": 0,
-              "tag": "PRE: key terms",
-              "explain": "A rational belief is backed by reasons. You can hold a rational belief that later turns out wrong — the question is whether the reasons are good."
-            },
-            {
-              "q": "What is an agnostic?",
-              "options": [
-                "Someone who believes in many gods",
-                "Someone who believes there is no God",
-                "Someone who believes we cannot know whether God exists",
-                "A religious leader"
-              ],
-              "answer": 2,
-              "tag": "PRE: key terms",
-              "explain": "An agnostic says we can't know either way. An atheist believes there is no God. The word 'agnostic' was coined by Thomas Huxley in 1869."
-            },
-            {
-              "q": "Which argument says the universe needs a first cause?",
-              "options": [
-                "The design argument",
-                "The problem of evil",
-                "Pascal's wager",
-                "The cosmological argument"
-              ],
-              "answer": 3,
-              "tag": "Arguments for God",
-              "explain": "The cosmological argument (from 'cosmos', the universe) says the chain of causes must start somewhere, with an uncaused cause — God."
-            },
-            {
-              "q": "What was William Paley's watch analogy trying to show?",
-              "options": [
-                "That watches were invented by God",
-                "That complex things with a purpose suggest a designer",
-                "That time began with the Big Bang",
-                "That suffering has a purpose"
-              ],
-              "answer": 1,
-              "tag": "Arguments for God",
-              "explain": "If a watch's complex, purposeful design implies a watchmaker, Paley argued, then the far more complex natural world implies a designer: God."
-            },
-            {
-              "q": "How does Darwin's theory of natural selection challenge the design argument?",
-              "options": [
-                "It explains how complex living things can develop gradually without a designer",
-                "It proves God does not exist",
-                "It shows the universe has no beginning",
-                "It shows that watches evolved"
-              ],
-              "answer": 0,
-              "tag": "Arguments against God",
-              "explain": "Natural selection offers another explanation for complexity, so design isn't the only possibility. It doesn't disprove God — some believers think God works through evolution."
-            },
-            {
-              "q": "What is the problem of evil?",
-              "options": [
-                "Evil people can't be religious",
-                "Religions disagree about what evil is",
-                "Evil only exists in stories",
-                "If God is all-powerful and all-loving, it's hard to explain why suffering exists"
-              ],
-              "answer": 3,
-              "tag": "Arguments against God",
-              "explain": "The problem goes back to Epicurus: a God who could stop suffering and wanted to would stop it — yet suffering exists."
-            },
-            {
-              "q": "Which is a believer's response to the problem of evil?",
-              "options": [
-                "Suffering doesn't really exist",
-                "God gave humans free will, and much suffering comes from human choices",
-                "God is not powerful",
-                "Only animals suffer"
-              ],
-              "answer": 1,
-              "tag": "Arguments against God",
-              "explain": "The free will defence says a world with real choice must allow people to choose wrongly. Critics reply that it doesn't explain earthquakes or disease."
-            },
-            {
-              "q": "What is a weakness of the cosmological argument?",
-              "options": [
-                "It doesn't mention the universe",
-                "It was written too long ago",
-                "If everything needs a cause, it raises the question of what caused God",
-                "It relies on watches"
-              ],
-              "answer": 2,
-              "tag": "Arguments for God",
-              "explain": "If believers say God needs no cause, critics ask why the universe couldn't also exist without one. That's the main challenge to a first-cause argument."
-            },
-            {
-              "q": "What point was Bertrand Russell making with his imaginary teapot orbiting the Sun?",
-              "options": [
-                "Teapots are a good example of design",
-                "Something that can't be disproved isn't automatically reasonable to believe",
-                "Space is full of rubbish",
-                "Faith is always rational"
-              ],
-              "answer": 1,
-              "tag": "Faith and reason",
-              "explain": "You can't disprove a tiny invisible teapot, but that's no reason to believe in it. Russell argued the burden of proof lies with the person making the claim."
-            },
-            {
-              "q": "In England and Wales, 'no religion' rose from about 25% in 2011 to about 37% in 2021. By how many percentage points did it rise?",
-              "options": [
-                "12",
-                "62",
-                "37",
-                "1.5"
-              ],
-              "answer": 0,
-              "tag": "Data skills",
-              "explain": "37 − 25 = 12 percentage points. (62 would be adding them, and 1.5 is roughly how many times larger 37 is than 25.)"
-            }
-          ],
-          "reflect": [
-            "Choose one argument for God's existence and one argument against. Explain each in your own words.",
-            "Can someone be rational and still have faith? Give your own view with a reason, then explain how someone might disagree."
-          ]
-        },
-        {
-          "id": "2026-11-12-pm",
-          "slot": "Afternoon",
-          "subject": "Science",
-          "topic": "Evolution and natural selection",
-          "minutes": 20,
-          "read": {
-            "title": "Darwin's big idea: evolution by natural selection",
-            "intro": "How a five-year voyage, some finches and a lot of patient thinking changed how we see all life on Earth.",
-            "body": [
-              "In 1831, a 22-year-old Englishman called **Charles Darwin** set sail on a ship called HMS *Beagle*. He had not long left university, where he had trained to become a clergyman, but what he really loved was collecting beetles, rocks and fossils. The *Beagle*'s job was to map the coastline of South America, and Darwin went along as a naturalist. The voyage lasted almost five years. The ideas it gave him took more than twenty years to publish, and they changed science for ever.",
-              "## The puzzle of the Galápagos",
-              "In 1835 the *Beagle* reached the **Galápagos Islands**, a group of volcanic islands in the Pacific Ocean, about 1,000 km off the coast of Ecuador. Darwin noticed something odd. Each island had its own slightly different types of animals. The giant tortoises on one island had different-shaped shells from those on another. There were mockingbirds that differed from island to island. And there were many kinds of small birds — later known as **Darwin's finches** — with beaks of very different shapes and sizes.",
-              "Some finches had big, strong beaks, like nutcrackers, which were good for cracking hard seeds. Others had thin, pointed beaks, ideal for catching insects or probing flowers. Each beak seemed perfectly suited to the food available on that bird's island. These are examples of **adaptations**: features that help an organism survive in its environment.",
-              "Back in England, Darwin puzzled over why. At the time, most people believed that every species had been created separately in its present form and had never changed. But if that were true, why would each small island have its own slightly different version of a finch? Darwin began to suspect that the finches had all descended from a few birds that had arrived from South America long ago, and had gradually changed to suit each island.",
-              "## The idea of natural selection",
-              "Darwin's explanation is called **natural selection**. It rests on a few simple observations that anyone can check.",
-              "**1. Variation.** Individuals of the same species are not identical. Some finches have slightly bigger beaks than others; some rabbits run slightly faster; some plants survive frost better. Much of this variation is passed on from parents to offspring — today we know it is carried in genes, and that it comes from meiosis and fertilisation, which you learned about this week.",
-              "**2. Too many offspring.** Living things produce far more young than can possibly survive. A single cod can lay millions of eggs; a pair of rabbits can have dozens of babies a year. If they all survived, the world would soon be overrun.",
-              "**3. Competition.** So there is a **struggle for survival**. Individuals compete for food, water, space and mates, and many die from predators or disease before they can breed.",
-              "**4. Survival of the best adapted.** Individuals whose variations make them slightly better suited to their environment are more likely to survive. A finch with a beak that cracks seeds a little more easily gets more food in a hard year.",
-              "**5. Passing it on.** The survivors breed and pass on their useful characteristics to their offspring.",
-              "**6. Change over time.** Over many generations, the useful characteristics become more common in the population. The species gradually changes. This is **evolution**. Given enough time and enough change, a population may become so different that it forms a **new species**.",
-              "The phrase 'survival of the fittest' is often used for this, but 'fittest' does not mean the strongest or the most athletic. It means the best **fitted**, or suited, to the environment. In a snowy landscape, a white rabbit that is hard for foxes to spot may be 'fittest', even if it is smaller and slower than a brown one.",
-              "## A common mistake",
-              "Before Darwin, a French scientist called **Jean-Baptiste Lamarck** suggested that animals change during their own lives and pass those changes on. He thought giraffes got long necks by stretching to reach high leaves, and then had babies with slightly longer necks. We now know this is wrong. Stretching your neck doesn't change your genes, just as a weightlifter's big muscles don't get passed on to their children. In Darwin's explanation, giraffes born with slightly longer necks, by chance, could reach more food, survived better and had more young. The change happens in the **population** over generations, not in an individual during its life. Individuals don't evolve; populations do.",
-              "## Darwin goes public",
-              "Darwin knew his idea would be controversial, because it challenged the belief that all species had been created as they are. He spent years gathering evidence. Then, in 1858, he received a letter from another naturalist, **Alfred Russel Wallace**, who was working in South-East Asia and had come up with almost exactly the same idea. Their work was presented together that year, and in 1859 Darwin published his famous book, *On the Origin of Species*. It caused a sensation. Some religious leaders attacked it, while others came to accept it. Darwin carefully avoided saying much about humans in that book, but his later work argued that humans, too, had evolved.",
-              "## Evolution in action",
-              "You might think evolution is too slow to watch, but sometimes it can be measured. In the 1970s, two scientists, **Peter and Rosemary Grant**, studied finches on a tiny Galápagos island called Daphne Major. In 1977, a severe drought killed most of the plants, leaving mainly large, hard seeds. Most of the finches died. The survivors were mostly birds with larger, deeper beaks, which could crack the tough seeds. When they bred, their chicks had larger beaks on average than the population before the drought. The Grants had watched natural selection change a population in a single generation.",
-              "## Why it matters",
-              "Evolution by natural selection is one of the most important ideas in science. It explains why living things are so well suited to their environments, why species are related to each other, and how life has changed over billions of years — from simple single cells to the millions of species alive today. It is also why scientists worry about bacteria becoming resistant to antibiotics, which you will meet in Friday's session on the evidence for evolution."
-            ],
-            "keywords": [
-              {
-                "term": "Evolution",
-                "def": "The gradual change in the characteristics of a species over many generations."
-              },
-              {
-                "term": "Natural selection",
-                "def": "The process where individuals best suited to their environment survive, breed and pass on their characteristics."
-              },
-              {
-                "term": "Adaptation",
-                "def": "A feature that helps an organism survive in its environment, e.g. a seed-cracking beak."
-              },
-              {
-                "term": "Species",
-                "def": "A group of organisms that can breed together to produce fertile offspring."
-              },
-              {
-                "term": "Competition",
-                "def": "When organisms struggle for the same limited resources, such as food, water, space or mates."
-              },
-              {
-                "term": "Charles Darwin",
-                "def": "Naturalist (1809–1882) who explained evolution by natural selection in On the Origin of Species (1859)."
-              }
-            ]
-          },
-          "questions": [
-            {
-              "q": "Which islands did Darwin visit where he noticed finches with different beaks?",
-              "options": [
-                "The Canary Islands",
-                "The Falkland Islands",
-                "The Isle of Wight",
-                "The Galápagos Islands"
-              ],
-              "answer": 3,
-              "tag": "Darwin and the Galápagos",
-              "explain": "The Galápagos Islands, in the Pacific off Ecuador. Each island had its own varieties of finch, tortoise and mockingbird."
-            },
-            {
-              "q": "What is an adaptation?",
-              "options": [
-                "A feature that helps an organism survive in its environment",
-                "A change an animal makes during its life by practising",
-                "A type of fossil",
-                "A disease that kills a species"
-              ],
-              "answer": 0,
-              "tag": "Natural selection",
-              "explain": "Adaptations are inherited features that suit an organism to its environment, like a nutcracker beak for hard seeds or white fur in snow."
-            },
-            {
-              "q": "In natural selection, what does 'survival of the fittest' really mean?",
-              "options": [
-                "The strongest animals always win fights",
-                "The fastest animals live longest",
-                "Individuals best suited to their environment are most likely to survive and breed",
-                "Animals that exercise most survive"
-              ],
-              "answer": 2,
-              "tag": "Natural selection",
-              "explain": "'Fittest' means best fitted to the environment. A small white rabbit in the snow may be fitter than a big brown one, because foxes can't see it as easily."
-            },
-            {
-              "q": "Who came up with the idea of natural selection at the same time as Darwin?",
-              "options": [
-                "Isaac Newton",
-                "Alfred Russel Wallace",
-                "Jean-Baptiste Lamarck",
-                "Gregor Mendel"
-              ],
-              "answer": 1,
-              "tag": "Darwin and the Galápagos",
-              "explain": "Wallace independently reached the same idea, and their work was presented together in 1858. Lamarck had an earlier, incorrect theory."
-            },
-            {
-              "q": "Why is variation essential for natural selection?",
-              "options": [
-                "Without variation, all animals would be the same colour",
-                "Variation makes animals stronger",
-                "Variation stops competition",
-                "If all individuals were identical, none would be better suited than others, so nothing could be 'selected'"
-              ],
-              "answer": 3,
-              "tag": "Natural selection",
-              "explain": "Natural selection works by some individuals surviving better than others. That's only possible if they differ. This is where meiosis comes in: it creates the variation that selection acts on."
-            },
-            {
-              "q": "Lamarck said giraffes got long necks by stretching. What is wrong with this idea?",
-              "options": [
-                "Changes made during an animal's life don't change its genes, so they aren't passed on",
-                "Giraffes don't eat leaves",
-                "Giraffes' necks are actually short",
-                "Giraffes can't have babies"
-              ],
-              "answer": 0,
-              "tag": "Natural selection",
-              "explain": "Stretching doesn't alter genes, just as a weightlifter's muscles aren't inherited. Instead, giraffes born with slightly longer necks survived better and passed that feature on."
-            },
-            {
-              "q": "Rabbits in a snowy area vary in fur colour. Foxes hunt them. What would you expect after many generations?",
-              "options": [
-                "The rabbits will choose to grow white fur",
-                "The proportion of white-furred rabbits will increase",
-                "All the rabbits will become brown",
-                "Nothing will change"
-              ],
-              "answer": 1,
-              "tag": "Natural selection",
-              "explain": "White rabbits are harder to spot, so more survive to breed and pass on white fur. Over generations, white fur becomes more common. The rabbits don't choose anything — survival does the selecting."
-            },
-            {
-              "q": "What happened to Darwin's finches on Daphne Major after the 1977 drought?",
-              "options": [
-                "They all moved to another island",
-                "Small-beaked birds survived best",
-                "The average beak size of the next generation got larger",
-                "Their beaks stretched while they were eating"
-              ],
-              "answer": 2,
-              "tag": "Darwin and the Galápagos",
-              "explain": "Only large, hard seeds were left, so birds with bigger beaks survived and bred. Their chicks inherited bigger beaks, so the average went up — natural selection seen in one generation."
-            },
-            {
-              "q": "Which sentence about evolution is correct?",
-              "options": [
-                "An individual animal evolves during its lifetime",
-                "Animals evolve because they want to",
-                "Evolution only happened in the past",
-                "Populations evolve over many generations"
-              ],
-              "answer": 3,
-              "tag": "Natural selection",
-              "explain": "Individuals don't evolve; populations do, as the proportions of different characteristics change over generations. And evolution is still happening — the Grants' finches show that."
-            },
-            {
-              "q": "Darwin visited the Galápagos in 1835 and published On the Origin of Species in 1859. How long did he wait?",
-              "options": [
-                "14 years",
-                "24 years",
-                "34 years",
-                "4 years"
-              ],
-              "answer": 1,
-              "tag": "Data skills",
-              "explain": "1859 − 1835 = 24 years. Darwin spent those years collecting evidence because he knew his idea would be challenged."
-            }
-          ],
-          "reflect": [
-            "Explain the steps of natural selection using your own made-up example (for example, beetles, birds or plants). Use the words 'variation', 'survive' and 'pass on'.",
-            "Explain why a giraffe stretching its neck does not give its babies longer necks, and what really happened instead."
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "sessions": [
-        {
-          "id": "2026-11-13-am",
-          "slot": "Morning",
-          "subject": "Geography",
-          "topic": "The Amazon: why it's being cleared",
-          "minutes": 20,
-          "read": {
-            "title": "The Amazon: a rainforest under pressure",
-            "intro": "Why is the world's largest rainforest being cut down — and who gets to decide what happens to it?",
-            "body": [
-              "The Amazon is the largest tropical rainforest on Earth. It covers about 5.5 million square kilometres — more than twenty times the size of the UK — and about 60% of it lies in Brazil. It is home to around one in ten of all the known species of plants and animals on the planet, including jaguars, sloths, pink river dolphins and more than 16,000 species of tree. Hundreds of indigenous groups live there, some of whom have had almost no contact with the outside world. Yet every year, large areas of the forest are cut down. To understand why, you have to look at it from several points of view.",
-              "## Why the rainforest matters",
-              "You may have heard the Amazon called 'the lungs of the world', and the claim that it produces 20% of the world's oxygen. That's actually a myth: the forest uses up almost as much oxygen as it makes, as plants and animals respire and dead material rots. But the Amazon is vitally important for other reasons.",
-              "First, it is a huge **carbon store**. Its trees hold an enormous amount of carbon. When the forest is cut down and burned, that carbon is released into the air as carbon dioxide, adding to **climate change**.",
-              "Second, it makes its own rain. Trees draw water up from the soil and release it from their leaves, a process called **transpiration**. This moisture forms clouds that drop rain further across the forest — and huge 'flying rivers' of water vapour carry rain far to the south, to the farms and cities of southern Brazil. Fewer trees means less rain, both in the forest and beyond it.",
-              "Third, its **biodiversity** — the variety of life — is extraordinary. Many medicines have come from rainforest plants, and scientists believe there are countless species still undiscovered.",
-              "## How much has been lost?",
-              "Since 1970, around a fifth of Brazil's Amazon rainforest has been cleared. The rate of clearance has risen and fallen over time. In 2004, about 27,800 km² was cleared in a single year — an area larger than Wales. Strong action by the government then cut the rate dramatically, to about 4,600 km² in 2012. It rose again in the late 2010s, before falling sharply once more after 2023. Scientists use satellites to measure the loss each year, so these figures are carefully monitored.",
-              "## Why is it being cut down?",
-              "**Cattle ranching** is the biggest cause. Most cleared land is turned into pasture for beef cattle. Brazil is one of the world's largest beef exporters, and ranchers can make money quickly by clearing land and grazing animals on it.",
-              "**Commercial farming**, especially of **soya beans**, is another major cause. Brazil is the world's biggest exporter of soya, much of which is used to feed animals such as chickens and pigs in other countries, including the UK.",
-              "**Logging** removes valuable hardwood trees, such as mahogany, for furniture and building. Some logging is legal, but a great deal is illegal. Logging roads then open up the forest to settlers and ranchers.",
-              "**Mining** brings jobs and wealth. Carajás, in the Brazilian Amazon, is one of the largest iron ore mines in the world. Illegal gold miners have also invaded the forest and indigenous lands, using mercury that poisons rivers and the fish that local people eat.",
-              "**Roads** such as the Trans-Amazonian Highway, begun in the 1970s, cut deep into the forest. Wherever a road goes, settlers, loggers and farmers follow, clearing land on either side.",
-              "**Energy** projects also play a part. Brazil has built huge **hydroelectric dams** on Amazon rivers, such as Belo Monte, to generate electricity. They provide renewable energy for millions of people, but they flood large areas of forest and force people from their homes.",
-              "## The effects",
-              "Deforestation has serious effects. **Biodiversity** is lost as habitats are destroyed, and some species may become extinct before they are even discovered. **Climate change** is made worse by the carbon released. Rainforest soils are surprisingly thin and poor: most nutrients are held in the living plants, not the ground. Once the trees are removed, heavy rain washes the remaining nutrients away, a process called **leaching**, and the soil erodes. So cleared land often becomes unproductive within a few years, and farmers clear more forest. **Indigenous peoples** lose their land, their way of life and sometimes their lives in conflicts with loggers and miners.",
-              "Some scientists warn of a **tipping point**. If too much forest is lost — perhaps 20–25% — the remaining forest might not be able to make enough of its own rain, and large parts could dry out and turn into savanna grassland.",
-              "## Different points of view",
-              "This is where geography gets complicated. For a poor farming family, clearing a patch of forest might be the only way to grow food and earn money. For the Brazilian government, farming, mining and energy create jobs, pay for schools and hospitals, and help the country develop. Many Brazilians also point out that rich countries like the UK cut down most of their own forests centuries ago — by the early 1900s, only about 5% of Britain was woodland — so why should Brazil be told not to do the same? For indigenous people, the forest is home. For the rest of the world, its effect on the climate makes it everyone's business.",
-              "## Protecting the forest",
-              "There are ways to protect the Amazon while still allowing people to earn a living. Brazil has created large **protected areas** and **indigenous reserves**, where clearing is banned; studies show they slow deforestation. **Satellite monitoring** can spot illegal clearing within days. Since 2006, big soya traders have agreed not to buy soya grown on newly cleared rainforest. Other countries, such as Norway and Germany, have paid into an **Amazon Fund** to reward Brazil for reducing deforestation. **Sustainable** activities, such as harvesting Brazil nuts, açaí berries and rubber, and **ecotourism**, can make the forest worth more standing than cut down. In 2025, Brazil hosted the United Nations climate conference, COP30, in the Amazon city of Belém, putting the forest at the centre of world attention.",
-              "Whether these efforts succeed will depend on choices made by governments, companies and consumers — including the people who buy beef, soya and furniture in countries thousands of miles away."
-            ],
-            "keywords": [
-              {
-                "term": "Deforestation",
-                "def": "Cutting down or clearing large areas of forest."
-              },
-              {
-                "term": "Biodiversity",
-                "def": "The variety of plant and animal life in an area."
-              },
-              {
-                "term": "Carbon store",
-                "def": "Something that holds carbon, keeping it out of the atmosphere, e.g. trees."
-              },
-              {
-                "term": "Transpiration",
-                "def": "Water moving up through a plant and evaporating from its leaves."
-              },
-              {
-                "term": "Leaching",
-                "def": "When rain washes nutrients out of the soil."
-              },
-              {
-                "term": "Sustainable",
-                "def": "Meeting people's needs today without damaging the ability of future generations to meet theirs."
-              }
-            ]
-          },
-          "questions": [
-            {
-              "q": "What is the biggest cause of deforestation in the Amazon?",
-              "options": [
-                "Building schools",
-                "Cattle ranching",
-                "Ecotourism",
-                "Harvesting Brazil nuts"
-              ],
-              "answer": 1,
-              "tag": "Amazon: causes",
-              "explain": "Most cleared land in the Amazon becomes pasture for beef cattle. Soya farming, logging and mining are also major causes."
-            },
-            {
-              "q": "Is it true that the Amazon produces 20% of the world's oxygen?",
-              "options": [
-                "Yes, exactly 20%",
-                "Yes, it produces all the world's oxygen",
-                "No — it's a myth, because the forest uses almost as much oxygen as it makes",
-                "No — rainforests don't produce any oxygen"
-              ],
-              "answer": 2,
-              "tag": "Amazon: importance",
-              "explain": "The forest does produce oxygen by photosynthesis, but plants, animals and decay use almost all of it. The Amazon's real global importance is as a carbon store and rain-maker."
-            },
-            {
-              "q": "Why does cutting down the Amazon add to climate change?",
-              "options": [
-                "Carbon stored in the trees is released as carbon dioxide when they are burned or rot",
-                "Trees block the sun's heat",
-                "Cattle are colder than trees",
-                "Rivers get warmer without trees"
-              ],
-              "answer": 0,
-              "tag": "Amazon: effects",
-              "explain": "The trees are a huge carbon store. Burning or rotting releases that carbon as CO₂, a greenhouse gas."
-            },
-            {
-              "q": "Why does cleared rainforest land often become poor for farming within a few years?",
-              "options": [
-                "Cattle eat the soil",
-                "It is too cold for crops",
-                "Farmers are not allowed to use it",
-                "The soil is thin, and heavy rain washes the nutrients away (leaching)"
-              ],
-              "answer": 3,
-              "tag": "Amazon: effects",
-              "explain": "Most nutrients are in the living plants, not the soil. Once the trees go, rain leaches nutrients away, so farmers often clear more forest."
-            },
-            {
-              "q": "How do roads such as the Trans-Amazonian Highway increase deforestation?",
-              "options": [
-                "They are made of wood",
-                "They open up the forest to settlers, loggers and farmers",
-                "They block rivers",
-                "They cause earthquakes"
-              ],
-              "answer": 1,
-              "tag": "Amazon: causes",
-              "explain": "Roads give access. Once a road is built, people follow it into the forest and clear land on either side."
-            },
-            {
-              "q": "Why might the Brazilian government support some development in the Amazon?",
-              "options": [
-                "Because rainforests are useless",
-                "Because nobody lives there",
-                "Because it creates jobs and money that help the country develop",
-                "Because the UK told them to"
-              ],
-              "answer": 2,
-              "tag": "Amazon: viewpoints",
-              "explain": "Farming, mining and energy bring jobs and tax income for schools and hospitals. Good answers recognise that different groups have different, often reasonable, points of view."
-            },
-            {
-              "q": "Which of these is a sustainable way to use the rainforest?",
-              "options": [
-                "Harvesting Brazil nuts and açaí berries",
-                "Clearing land for cattle",
-                "Illegal gold mining",
-                "Burning trees to make space for soya"
-              ],
-              "answer": 0,
-              "tag": "Amazon: solutions",
-              "explain": "Harvesting nuts and fruit earns money while leaving the forest standing, so it can continue for generations."
-            },
-            {
-              "q": "What is meant by a 'tipping point' for the Amazon?",
-              "options": [
-                "The point where tourists stop visiting",
-                "The point where the forest is fully protected",
-                "The highest point in the Amazon",
-                "If too much forest is lost, the rest may not make enough rain and could turn to savanna"
-              ],
-              "answer": 3,
-              "tag": "Amazon: effects",
-              "explain": "The forest helps make its own rain. Lose too much, and the remaining forest could dry out — a change that might be impossible to reverse."
-            },
-            {
-              "q": "Deforestation was about 27,800 km² in 2004 and about 4,600 km² in 2012. Roughly what fraction of the 2004 rate was the 2012 rate?",
-              "options": [
-                "About a half",
-                "About a sixth",
-                "About a third",
-                "About a twentieth"
-              ],
-              "answer": 1,
-              "tag": "Data skills",
-              "explain": "4,600 ÷ 27,800 ≈ 0.17, which is about 1/6. In other words, the yearly loss fell by more than four-fifths."
-            },
-            {
-              "q": "The Amazon covers about 5.5 million km². About 60% is in Brazil. Roughly how much is that?",
-              "options": [
-                "About 0.6 million km²",
-                "About 33 million km²",
-                "About 2.2 million km²",
-                "About 3.3 million km²"
-              ],
-              "answer": 3,
-              "tag": "Data skills",
-              "explain": "60% of 5.5 million = 0.6 × 5.5 = 3.3 million km². A quick way: 10% is 0.55, so 60% is 6 × 0.55 = 3.3."
-            }
-          ],
-          "reflect": [
-            "Explain two reasons why the Amazon is being cleared, and why each matters to the people doing the clearing.",
-            "Should Brazil be allowed to use its rainforest to grow richer, as the UK did with its forests long ago? Give both sides, then your own view."
-          ]
-        },
-        {
-          "id": "2026-11-13-pm",
-          "slot": "Afternoon",
-          "subject": "Science",
-          "topic": "Evidence for evolution",
-          "minutes": 20,
-          "read": {
-            "title": "How do we know evolution happened?",
-            "intro": "Fossils, moths and superbugs: the evidence that convinced scientists — and how you can see evolution happening today.",
-            "body": [
-              "A good scientific theory needs evidence. When Darwin published *On the Origin of Species* in 1859, many people asked: how can you prove that species change over millions of years, if nobody was there to see it? Since then, scientists have collected evidence from rocks, from living animals, from history and even from inside our own cells. Together, it makes evolution one of the best-supported ideas in all of science.",
-              "## Evidence 1: fossils",
-              "**Fossils** are the remains or traces of living things from long ago, preserved in rock. They form when an organism is buried quickly, for example in mud at the bottom of a lake or sea. Over thousands of years, the hard parts, such as bones, shells and teeth, are slowly replaced by minerals, turning them to stone. Footprints, burrows and even fossilised dung can be preserved too.",
-              "Rocks are laid down in layers, with the oldest at the bottom. When scientists study the fossils in each layer, they see a clear pattern. The deepest, oldest rocks contain only simple life, like bacteria. Higher up come simple sea creatures, then fish, then animals that lived on land, and finally mammals and birds. Humans appear only in the very latest layers. This order is exactly what evolution predicts.",
-              "Some of the most exciting fossils are **transitional fossils**, which show features of two different groups. **Archaeopteryx**, found in Germany in 1861, just two years after Darwin's book, had feathers and wings like a bird, but also teeth, claws and a long bony tail like a small dinosaur. In 2004, scientists in the Canadian Arctic discovered **Tiktaalik**, a 375-million-year-old fish with a neck, strong fins with wrist-like bones, and lungs — a creature halfway between fish and land animals.",
-              "Britain played a big part in fossil hunting. In the early 1800s, **Mary Anning**, a young woman from Lyme Regis in Dorset, found spectacular fossils of ancient sea reptiles, such as ichthyosaurs, in the cliffs. Because she was a woman from a poor family, scientists of the time often failed to give her credit, but today she is recognised as one of the most important fossil hunters in history.",
-              "The fossil record isn't complete. Most living things never become fossils: soft bodies decay quickly, and the right conditions are rare. Many fossils have also been destroyed by movements of the Earth's crust, or simply haven't been found yet. That's why there are gaps — but every new fossil discovered has fitted the pattern.",
-              "## Evidence 2: similar body plans",
-              "Look at your own arm: one bone in the upper arm, two in the forearm, a cluster of wrist bones, and five fingers. Now look at the skeleton of a bat's wing, a whale's flipper, a bird's wing or a cat's front leg. They are used for flying, swimming and walking, yet they all have the same basic pattern of bones. Scientists call this the **pentadactyl limb** ('five-fingered limb'). The simplest explanation is that all these animals evolved from a shared ancestor that had this limb, and it was gradually adapted in different ways.",
-              "## Evidence 3: DNA",
-              "Since the discovery of the structure of DNA in 1953, scientists have been able to compare the genes of different species. The more closely related two species are, the more similar their DNA. Humans and chimpanzees share about 98–99% of their DNA, which shows that they share a recent common ancestor — not that humans are descended from chimps, but that both evolved from the same ancestor, around 6 to 7 million years ago. Humans share less DNA with mice, less again with fish, and less still with plants. These patterns match the 'family tree' that fossils show.",
-              "## Evidence 4: the peppered moth",
-              "Peppered moths live in Britain. Most were once pale with dark speckles, which camouflaged them on pale, lichen-covered tree trunks. A rare dark form also existed. During the **Industrial Revolution**, smoke and soot from factories killed the lichens and blackened tree trunks around cities like Manchester. Now the pale moths stood out, and birds ate them. The dark moths were camouflaged and survived. By the late 1800s, almost all the peppered moths around Manchester were dark.",
-              "In the 1950s, the scientist **Bernard Kettlewell** tested this by releasing moths and recording which ones birds caught. Then, after laws such as the **Clean Air Act of 1956** reduced pollution, the trees became paler again — and the pale form became common once more. It is a clear case of natural selection, happening in Britain within a human lifetime.",
-              "## Evidence 5: antibiotic resistance",
-              "The most worrying example of evolution today is happening in hospitals. **Antibiotics** are medicines that kill bacteria. But bacteria reproduce incredibly fast — in ideal conditions, some can divide every 20 minutes — and their DNA sometimes changes at random. These changes are called **mutations**. Very occasionally, a mutation makes a bacterium **resistant** to an antibiotic.",
-              "When a patient takes an antibiotic, it kills the non-resistant bacteria. The resistant ones survive, reproduce and pass on their resistance. Soon, a whole population of resistant bacteria can exist, and the antibiotic no longer works. **MRSA**, a 'superbug' resistant to several common antibiotics, evolved this way. This is natural selection in action, and it's why doctors don't prescribe antibiotics for colds (which are caused by viruses, not bacteria), and why patients are told to finish the full course.",
-              "## Putting it together",
-              "Each piece of evidence on its own is interesting. Together, they are powerful: fossils show change over time in the right order; body plans and DNA show species are related; and peppered moths and superbugs show natural selection happening right now. That's why evolution is accepted by scientists across the world, including many who are religious. As you saw in PRE, the arguments about what evolution means for belief in God continue — but the evidence that species evolve is overwhelming."
-            ],
-            "keywords": [
-              {
-                "term": "Fossil",
-                "def": "The preserved remains or traces of an organism from long ago, usually in rock."
-              },
-              {
-                "term": "Transitional fossil",
-                "def": "A fossil showing features of two different groups, e.g. Archaeopteryx (dinosaur and bird)."
-              },
-              {
-                "term": "Pentadactyl limb",
-                "def": "A limb with a five-digit bone pattern, shared by many vertebrates, e.g. human arms and bat wings."
-              },
-              {
-                "term": "Mutation",
-                "def": "A random change in DNA. Mutations create new variation."
-              },
-              {
-                "term": "Antibiotic",
-                "def": "A medicine that kills bacteria (but not viruses)."
-              },
-              {
-                "term": "Resistant",
-                "def": "Not affected by something, e.g. bacteria that an antibiotic can no longer kill."
-              }
-            ]
-          },
-          "questions": [
-            {
-              "q": "Why do the oldest rocks contain only simple life forms?",
-              "options": [
-                "Simple organisms were the only life that existed when those rocks formed",
-                "Complex animals sank to the bottom",
-                "Simple organisms fossilise more easily",
-                "The oldest rocks are too hot for complex life"
-              ],
-              "answer": 0,
-              "tag": "Evidence for evolution",
-              "explain": "Rock layers build up over time, so deeper layers are older. Simple life appears first, then more complex life — exactly the order evolution predicts."
-            },
-            {
-              "q": "What made Archaeopteryx such an important fossil?",
-              "options": [
-                "It was the first fossil ever found",
-                "It showed features of both dinosaurs and birds",
-                "It was found by Darwin",
-                "It was a fossil of a human"
-              ],
-              "answer": 1,
-              "tag": "Evidence for evolution",
-              "explain": "Archaeopteryx had feathers and wings like a bird, but teeth, claws and a bony tail like a dinosaur — a transitional fossil linking two groups."
-            },
-            {
-              "q": "Why are there gaps in the fossil record?",
-              "options": [
-                "Evolution stopped for a while",
-                "Scientists have hidden some fossils",
-                "Animals didn't exist at certain times",
-                "Most organisms never fossilise, and many fossils have been destroyed or not yet found"
-              ],
-              "answer": 3,
-              "tag": "Evidence for evolution",
-              "explain": "Fossilisation needs rare conditions, soft parts usually decay, and Earth movements destroy rocks. So the record is incomplete — but new finds keep fitting the pattern."
-            },
-            {
-              "q": "Human arms, bat wings and whale flippers have the same basic bone pattern. What does this suggest?",
-              "options": [
-                "They all evolved from a shared ancestor",
-                "They are all used for flying",
-                "Humans evolved from bats",
-                "It is just a coincidence"
-              ],
-              "answer": 0,
-              "tag": "Evidence for evolution",
-              "explain": "The same pentadactyl pattern, adapted for different jobs, is best explained by a common ancestor. Humans didn't evolve from bats; both evolved from an older shared ancestor."
-            },
-            {
-              "q": "Humans share about 98–99% of their DNA with chimpanzees. What does this show?",
-              "options": [
-                "Humans are descended from modern chimpanzees",
-                "Humans and chimpanzees share a recent common ancestor",
-                "Chimpanzees are evolving into humans",
-                "DNA is the same in all living things"
-              ],
-              "answer": 1,
-              "tag": "Evidence for evolution",
-              "explain": "Similar DNA means close relationship. Humans and chimps both evolved from a common ancestor about 6–7 million years ago — modern chimps aren't our ancestors."
-            },
-            {
-              "q": "Why did dark peppered moths become common near Manchester during the Industrial Revolution?",
-              "options": [
-                "The soot dyed the moths black",
-                "Pale moths moved away to the countryside",
-                "Dark moths were better camouflaged on sooty trees, so fewer were eaten by birds",
-                "Dark moths could fly faster"
-              ],
-              "answer": 2,
-              "tag": "Natural selection",
-              "explain": "Soot darkened the trees. Dark moths were harder for birds to see, so they survived and bred more, passing on the dark colour. The soot didn't change the moths' genes — that would be Lamarck's mistake."
-            },
-            {
-              "q": "What happened to peppered moths after the Clean Air Act of 1956 reduced pollution?",
-              "options": [
-                "They became extinct",
-                "All moths turned dark",
-                "Nothing changed",
-                "The pale form became common again"
-              ],
-              "answer": 3,
-              "tag": "Natural selection",
-              "explain": "As trees became paler again, the pale moths were camouflaged and the dark ones stood out, so selection reversed. That's strong evidence that the environment drives the change."
-            },
-            {
-              "q": "Put these in order to show how antibiotic resistance develops: (1) resistant bacteria survive and reproduce; (2) a random mutation makes one bacterium resistant; (3) the antibiotic kills non-resistant bacteria.",
-              "options": [
-                "1, 2, 3",
-                "3, 1, 2",
-                "2, 3, 1",
-                "2, 1, 3"
-              ],
-              "answer": 2,
-              "tag": "Antibiotic resistance",
-              "explain": "First a mutation creates resistance (2), then the antibiotic kills the others (3), leaving the resistant ones to multiply (1). Variation, selection, then inheritance."
-            },
-            {
-              "q": "Why shouldn't doctors prescribe antibiotics for a cold?",
-              "options": [
-                "Colds are caused by viruses, which antibiotics don't kill",
-                "Antibiotics make colds worse",
-                "Colds are caused by bacteria that are always resistant",
-                "Antibiotics only work in summer"
-              ],
-              "answer": 0,
-              "tag": "Antibiotic resistance",
-              "explain": "Antibiotics kill bacteria, not viruses. Using them when they can't help just gives bacteria in your body more chances to evolve resistance."
-            },
-            {
-              "q": "A bacterium divides every 20 minutes, and every new cell keeps dividing. Starting with one bacterium, how many will there be after 2 hours?",
-              "options": [
-                "6",
-                "12",
-                "32",
-                "64"
-              ],
-              "answer": 3,
-              "tag": "Data skills",
-              "explain": "2 hours = 120 minutes = 6 divisions. The number doubles each time: 1 → 2 → 4 → 8 → 16 → 32 → 64. That speed is why resistance can spread so quickly."
-            }
-          ],
-          "reflect": [
-            "Explain, step by step, how bacteria become resistant to an antibiotic. Use the words 'mutation', 'variation' and 'natural selection'.",
-            "Which piece of evidence for evolution do you find most convincing, and why?"
           ]
         }
       ]
