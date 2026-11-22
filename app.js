@@ -123,6 +123,14 @@
     if (!pack) h += '<div class="banner">No lessons loaded yet. Open the app once with signal to download this week.</div>';
     if (outbox) h += '<div class="banner">' + outbox + " result" + (outbox > 1 ? "s" : "") + " waiting to send — they'll go when you have signal.</div>";
 
+    const fb = pack && pack.feedback;
+    if (fb) {
+      const list = (items, mark) => (items || []).map((t) => '<li><span class="fb-mark">' + mark + "</span> " + inline(t) + "</li>").join("");
+      h += '<div class="card feedback"><h2>' + esc(fb.title || "Feedback") + "</h2>" +
+        (fb.score ? '<p class="fb-score">' + esc(fb.score) + "</p>" : "") +
+        (fb.well && fb.well.length ? '<h3>What went well</h3><ul class="fb">' + list(fb.well, "✓") + "</ul>" : "") +
+        (fb.next && fb.next.length ? '<h3>This week, try to…</h3><ul class="fb">' + list(fb.next, "→") + "</ul>" : "") + "</div>";
+    }
     if (resume && findSession(resume.id)) {
       const s = findSession(resume.id);
       h += "<h2>Carry on</h2>" + card(s, false, "resume");
@@ -240,7 +248,8 @@
     const ps = prompts(s), required = Array.isArray(s.reflect);
     if (!Array.isArray(run.reflections)) run.reflections = ps.map((_, k) => (k === 0 && run.reflection) || "");
     let h = header(s, "In your own words", 0.95);
-    h += ps.map((p, k) => '<p class="q">' + (ps.length > 1 ? (k + 1) + ". " : "") + inline(promptText(p)) +
+    h += ps.map((p, k) => (p.tip ? '<div class="tip"><strong>Before you write:</strong> ' + inline(p.tip) + "</div>" : "") +
+      '<p class="q">' + (ps.length > 1 ? (k + 1) + ". " : "") + inline(promptText(p)) +
       (isMarked(p) ? ' <span class="marks">(' + marksLabel(p) + ")</span>" : "") +
       '</p><textarea data-k="' + k + '" placeholder="' + (isMarked(p) ? "Aim for one clear point per mark…" : "A few sentences is plenty…") + '">' + esc(run.reflections[k] || "") + "</textarea>" +
       (required ? '<p class="small muted" id="wc' + k + '"></p>' : "")).join("");
