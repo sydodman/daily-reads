@@ -59,4 +59,7 @@ textarea{width:100%;min-height:120px;font:inherit;padding:12px;border-radius:12p
 .feedback h2{margin:0 0 4px} .feedback h3{font-size:.95rem;margin:12px 0 4px}
 .fb-score{font-weight:700;font-size:1.1rem;margin:0}
 .fb{list-style:none;padding:0;margin:0} .fb li{margin:4px 0} .fb-mark{font-weight:700;color:var(--accent)}
+.fig{margin:14px 0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-align:center}
+.fig svg{display:block;margin:0 auto;width:100%;max-width:320px;height:auto;color:var(--ink)}
+.fig figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
 .timer{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}

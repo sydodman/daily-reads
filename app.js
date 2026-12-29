@@ -17,7 +17,10 @@
   // ---------- helpers ----------
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const inline = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  // Diagrams come from our own week.json, so the SVG is trusted: { svg, caption }.
+  const figure = (f) => '<figure class="fig">' + f.svg + (f.caption ? "<figcaption>" + inline(f.caption) + "</figcaption>" : "") + "</figure>";
   function para(text) {
+    if (text && text.svg) return figure(text);
     if (text.startsWith("## ")) return "<h3>" + inline(text.slice(3)) + "</h3>";
     return "<p>" + inline(text) + "</p>";
   }
@@ -190,7 +193,7 @@
 
   function renderRead(s) {
     const rd = s.read || {};
-    const words = (rd.body || []).join(" ").split(/\s+/).length;
+    const words = (rd.body || []).filter((b) => typeof b === "string").join(" ").split(/\s+/).length;
     const minRead = Math.round(words / 250 * 60); // floor at a steady pace, so skipping straight to questions isn't possible
     let h = header(s, "Read", 0.05) + '<h1>' + esc(rd.title || s.topic) + "</h1>";
     if (rd.intro) h += '<p class="muted">' + inline(rd.intro) + "</p>";
@@ -216,7 +219,7 @@
   function renderQuestion(s) {
     const i = run.q, qq = s.questions[i], prev = run.answers[i];
     let h = header(s, "Question " + (i + 1) + " of " + s.questions.length, 0.1 + 0.8 * (i / s.questions.length));
-    h += '<p class="q">' + inline(qq.q) + "</p>";
+    h += '<p class="q">' + inline(qq.q) + "</p>" + (qq.fig ? figure(qq.fig) : "");
     h += qq.options.map((o, k) => {
       let cls = "opt";
       if (prev) { if (k === qq.answer) cls += " right"; else if (k === prev.chosen) cls += " wrong"; }
@@ -303,7 +306,7 @@
     if (wrong.length) {
       h += "<h2>Worth another look</h2>" + wrong.map((a) => {
         const q = s.questions[a.n - 1];
-        return '<div class="card"><p style="margin-top:0"><strong>' + inline(q.q) + "</strong></p><p class=\"small\">Answer: " + inline(q.options[q.answer]) + '</p><p class="small muted" style="margin-bottom:0">' + inline(q.explain || "") + "</p></div>";
+        return '<div class="card"><p style="margin-top:0"><strong>' + inline(q.q) + "</strong></p>" + (q.fig ? figure(q.fig) : "") + "<p class=\"small\">Answer: " + inline(q.options[q.answer]) + '</p><p class="small muted" style="margin-bottom:0">' + inline(q.explain || "") + "</p></div>";
       }).join("");
     }
     h += '<button class="btn secondary" id="reread">Re-read the article</button><button class="btn" id="home2">Done</button>';

@@ -1,0 +1,2105 @@
+{
+  "week": "2026-11-23",
+  "title": "Week 3 — Magnets, population & water",
+  "days": [
+    {
+      "date": "2026-11-23",
+      "sessions": [
+        {
+          "id": "2026-11-23-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Magnets and magnetic fields",
+          "minutes": 20,
+          "read": {
+            "title": "Invisible forces: magnets and magnetic fields",
+            "intro": "Your new science topic. Magnets push and pull without touching — here's how, and why the whole Earth is one giant magnet.",
+            "body": [
+              "Hold two magnets close together and you can feel something strange: an invisible push or pull, even though the magnets aren't touching. Magnets are everywhere in your life — in fridge doors, headphones, phone speakers, electric motors, credit cards and even the hard drives that store information. Over the next few science sessions, you'll find out how magnets work, how electricity can make a magnet, and how scientists investigate them. Let's start with the basics.",
+              "## Magnetic materials",
+              "Magnets don't attract everything. Only a few metals are **magnetic materials**: **iron**, **nickel** and **cobalt**, plus **steel**, which is mostly iron. Most other metals, such as **aluminium**, **copper**, **gold** and **silver**, are **not** magnetic. Neither are non-metals such as wood, plastic or glass.",
+              "This is useful. At recycling centres, giant magnets separate steel cans from aluminium cans, because only the steel ones stick. And here's a fun fact: British 1p and 2p coins made since 1992 are attracted to a magnet, because they are made of steel with a thin copper coating.",
+              "A common mistake is to think all metals are magnetic. If an exam asks why a magnet picks up a nail but not a drinks can, the answer is that the nail contains **iron** (a magnetic material), but the can is **aluminium**, which is not magnetic.",
+              "## Poles: attract and repel",
+              "Every magnet has two ends called **poles**: a **north pole** (N) and a **south pole** (S). The magnetic force is strongest at the poles. When you bring two magnets together, there's a simple rule: **like poles repel** (N and N push apart; S and S push apart), and **unlike poles attract** (N and S pull together).",
+              "A magnet will attract a magnetic material, such as an iron nail, whichever end you use. But only another **magnet** can **repel** a magnet. So the only sure way to test whether an object is a magnet (rather than just a magnetic material) is to see if it repels a magnet.",
+              "Magnetism is a **non-contact force**: it acts across a gap, without the objects touching. Gravity and static electricity are non-contact forces too. Friction and air resistance, by contrast, are contact forces.",
+              "## Magnetic fields",
+              "The region around a magnet where it can push or pull magnetic materials is called its **magnetic field**. You can't see a field, but you can show its shape in two ways.",
+              "The first is to sprinkle **iron filings** onto a sheet of paper placed over a magnet. The tiny filings line up along the field, forming curved lines from one pole to the other.",
+              "The second is to use a **plotting compass**: a small compass whose needle is itself a tiny magnet. Place it near the magnet, mark the direction the needle points, move the compass along, and repeat. Joining the marks gives you a **field line**.",
+              "Scientists draw magnetic fields using **field lines** with arrows. The rules for drawing them are worth learning: field lines go **from the north pole to the south pole**; they **never cross**; and the **closer together** the lines are, the **stronger** the field. That's why the lines bunch together at the poles, where the force is strongest.",
+              "## Temporary and permanent magnets",
+              "A **permanent magnet**, such as a fridge magnet, keeps its magnetism. But if you hang an iron paperclip from a magnet, the paperclip itself becomes a magnet and can pick up another paperclip. This is **induced magnetism**. Take the magnet away and the iron paperclips quickly lose their magnetism; they were only **temporary magnets**. Steel is different: it's harder to magnetise, but it keeps its magnetism, which is why permanent magnets are often made of steel or special alloys.",
+              "## The Earth is a magnet",
+              "Deep inside the Earth is a core of iron and nickel. Movements in the molten outer core create a huge magnetic field around the whole planet, as if there were a giant bar magnet inside it. That's why a **compass** works: its needle lines up with the Earth's magnetic field, and its north-seeking end points towards the Earth's **magnetic north**.",
+              "Here's a puzzle: if the north pole of a compass needle is attracted towards the Earth's magnetic north, and unlike poles attract, then the Earth's magnetic pole in the Arctic must actually be a magnetic **south** pole! It's called 'north' because of where it is, not what kind of pole it is.",
+              "People have used compasses for navigation for around a thousand years. Early Chinese compasses used **lodestone**, a naturally magnetic rock. The compass let sailors find their way even when clouds hid the Sun and stars.",
+              "The Earth's field also protects us. The Sun constantly sends out streams of charged particles. The magnetic field steers most of them away from the Earth, but near the poles some get through and crash into gases in the atmosphere, making them glow. The result is the beautiful **aurora** — the northern lights — which can sometimes be seen from Scotland and even southern England. Many animals, such as sea turtles and migrating birds, are thought to sense the Earth's field and use it to find their way across thousands of kilometres."
+            ],
+            "keywords": [
+              {
+                "term": "Magnetic material",
+                "def": "A material attracted by a magnet: iron, nickel, cobalt and steel."
+              },
+              {
+                "term": "Poles",
+                "def": "The ends of a magnet (north and south), where the force is strongest. Like poles repel; unlike poles attract."
+              },
+              {
+                "term": "Magnetic field",
+                "def": "The region around a magnet where it exerts a force on magnetic materials."
+              },
+              {
+                "term": "Field lines",
+                "def": "Lines showing a magnetic field. They go from N to S, never cross, and are closest where the field is strongest."
+              },
+              {
+                "term": "Induced magnetism",
+                "def": "When a magnetic material becomes a temporary magnet because it's in a magnetic field."
+              },
+              {
+                "term": "Non-contact force",
+                "def": "A force that acts without objects touching, e.g. magnetism or gravity."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Which of these is a magnetic material?",
+              "options": [
+                "Copper",
+                "Aluminium",
+                "Nickel",
+                "Gold"
+              ],
+              "answer": 2,
+              "tag": "Magnetism",
+              "explain": "The magnetic materials are iron, nickel and cobalt (and steel, which is mostly iron). Copper, aluminium and gold are not magnetic."
+            },
+            {
+              "q": "What happens when the north poles of two magnets are pushed together?",
+              "options": [
+                "They attract",
+                "They repel",
+                "Nothing happens",
+                "They stick together and become one magnet"
+              ],
+              "answer": 1,
+              "tag": "Magnetism",
+              "explain": "Like poles repel. Unlike poles (N and S) attract."
+            },
+            {
+              "q": "A magnet picks up a nail but not a drinks can. What is the best explanation?",
+              "options": [
+                "The nail contains iron, a magnetic material; the can is aluminium, which isn't magnetic",
+                "The can is too heavy",
+                "All metals are magnetic except cans",
+                "The nail is a magnet"
+              ],
+              "answer": 0,
+              "tag": "Magnetism",
+              "explain": "Only iron, nickel, cobalt and steel are attracted. The nail has iron in it; the can is aluminium."
+            },
+            {
+              "q": "How can you be sure an object is a magnet, not just a magnetic material?",
+              "options": [
+                "It is attracted to a magnet",
+                "It is made of metal",
+                "It is heavy",
+                "It repels a magnet"
+              ],
+              "answer": 3,
+              "tag": "Magnetism",
+              "explain": "Magnetic materials and magnets are both attracted to a magnet. Only another magnet can repel one, so repulsion is the test."
+            },
+            {
+              "q": "In which direction do magnetic field lines point?",
+              "options": [
+                "From south to north",
+                "From north to south",
+                "Towards the centre of the magnet",
+                "In circles that never touch the poles"
+              ],
+              "answer": 1,
+              "tag": "Magnetic fields",
+              "explain": "Field lines go from the north pole to the south pole. Remember: N to S, never cross, closer together means stronger."
+            },
+            {
+              "q": "On a field diagram, where is the magnetic field strongest?",
+              "options": [
+                "Where the field lines are furthest apart",
+                "In the middle of the magnet's side",
+                "Where the field lines are closest together, at the poles",
+                "Far away from the magnet"
+              ],
+              "answer": 2,
+              "tag": "Magnetic fields",
+              "explain": "Closer field lines mean a stronger field. They bunch together at the poles, where the force is strongest."
+            },
+            {
+              "q": "Which is a non-contact force?",
+              "options": [
+                "Friction",
+                "Air resistance",
+                "A push from your hand",
+                "Magnetism"
+              ],
+              "answer": 3,
+              "tag": "Magnetism",
+              "explain": "Magnetism acts across a gap without touching, like gravity. Friction, air resistance and pushes need contact."
+            },
+            {
+              "q": "An iron paperclip hanging from a magnet can pick up another paperclip. When the magnet is removed, the clips fall apart. Why?",
+              "options": [
+                "The magnet induced temporary magnetism in the iron clips",
+                "Iron is a permanent magnet",
+                "The clips were glued",
+                "Gravity stopped working"
+              ],
+              "answer": 0,
+              "tag": "Magnetism",
+              "explain": "This is induced magnetism. Iron becomes a temporary magnet in a magnetic field but quickly loses it when the magnet is taken away."
+            },
+            {
+              "q": "Why does a compass needle point north?",
+              "options": [
+                "It is attracted by the Sun",
+                "It lines up with the Earth's magnetic field",
+                "It is pulled by gravity",
+                "Compasses are built facing north"
+              ],
+              "answer": 1,
+              "tag": "Magnetic fields",
+              "explain": "The Earth's molten iron core creates a magnetic field, and the compass needle (a small magnet) lines up with it."
+            },
+            {
+              "q": "In a test, a magnet picked up 12 paperclips at 1 cm, 6 at 2 cm and 3 at 3 cm. What is the pattern?",
+              "options": [
+                "The number of clips doubles each extra centimetre",
+                "The number of clips stays the same",
+                "The number of clips halves for each extra centimetre",
+                "Distance doesn't matter"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "12 → 6 → 3: each extra centimetre halves the number. Describing a pattern with numbers ('halves each time') gets more marks than just 'goes down'."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "A magnet attracts a steel paperclip and an iron nail, but not an aluminium can or a copper coin. Explain why.",
+              "marks": 2,
+              "tip": "2 marks = 2 points. Say which materials are magnetic and why the others aren't. Use the words 'magnetic material' and name the metals.",
+              "points": [
+                "Steel and iron are magnetic materials (steel contains iron)",
+                "Aluminium and copper are not magnetic materials"
+              ],
+              "model": "Steel and iron are **magnetic materials** (steel is mostly iron), so the magnet attracts them. Aluminium and copper are **not magnetic materials**, so the magnet has no effect on them."
+            },
+            {
+              "q": "Describe the magnetic field around a bar magnet, and how you could show its shape.",
+              "marks": 3,
+              "tip": "3 marks = 3 separate facts. Use the words 'field lines', 'north to south' and 'strongest'. Then name a way to show the field.",
+              "points": [
+                "Field lines go from the north pole to the south pole (curving round the magnet)",
+                "The field is strongest at the poles, where field lines are closest together",
+                "It can be shown with iron filings or a plotting compass"
+              ],
+              "model": "The field is shown by **field lines** that curve from the **north pole to the south pole**. The field is **strongest at the poles**, where the lines are **closest together**. You can show its shape by sprinkling **iron filings** on paper over the magnet, or by moving a **plotting compass** around it and marking the direction of the needle."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-23-pm",
+          "slot": "Afternoon",
+          "subject": "Geography",
+          "topic": "Population growth in developing countries",
+          "minutes": 20,
+          "read": {
+            "title": "Eight billion and counting: why populations grow",
+            "intro": "Why is the population growing fastest in the world's poorest countries — and why did Brazil's families shrink so quickly?",
+            "body": [
+              "In November 2022, the United Nations announced that the world's population had passed **8 billion**. In 1950 it was about 2.5 billion. But the growth isn't spread evenly. In the UK, the population is growing slowly, and the average woman has fewer than two children. In Niger, in West Africa, the average woman has around six. Understanding why helps explain a lot about development.",
+              "## Birth rates, death rates and natural increase",
+              "Geographers measure population change using two key figures. The **birth rate** is the number of babies born each year for every 1,000 people. The **death rate** is the number of people who die each year for every 1,000 people. The difference between them is the **natural increase**.",
+              "**Natural increase = birth rate − death rate.** If a country has a birth rate of 40 and a death rate of 10, its natural increase is 40 − 10 = **30 per 1,000**, which is 3% a year. That might not sound like much, but a population growing by 3% a year doubles in about 23 years. If the death rate were higher than the birth rate, the natural increase would be negative, and the population would shrink (unless people moved in).",
+              "Another measure you'll see is the **fertility rate**: the average number of children a woman has in her lifetime. A fertility rate of about 2.1 keeps a population stable, because it replaces both parents (the extra 0.1 allows for children who die young).",
+              "## Why are birth rates high in many developing countries?",
+              "There are several reasons, and they're often linked.",
+              "**Children as workers.** In farming families, children help in the fields, fetch water and look after animals, so more children can mean more help.",
+              "**Security in old age.** Where there are no pensions, parents rely on their children to look after them when they grow old.",
+              "**High infant mortality.** If many babies die before their first birthday, parents may have more children to make sure some survive.",
+              "**Less access to contraception and family planning.** Health services may be far away or expensive.",
+              "**Girls' education.** Where girls leave school early and marry young, they tend to have more children. Studies around the world show that the more years girls spend in school, the fewer children they have later, and the healthier those children are. Many geographers think educating girls is the single most powerful way to slow population growth.",
+              "**Culture and religion** can also encourage large families.",
+              "## Why are death rates falling?",
+              "In almost every country, death rates have fallen sharply since 1950, thanks to **vaccinations**, **clean water**, better **sanitation**, more reliable **food supplies** and **healthcare**. When death rates fall but birth rates stay high, the population grows very quickly. That is what is happening in many of the world's poorest countries today.",
+              "## The Demographic Transition Model",
+              "Geographers use the **Demographic Transition Model** (DTM) to show how a country's population changes as it develops. It has five stages.",
+              "**Stage 1:** birth and death rates are both high, so the population stays small. No country is in stage 1 today. **Stage 2:** death rates fall quickly (because of better food, water and healthcare), but birth rates stay high, so the population grows rapidly. **Stage 3:** birth rates start to fall too, so growth slows. **Stage 4:** birth and death rates are both low, so the population is stable. The UK is in stage 4. **Stage 5:** birth rates fall below death rates, so the population starts to shrink. Japan and Italy are examples.",
+              "Countries like Niger are in late stage 2 or early stage 3, with very rapid growth. Most countries are somewhere in stages 3 and 4.",
+              "## Brazil: a fast transition",
+              "Brazil shows how quickly things can change. In 1960, the average Brazilian woman had about **6 children**. Today it's about **1.6** — below the 2.1 needed to keep a population stable, and close to the UK's figure. That's one of the fastest falls ever recorded. Why? As Brazil **urbanised**, children became more expensive to raise in cities, and less useful as farm workers. More **girls stayed in school** and more women went out to work. **Contraception** became widely available. And as **infant mortality fell**, parents no longer needed to have many children to be sure some survived. Popular TV soap operas, showing small, modern families, may even have played a part!",
+              "Brazil is now in stage 4 of the DTM. Its next challenge is an **ageing population**: as people live longer and fewer babies are born, there will be more older people to support, which is already the situation in the UK.",
+              "## Population pyramids",
+              "A **population pyramid** is a type of graph showing how many males and females there are in each age group. A country with a high birth rate, like Niger, has a pyramid with a very **wide base** (lots of children) that narrows quickly towards the top (few older people). A country like the UK has a **narrower base** and straighter sides, with many more people in older age groups. When you describe a pyramid, always say what the shape shows, and quote numbers from it."
+            ],
+            "keywords": [
+              {
+                "term": "Birth rate / death rate",
+                "def": "Births / deaths per year for every 1,000 people."
+              },
+              {
+                "term": "Natural increase",
+                "def": "Birth rate minus death rate."
+              },
+              {
+                "term": "Fertility rate",
+                "def": "The average number of children a woman has. About 2.1 keeps a population stable."
+              },
+              {
+                "term": "Demographic Transition Model",
+                "def": "A five-stage model showing how birth and death rates change as a country develops."
+              },
+              {
+                "term": "Population pyramid",
+                "def": "A graph showing the number of males and females in each age group."
+              },
+              {
+                "term": "Ageing population",
+                "def": "When the proportion of older people in a population increases."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How do you calculate natural increase?",
+              "options": [
+                "Birth rate + death rate",
+                "Birth rate − death rate",
+                "Death rate − birth rate",
+                "Birth rate × death rate"
+              ],
+              "answer": 1,
+              "tag": "Population",
+              "explain": "Natural increase = birth rate − death rate. If it's positive, the population grows; if negative, it shrinks."
+            },
+            {
+              "q": "A country has a birth rate of 38 and a death rate of 9 (per 1,000). What is its natural increase?",
+              "options": [
+                "47 per 1,000",
+                "4.2 per 1,000",
+                "29 per 1,000",
+                "9 per 1,000"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "38 − 9 = 29 per 1,000 people per year (2.9%). Adding them (47) is the most common mistake."
+            },
+            {
+              "q": "Which is a reason birth rates are often high in developing countries?",
+              "options": [
+                "Children can help with farm work and care for parents in old age",
+                "Everyone has a pension",
+                "Contraception is easy to get everywhere",
+                "Infant mortality is very low"
+              ],
+              "answer": 0,
+              "tag": "Population",
+              "explain": "Where there are no pensions and families farm, children are a source of help and security. Low infant mortality and easy contraception would lower birth rates."
+            },
+            {
+              "q": "What is often described as the most powerful way to reduce high birth rates?",
+              "options": [
+                "Building more roads",
+                "Banning marriage",
+                "Educating girls",
+                "Raising taxes"
+              ],
+              "answer": 2,
+              "tag": "Population",
+              "explain": "The more years girls spend in school, the later they tend to marry and the fewer children they have. It also improves children's health."
+            },
+            {
+              "q": "In stage 2 of the Demographic Transition Model, what happens?",
+              "options": [
+                "Both rates are low",
+                "Birth rate falls below death rate",
+                "Both rates are high and the population is small",
+                "Death rate falls quickly but birth rate stays high, so the population grows rapidly"
+              ],
+              "answer": 3,
+              "tag": "Population",
+              "explain": "Better food, water and healthcare cut deaths, but births stay high for a while — so growth is rapid."
+            },
+            {
+              "q": "Which DTM stage is the UK in?",
+              "options": [
+                "Stage 4: low birth and death rates",
+                "Stage 1",
+                "Stage 2",
+                "Stage 3"
+              ],
+              "answer": 0,
+              "tag": "Population",
+              "explain": "The UK has low birth and death rates and a fairly stable population, which is stage 4."
+            },
+            {
+              "q": "What does a population pyramid with a very wide base show?",
+              "options": [
+                "Lots of older people",
+                "A high birth rate, with lots of children",
+                "A shrinking population",
+                "Equal numbers in every age group"
+              ],
+              "answer": 1,
+              "tag": "Population",
+              "explain": "A wide base means many young children, so the birth rate is high. Niger's pyramid looks like this."
+            },
+            {
+              "q": "Which helped Brazil's fertility rate fall so fast?",
+              "options": [
+                "Infant mortality rising",
+                "Fewer girls going to school",
+                "Most people moving to the countryside",
+                "Urbanisation, more girls in school and access to contraception"
+              ],
+              "answer": 3,
+              "tag": "Population",
+              "explain": "In cities, children cost more and aren't needed as farm workers; education and contraception also let women choose smaller families."
+            },
+            {
+              "q": "Brazil's fertility rate fell from about 6 to about 1.6. Roughly what fraction of the 1960 level is today's?",
+              "options": [
+                "About a quarter",
+                "About a half",
+                "About three-quarters",
+                "About a tenth"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "1.6 ÷ 6 ≈ 0.27, close to a quarter (0.25). 'What fraction' means divide the new value by the old value."
+            },
+            {
+              "q": "Which fertility rate would keep a population roughly stable?",
+              "options": [
+                "1.0",
+                "6.0",
+                "4.0",
+                "About 2.1"
+              ],
+              "answer": 3,
+              "tag": "Population",
+              "explain": "About 2.1 children per woman replaces both parents, with a little extra for children who die young."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Explain why birth rates are often high in developing countries.",
+              "marks": 3,
+              "tip": "3 marks = 3 different reasons. For each one, add 'because…' to explain it. Don't just list them.",
+              "points": [
+                "Children as workers / help on farms (explained)",
+                "Security in old age because there are no pensions (explained)",
+                "High infant mortality, so parents have more to ensure some survive",
+                "Lack of contraception / family planning",
+                "Girls leave school early / marry young",
+                "Culture or religion"
+              ],
+              "model": "Firstly, in farming families children can **work** in the fields and fetch water, **because** extra hands mean more food. Secondly, there are often **no pensions**, so parents need children to **look after them in old age**. Thirdly, **infant mortality** is high, so parents have more children **because** they expect some may die young."
+            },
+            {
+              "q": "Using numbers, describe how Brazil's fertility rate has changed since 1960, and explain two reasons for the change.",
+              "marks": 4,
+              "tip": "4 marks: quote BOTH numbers (then and now), then give TWO reasons, each with 'because' or 'which means'.",
+              "points": [
+                "Quotes the change: from about 6 children per woman in 1960 to about 1.6 today",
+                "Reason 1 (e.g. urbanisation — children cost more / aren't needed as farm workers)",
+                "Reason 2 (e.g. girls' education, women working, contraception, falling infant mortality)",
+                "Each reason explained, not just named"
+              ],
+              "model": "Brazil's fertility rate fell from about **6 children per woman in 1960** to about **1.6 today**. One reason is **urbanisation**: in cities, children are **more expensive** to raise and **aren't needed as farm workers**, so families chose to have fewer. Another reason is that more **girls stayed in school** and women went out to work, **which means** they married later and had fewer children."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "sessions": [
+        {
+          "id": "2026-11-24-am",
+          "slot": "Morning",
+          "subject": "Maths",
+          "topic": "Reading numbers in data",
+          "minutes": 20,
+          "read": {
+            "title": "Making sense of the numbers",
+            "intro": "Your doubling is now spot on! This session tackles the number questions that still cost marks last week: percentages of amounts, fractions of totals and percentage points.",
+            "body": [
+              "Last week you got every doubling question right, and your jacket-price working was excellent. Brilliant progress. But seven multiple-choice questions across science, geography and history were still lost on numbers: increasing by a percentage, working out what fraction one number is of another, and remembering that percentages add up to 100. This session fixes each one with a method you can use every time.",
+              "## 1. Increasing by a percentage",
+              "Question: increase 60 by 20%. Last week, the answer chosen was 62 — which is 60 + 2. The trap is treating '20%' as if it were '2'. A percentage is always a percentage **of something**, so you have to work it out first.",
+              "**Method A (two steps):** find 20% of 60, then add it on. 10% of 60 is 6, so 20% is 12. Then 60 + 12 = **72**.",
+              "**Method B (multiplier):** increasing by 20% means you end up with 120% of the original, which is 1.2 times as much. So 60 × 1.2 = **72**.",
+              "For a decrease, take it off instead: decrease 60 by 20% → 60 − 12 = 48, or 60 × 0.8 = 48.",
+              "## 2. Small percentages of big numbers",
+              "What is 0.7% of £2,000 billion? Big numbers and decimals look scary, but use the same building blocks. **1%** means divide by 100: 1% of 2,000 is 20. Then **0.1%** is a tenth of that: 2. So **0.7%** is 7 × 2 = **£14 billion**. Always do a sense check: 0.7% is less than 1%, so the answer must be less than 20. If you got 140, you'd know something had gone wrong.",
+              "## 3. Percentages that add up to 100",
+              "When a whole is split into parts, the parts add up to 100%. In Brazil, about 9% of workers are in farming and about 20% in industry. What percentage are in services? 100 − 9 − 20 = **71%**. Last week the answer chosen was 29%, which is 9 + 20 — the total of the *other* two sectors, not services. Before you answer, ask yourself: 'Which part does the question want?'",
+              "The same idea worked in the DNA question. If 30% of the bases are A, then T (which always pairs with A) is also 30%. That's 60% together, which leaves 100 − 60 = 40% for C and G. They pair too, so they're equal: C is **20%**. Break the problem into steps and write each one down.",
+              "## 4. What fraction is it?",
+              "Questions like 'roughly what fraction is…' need a **division**: **part ÷ whole**. In 1938, the British Empire ruled about 458 million people when the world population was about 2,300 million. What fraction is that? 458 ÷ 2,300. Round to make it easier: 460 ÷ 2,300 = 46 ÷ 230 = 0.2. And 0.2 is **one fifth**.",
+              "It helps to know these by heart: **1/2 = 0.5 = 50%**; **1/3 ≈ 0.33 = 33%**; **1/4 = 0.25 = 25%**; **1/5 = 0.2 = 20%**; **1/6 ≈ 0.17 = 17%**; **1/10 = 0.1 = 10%**; **3/4 = 0.75 = 75%**. Once you have a decimal, match it to the nearest fraction in the list.",
+              "Example: Brazil's farm workers fell from about 60% to about 9%. What fraction of the old share is the new one? 9 ÷ 60 = 0.15. The nearest fraction from the list is 1/6 (0.17).",
+              "## 5. 'How many times' means divide",
+              "There are about 2.7 million grey squirrels and 287,000 red squirrels in the UK. How many times more greys? Divide the bigger by the smaller: 2,700,000 ÷ 287,000. Round first: 2,700 ÷ 300 = 9. About **9 times**. Rounding to friendly numbers before dividing makes these much quicker.",
+              "## 6. Percentage points (again!)",
+              "This one has come up three weeks running, so it's worth one more look. If support rises from **20% to 30%**: it has gone up by **10 percentage points** (just subtract: 30 − 20). But as a share of the original 20%, it has gone up by 10 ÷ 20 × 100 = **50%**. If a question says 'percentage points', subtract. If it says 'percentage increase', divide by the original.",
+              "Similarly, if UK aid falls from 0.7% to 0.5% of national income, it has fallen by **0.2 percentage points**, which is a cut of about 29% of the original amount.",
+              "## The habit that fixes most mistakes",
+              "In nearly all the wrong answers last week, the maths itself wasn't hard. The problem was rushing to an answer before deciding what the question wanted. So, before you calculate, ask three questions: **What is the whole?** **Which part do they want?** **Do I add, subtract, multiply or divide?** Then do a quick estimate, and check your answer is sensible."
+            ],
+            "keywords": [
+              {
+                "term": "Percentage of an amount",
+                "def": "Build from 10% (÷10) and 1% (÷100)."
+              },
+              {
+                "term": "Multiplier",
+                "def": "Increase by 20% → × 1.2; decrease by 20% → × 0.8."
+              },
+              {
+                "term": "Fraction of a total",
+                "def": "Part ÷ whole, then match the decimal to a fraction (0.2 = 1/5)."
+              },
+              {
+                "term": "Parts of a whole",
+                "def": "Percentages of all the parts add up to 100%."
+              },
+              {
+                "term": "How many times",
+                "def": "Divide the bigger number by the smaller."
+              },
+              {
+                "term": "Percentage points",
+                "def": "The simple difference between two percentages."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Increase 60 by 20%.",
+              "options": [
+                "62",
+                "80",
+                "72",
+                "70"
+              ],
+              "answer": 2,
+              "tag": "Percentages",
+              "explain": "20% of 60 = 12 (10% is 6, doubled), and 60 + 12 = 72. Or 60 × 1.2 = 72. (62 treats 20% as if it were 2.)"
+            },
+            {
+              "q": "Decrease 80 by 25%.",
+              "options": [
+                "60",
+                "55",
+                "75",
+                "20"
+              ],
+              "answer": 0,
+              "tag": "Percentages",
+              "explain": "25% is a quarter: 80 ÷ 4 = 20, and 80 − 20 = 60. Or 80 × 0.75 = 60. (20 is the decrease, not the answer.)"
+            },
+            {
+              "q": "What is 0.7% of 2,000?",
+              "options": [
+                "140",
+                "1.4",
+                "1,400",
+                "14"
+              ],
+              "answer": 3,
+              "tag": "Percentages",
+              "explain": "1% of 2,000 = 20; 0.1% = 2; so 0.7% = 7 × 2 = 14. Sense check: 0.7% is under 1%, so it must be under 20."
+            },
+            {
+              "q": "In a country, 12% of workers are in farming and 25% in industry. What percentage work in services?",
+              "options": [
+                "37%",
+                "63%",
+                "13%",
+                "88%"
+              ],
+              "answer": 1,
+              "tag": "Percentages",
+              "explain": "The parts add to 100%: 100 − 12 − 25 = 63%. 37% is the total of the other two sectors — the trap from last week."
+            },
+            {
+              "q": "If 30% of the bases in DNA are A, what percentage are G?",
+              "options": [
+                "20%",
+                "30%",
+                "40%",
+                "70%"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "A = 30%, so T = 30% (they pair). That leaves 40% for C and G together, so G = 20%."
+            },
+            {
+              "q": "458 out of 2,300 is roughly what fraction?",
+              "options": [
+                "A half",
+                "A tenth",
+                "A fifth",
+                "A third"
+              ],
+              "answer": 2,
+              "tag": "Fractions",
+              "explain": "460 ÷ 2,300 = 0.2 = 1/5. Round to friendly numbers, divide, then match the decimal to a fraction."
+            },
+            {
+              "q": "Which decimal is closest to 1/6?",
+              "options": [
+                "0.6",
+                "0.17",
+                "0.66",
+                "0.06"
+              ],
+              "answer": 1,
+              "tag": "Fractions",
+              "explain": "1 ÷ 6 = 0.1666…, which rounds to 0.17. (0.6 and 0.66 come from mixing up 1/6 with 6/10 or 2/3.)"
+            },
+            {
+              "q": "A town has 3,600 people and a village has 400. How many times bigger is the town?",
+              "options": [
+                "3,200 times",
+                "90 times",
+                "4 times",
+                "9 times"
+              ],
+              "answer": 3,
+              "tag": "How many times",
+              "explain": "Divide: 3,600 ÷ 400 = 9. (3,200 is the difference.)"
+            },
+            {
+              "q": "A party's support rises from 20% to 30%. By how many percentage points has it risen?",
+              "options": [
+                "10",
+                "50",
+                "30",
+                "1.5"
+              ],
+              "answer": 0,
+              "tag": "Percentages",
+              "explain": "Percentage points: just subtract. 30 − 20 = 10 percentage points. (As a percentage increase of the original, it's 50%.)"
+            },
+            {
+              "q": "Aid falls from 0.7% to 0.5% of national income. Which statement is correct?",
+              "options": [
+                "It fell by 2 percentage points",
+                "It fell by 0.2 percentage points",
+                "It fell by 0.5%",
+                "It fell by 20 percentage points"
+              ],
+              "answer": 1,
+              "tag": "Percentages",
+              "explain": "0.7 − 0.5 = 0.2 percentage points. As a share of the original, that's 0.2 ÷ 0.7 ≈ 29%."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Explain the difference between 'rose by 10%' and 'rose by 10 percentage points'. Use an example with numbers.",
+              "marks": 2,
+              "tip": "2 marks: one sentence explaining percentage points (subtract), one explaining percentage increase (divide by the original). Then give an example.",
+              "points": [
+                "Percentage points = the simple difference between two percentages (e.g. 20% → 30% is 10 points)",
+                "A percentage increase is the change divided by the original × 100 (e.g. 20% → 30% is a 50% increase)"
+              ],
+              "model": "**Percentage points** are the simple difference: if support goes from **20% to 30%**, it has risen by **10 percentage points**. A **percentage increase** compares the change with the original: 10 ÷ 20 × 100 = a **50% increase**. So 'rose by 10%' would mean going from 20% to 22%."
+            },
+            {
+              "q": "In a school of 600 pupils, 45% walk to school, 30% come by bus and the rest come by car. How many come by car? Show your working.",
+              "marks": 3,
+              "tip": "3 marks = 3 steps. Work out the car percentage first (they add to 100%), then find that percentage of 600, and show every line.",
+              "points": [
+                "Car percentage: 100 − 45 − 30 = 25%",
+                "25% of 600 (e.g. 600 ÷ 4) shown",
+                "Correct answer: 150 pupils"
+              ],
+              "model": "Car = 100% − 45% − 30% = **25%**. 25% is a quarter, so 600 ÷ 4 = **150 pupils** come by car. (Check: 45% of 600 = 270, 30% = 180, and 270 + 180 + 150 = 600 ✓.)"
+            }
+          ]
+        },
+        {
+          "id": "2026-11-24-pm",
+          "slot": "Afternoon",
+          "subject": "French",
+          "topic": "Around town: where things are and directions",
+          "minutes": 20,
+          "read": {
+            "title": "En ville: saying where things are and giving directions",
+            "intro": "More on your town topic — plus practice with le/la and the negatives from last week.",
+            "body": [
+              "Imagine a French tourist stops you in your town and asks: *Pardon, où est la gare ?* ('Excuse me, where is the station?'). Could you answer? This session builds on 'what's in your town' by adding two useful skills: saying **where** things are, and giving **directions**. Along the way, you'll practise the *le/la* and negative rules that came up last week.",
+              "## Asking where something is",
+              "The key question is ***Où est…?*** ('Where is…?') for one thing, and ***Où sont…?*** ('Where are…?') for more than one. *Où est **la** piscine ?* *Où est **le** cinéma ?* *Où sont **les** toilettes ?* To be polite, start with *Pardon* or *Excusez-moi*, and end with *s'il vous plaît*. You might also hear ***C'est où, la gare ?*** — a more casual way of asking the same thing.",
+              "## Going to places: au, à la, à l', aux",
+              "To say you're going **to** a place, use *à*. But *à* changes when it meets *le* and *les*, so you need to know the gender of the place. **à + le = au**: *Je vais **au** cinéma*, *au parc*, *au marché*. **à + la = à la** (no change): *Je vais **à la** piscine*, *à la gare*, *à la bibliothèque*. **à + l' = à l'** (before a vowel): *Je vais **à l'**église*, *à l'hôtel*. **à + les = aux**: *Je vais **aux** magasins*.",
+              "This is why gender matters so much. Last week, *le piscine* should have been ***la** piscine*, because *piscine* is feminine. So 'I'm going to the swimming pool' is *Je vais **à la** piscine*, not *au piscine*.",
+              "## Saying where things are",
+              "To describe location, use these phrases: *à côté de* (next to), *en face de* (opposite), *près de* (near), *loin de* (far from), *entre* (between), *devant* (in front of), *derrière* (behind).",
+              "Watch out: *de* also changes when it meets *le* and *les*. **de + le = du**: *à côté **du** parc*. **de + la = de la**: *en face **de la** gare*. **de + l' = de l'**: *près **de l'**église*. **de + les = des**: *loin **des** magasins*. So 'The cinema is next to the station' is *Le cinéma est à côté **de la** gare* (gare is feminine).",
+              "## Giving directions",
+              "Directions use **commands** (the imperative). Because you're speaking politely to a stranger, use the *vous* form, which ends in **-ez**: ***Allez tout droit*** (go straight on). ***Tournez à gauche*** (turn left). ***Tournez à droite*** (turn right). ***Prenez la première rue à gauche*** (take the first road on the left). ***Prenez la deuxième rue à droite*** (take the second road on the right). ***Traversez le pont*** (cross the bridge). ***Continuez jusqu'aux feux*** (carry on as far as the traffic lights).",
+              "Careful: *à droite* (to the right) and *tout droit* (straight on) sound similar but mean very different things! Then finish with where the place is: *La gare est **sur votre gauche*** (the station is on your left) or *C'est **à cinq minutes à pied*** (it's five minutes on foot).",
+              "## Negatives: a quick recap",
+              "Last week's French had good moments: *Il n'y a pas de cinéma* was spot on. Two things to keep practising. First, **ne… jamais** works exactly like *ne… pas*: it goes **around the verb**, and you don't use *pas* as well. So 'I never play tennis' is *Je **ne** joue **jamais** au tennis* — not *je ne jamais pas joue*. Second, remember the verb for playing is *jouer* (*je joue*). For sports, use *jouer au*: *je joue au foot*, *je joue au tennis*.",
+              "And remember the *de* rule: after a negative, *un/une/des* become *de*: *Il n'y a pas **de** patinoire*. But *le/la/les* stay the same: *Je n'aime pas **la** piscine*.",
+              "## Describing your town in more detail",
+              "Put it all together for a higher-level description. Use *il y a*, a negative, a location phrase, and an opinion with a reason: *Dans ma ville, il y a un grand parc **en face de la** bibliothèque. Il y a aussi une piscine **à côté du** centre commercial. Malheureusement, **il n'y a pas de** patinoire. Le week-end, je vais souvent **au** parc avec mes amis parce que c'est calme et joli.* (In my town, there's a big park opposite the library. There's also a swimming pool next to the shopping centre. Unfortunately, there isn't an ice rink. At the weekend, I often go to the park with my friends because it's quiet and pretty.)",
+              "Notice the extra touches: *aussi* (also), *malheureusement* (unfortunately), *souvent* (often), *le week-end* (at the weekend). Little words like these make your French sound more natural and earn extra marks.",
+              "## A tip for learning genders",
+              "Make a quick list of the town places you use most, each with *le* or *la*: *le cinéma, le parc, le marché, le musée, le stade, le centre commercial* — and *la piscine, la gare, la bibliothèque, la plage, la patinoire, l'église (f)*. Say them out loud a few times. Once the gender is stuck, *au/à la* and *du/de la* follow automatically."
+            ],
+            "keywords": [
+              {
+                "term": "Où est…? / Où sont…?",
+                "def": "Where is…? / Where are…?"
+              },
+              {
+                "term": "au / à la / à l' / aux",
+                "def": "to the (masc. / fem. / before a vowel / plural)"
+              },
+              {
+                "term": "du / de la / de l' / des",
+                "def": "of the — used after à côté de, en face de, près de…"
+              },
+              {
+                "term": "Allez tout droit",
+                "def": "Go straight on"
+              },
+              {
+                "term": "Tournez à gauche / à droite",
+                "def": "Turn left / turn right"
+              },
+              {
+                "term": "ne… jamais",
+                "def": "never — goes around the verb, without pas"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How do you say 'I'm going to the swimming pool'? (piscine is feminine)",
+              "options": [
+                "Je vais au piscine",
+                "Je vais à la piscine",
+                "Je vais aux piscine",
+                "Je vais à le piscine"
+              ],
+              "answer": 1,
+              "tag": "French: gender",
+              "explain": "Piscine is feminine, so à + la stays as à la. Au is only for masculine nouns (au cinéma)."
+            },
+            {
+              "q": "How do you say 'I'm going to the cinema'? (cinéma is masculine)",
+              "options": [
+                "Je vais au cinéma",
+                "Je vais à le cinéma",
+                "Je vais à la cinéma",
+                "Je vais du cinéma"
+              ],
+              "answer": 0,
+              "tag": "French: gender",
+              "explain": "À + le always becomes au: je vais au cinéma."
+            },
+            {
+              "q": "What does 'Allez tout droit' mean?",
+              "options": [
+                "Turn right",
+                "Turn left",
+                "Go back",
+                "Go straight on"
+              ],
+              "answer": 3,
+              "tag": "French: town",
+              "explain": "Tout droit = straight on. Don't mix it up with à droite (to the right)!"
+            },
+            {
+              "q": "'The library is opposite the station.' Which is correct? (gare is feminine)",
+              "options": [
+                "La bibliothèque est en face du gare",
+                "La bibliothèque est en face de le gare",
+                "La bibliothèque est en face de la gare",
+                "La bibliothèque est en face des gare"
+              ],
+              "answer": 2,
+              "tag": "French: gender",
+              "explain": "De + la stays as de la for feminine nouns. Du is for masculine nouns (en face du parc)."
+            },
+            {
+              "q": "'Next to the park' (parc is masculine) is…",
+              "options": [
+                "à côté de le parc",
+                "à côté du parc",
+                "à côté de la parc",
+                "à côté au parc"
+              ],
+              "answer": 1,
+              "tag": "French: gender",
+              "explain": "De + le always becomes du: à côté du parc."
+            },
+            {
+              "q": "How do you say 'I never play football'?",
+              "options": [
+                "Je ne jamais pas joue au foot",
+                "Je joue jamais pas au foot",
+                "Je ne pas joue jamais au foot",
+                "Je ne joue jamais au foot"
+              ],
+              "answer": 3,
+              "tag": "French: negatives",
+              "explain": "Ne… jamais goes around the verb (joue), and you don't add pas. Sports use jouer au."
+            },
+            {
+              "q": "Which is correct?",
+              "options": [
+                "Il n'y a pas de patinoire",
+                "Il n'y a pas une patinoire",
+                "Il y a pas de la patinoire",
+                "Il ne y a pas patinoire"
+              ],
+              "answer": 0,
+              "tag": "French: negatives",
+              "explain": "After a negative, une becomes de: il n'y a pas de patinoire. And ne becomes n' before y."
+            },
+            {
+              "q": "How do you ask 'Where are the toilets?'",
+              "options": [
+                "Où est les toilettes ?",
+                "Où sont les toilettes ?",
+                "Où sont la toilette ?",
+                "Où es les toilettes ?"
+              ],
+              "answer": 1,
+              "tag": "French: town",
+              "explain": "Toilettes is plural, so use sont (are): où sont les toilettes ?"
+            },
+            {
+              "q": "What does 'Prenez la deuxième rue à gauche' mean?",
+              "options": [
+                "Take the first road on the right",
+                "Cross the second bridge",
+                "Take the second road on the left",
+                "Turn right at the lights"
+              ],
+              "answer": 2,
+              "tag": "French: town",
+              "explain": "Prenez = take, la deuxième rue = the second road, à gauche = on the left."
+            },
+            {
+              "q": "Which sentence uses 'aux' correctly?",
+              "options": [
+                "Je vais aux magasins",
+                "Je vais aux parc",
+                "Je vais aux gare",
+                "Je vais aux église"
+              ],
+              "answer": 0,
+              "tag": "French: gender",
+              "explain": "Aux is à + les, used for plural nouns: aux magasins (to the shops)."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Translate into French: 1) The cinema is next to the station. 2) Go straight on. 3) Turn left.",
+              "marks": 3,
+              "tip": "1 mark per sentence. Check: is 'gare' masculine or feminine? That decides du or de la. For directions, use the -ez (vous) form.",
+              "points": [
+                "Le cinéma est à côté de la gare (de la, because gare is feminine)",
+                "Allez tout droit",
+                "Tournez à gauche"
+              ],
+              "model": "1) *Le cinéma est à côté **de la** gare.* 2) *Allez **tout droit**.* 3) *Tournez **à gauche**.*"
+            },
+            {
+              "q": "Write three sentences in French about a town you know: one with 'il y a' and a location phrase (e.g. à côté de), one with 'il n'y a pas de', and one saying where you often go, using au, à la or aux.",
+              "marks": 3,
+              "tip": "1 mark per sentence. Before writing each one, decide if the place is le or la. Then check: du/de la? au/à la? And after 'pas', use 'de'.",
+              "points": [
+                "Il y a + place + correct location phrase with du / de la",
+                "Il n'y a pas de + place",
+                "Je vais (souvent) au / à la / aux + place, with the correct form"
+              ],
+              "model": "*Dans ma ville, il y a un parc **en face de la** bibliothèque. **Il n'y a pas de** patinoire. Le week-end, je vais souvent **à la** piscine avec mes amis.*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "sessions": [
+        {
+          "id": "2026-11-25-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Electromagnets",
+          "minutes": 20,
+          "read": {
+            "title": "Electromagnets: magnets you can switch on and off",
+            "intro": "How a classroom accident in 1820 revealed that electricity and magnetism are linked — and why that matters for everything from doorbells to hospital scanners.",
+            "body": [
+              "In 1820, a Danish scientist called **Hans Christian Ørsted** was giving a lecture. On his bench was a wire connected to a battery, and nearby was a compass. When he switched on the current, he noticed something surprising: the compass needle twitched and swung round. When he switched the current off, the needle went back. Electricity flowing in a wire was creating a **magnetic field**. It was one of the most important discoveries in the history of science, because it showed that electricity and magnetism are linked.",
+              "## The field around a wire",
+              "Whenever an electric current flows through a wire, it creates a magnetic field around the wire. The field lines form **circles** around the wire. If the current is switched off, the field disappears. If the current is reversed, the field reverses too, and a compass needle nearby will swing the other way.",
+              "The field around a single straight wire is weak. But scientists soon found a way to make it much stronger.",
+              "## Making an electromagnet",
+              "If you wind the wire into a **coil** (also called a **solenoid**), the fields from each loop add together. The coil now has a magnetic field just like a bar magnet's, with a north pole at one end and a south pole at the other. This is an **electromagnet**.",
+              "If you put a piece of **iron** inside the coil, called a **core**, the electromagnet becomes much stronger. The iron core becomes magnetised by the coil's field (induced magnetism, from Monday's session), adding its own magnetism. **Soft iron** is used because it loses its magnetism immediately when the current is switched off. Steel would stay magnetised, which would ruin the main advantage of an electromagnet.",
+              "## Three ways to make it stronger",
+              "You can increase the strength of an electromagnet in three ways, and this is a favourite exam question. 1. **Increase the number of turns** (loops) of wire in the coil. 2. **Increase the current** flowing through the wire, for example by using a higher voltage (more cells in the battery). 3. **Add an iron core** inside the coil.",
+              "Notice how each answer says *what* to increase, not just 'make it bigger'. In an exam, 'use more wire' isn't as good as 'increase the number of turns on the coil'.",
+              "## The big advantage: switching off",
+              "The main advantage of an electromagnet over a permanent magnet is that it can be **switched on and off**. Its **strength can also be changed** by changing the current. And reversing the current swaps the poles. These features make electromagnets incredibly useful.",
+              "## Electromagnets at work",
+              "**Scrapyard cranes** use huge electromagnets to lift old cars and scrap metal. The crane operator switches the magnet on to pick up the steel, swings it into position, then switches it off to drop it. A permanent magnet couldn't let go!",
+              "**Electric door locks** in schools and offices use electromagnets to hold doors shut. When you swipe a card, the current switches off and the door opens. Many are designed to unlock if the power fails, so people can get out in a fire.",
+              "**Relays** are switches worked by electromagnets. A small current in one circuit switches on an electromagnet, which pulls a metal contact and closes a second circuit carrying a much bigger current. A car's starter motor uses a relay, so that a small key or button can control a large current safely.",
+              "**Loudspeakers** and **headphones** use an electromagnet and a permanent magnet. A changing current makes the electromagnet push and pull against the permanent magnet, vibrating a cone that produces sound.",
+              "**MRI scanners** in hospitals use extremely strong electromagnets to make detailed images of the inside of the body, without using harmful X-rays. Their magnets are so strong that the scanner rooms must be kept free of loose metal objects, which could fly across the room.",
+              "**Maglev trains** ('magnetic levitation') use electromagnets to lift the train slightly above the track and push it along. With no wheels touching the rails, there's very little friction. The maglev train in Shanghai, China, can reach over 400 km/h.",
+              "## Electric motors",
+              "Electromagnetism also gives us the **electric motor**. When a wire carrying a current is placed in a magnetic field, it feels a **force** and moves. This is called the **motor effect**. In a motor, a coil of wire spins between magnets because of this force. Motors are everywhere: in fans, washing machines, hair dryers, electric drills, toy cars, and the electric cars that are becoming common on British roads. On Friday, you'll find out how scientists investigate what affects an electromagnet's strength.",
+              "## Summary",
+              "A current in a wire makes a magnetic field. Coiling the wire makes the field stronger and gives it poles like a bar magnet. An iron core makes it stronger still. More turns, more current and an iron core all increase the strength. And because it can be switched on and off, the electromagnet has become one of the most useful inventions in the world."
+            ],
+            "keywords": [
+              {
+                "term": "Electromagnet",
+                "def": "A coil of wire that becomes a magnet when a current flows through it."
+              },
+              {
+                "term": "Solenoid / coil",
+                "def": "Wire wound into loops. Its magnetic field is like a bar magnet's."
+              },
+              {
+                "term": "Iron core",
+                "def": "Soft iron placed inside the coil to make the electromagnet much stronger."
+              },
+              {
+                "term": "Current",
+                "def": "The flow of electric charge through a circuit."
+              },
+              {
+                "term": "Relay",
+                "def": "A switch operated by an electromagnet, letting a small current control a large one."
+              },
+              {
+                "term": "Motor effect",
+                "def": "A current-carrying wire in a magnetic field feels a force."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What did Ørsted notice in 1820?",
+              "options": [
+                "A wire carrying a current made a compass needle move",
+                "Magnets lose their power when heated",
+                "Iron is magnetic",
+                "Compasses point north"
+              ],
+              "answer": 0,
+              "tag": "Electromagnetism",
+              "explain": "The current created a magnetic field that deflected the compass. It showed electricity and magnetism are linked."
+            },
+            {
+              "q": "What shape is the magnetic field around a straight wire carrying a current?",
+              "options": [
+                "Straight lines along the wire",
+                "Circles around the wire",
+                "No field at all",
+                "A single loop at one end"
+              ],
+              "answer": 1,
+              "tag": "Electromagnetism",
+              "explain": "The field lines form circles around the wire. Coiling the wire combines these into a stronger field like a bar magnet's."
+            },
+            {
+              "q": "Which change would make an electromagnet WEAKER?",
+              "options": [
+                "Adding an iron core",
+                "Increasing the current",
+                "Increasing the number of turns",
+                "Reducing the current"
+              ],
+              "answer": 3,
+              "tag": "Electromagnets",
+              "explain": "Less current means a weaker magnetic field. The other three all make it stronger."
+            },
+            {
+              "q": "Why is soft iron used for the core, not steel?",
+              "options": [
+                "Iron is cheaper",
+                "Steel isn't magnetic",
+                "Soft iron loses its magnetism as soon as the current is switched off",
+                "Iron makes the coil lighter"
+              ],
+              "answer": 2,
+              "tag": "Electromagnets",
+              "explain": "Steel would stay magnetised, so the electromagnet couldn't be switched off properly. Soft iron magnetises and demagnetises easily."
+            },
+            {
+              "q": "What is the main advantage of an electromagnet over a permanent magnet?",
+              "options": [
+                "It can be switched on and off",
+                "It doesn't need electricity",
+                "It is always stronger",
+                "It works on any metal"
+              ],
+              "answer": 0,
+              "tag": "Electromagnets",
+              "explain": "Being able to switch it on and off (and change its strength) is why it's used in cranes, locks and relays."
+            },
+            {
+              "q": "Why does a scrapyard crane use an electromagnet?",
+              "options": [
+                "It is lighter than a permanent magnet",
+                "It can pick up aluminium",
+                "It can be switched off to drop the scrap where it's needed",
+                "It doesn't need a driver"
+              ],
+              "answer": 2,
+              "tag": "Electromagnets",
+              "explain": "The operator switches it on to lift steel and off to release it. A permanent magnet couldn't let go. (And neither magnet can pick up aluminium!)"
+            },
+            {
+              "q": "What does a relay do?",
+              "options": [
+                "Stores electricity",
+                "Lets a small current switch on a much bigger current",
+                "Turns magnetism into light",
+                "Measures current"
+              ],
+              "answer": 1,
+              "tag": "Electromagnets",
+              "explain": "A small current powers an electromagnet that closes a switch in a second, high-current circuit — safely."
+            },
+            {
+              "q": "What happens if you reverse the current in an electromagnet?",
+              "options": [
+                "It stops working",
+                "It gets stronger",
+                "It becomes a permanent magnet",
+                "Its north and south poles swap"
+              ],
+              "answer": 3,
+              "tag": "Electromagnets",
+              "explain": "Reversing the current reverses the magnetic field, so the poles swap ends."
+            },
+            {
+              "q": "What is the motor effect?",
+              "options": [
+                "A wire carrying a current in a magnetic field feels a force",
+                "Magnets make electricity",
+                "Motors use petrol",
+                "Iron always attracts copper"
+              ],
+              "answer": 0,
+              "tag": "Electromagnetism",
+              "explain": "That force makes the coil in a motor spin. It's how fans, drills and electric cars work."
+            },
+            {
+              "q": "An electromagnet with 20 turns lifts 8 paperclips. If doubling the turns doubles the strength, how many clips would 40 turns lift?",
+              "options": [
+                "10",
+                "4",
+                "28",
+                "16"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "Double the turns → double the strength: 8 × 2 = 16. (Adding 20 to 8 = 28 confuses turns with clips.)"
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Describe three ways to make an electromagnet stronger.",
+              "marks": 3,
+              "tip": "3 marks = 3 separate changes. For each one, say exactly WHAT to increase or add — e.g. 'increase the number of turns', not 'use more wire'.",
+              "points": [
+                "Increase the number of turns on the coil",
+                "Increase the current (e.g. more cells / higher voltage)",
+                "Put an (soft) iron core inside the coil"
+              ],
+              "model": "1. **Increase the number of turns** of wire on the coil. 2. **Increase the current**, for example by adding more cells. 3. Put a **soft iron core** inside the coil."
+            },
+            {
+              "q": "Explain why a scrapyard uses an electromagnet, rather than a permanent magnet, to move scrap cars.",
+              "marks": 2,
+              "tip": "2 marks: say what an electromagnet can do that a permanent magnet can't, then explain why that matters in a scrapyard ('which means…').",
+              "points": [
+                "An electromagnet can be switched on and off (or its strength changed)",
+                "So the crane can release/drop the scrap where it is needed — a permanent magnet couldn't let go"
+              ],
+              "model": "An electromagnet can be **switched on and off**, **which means** the crane can pick up a car and then **drop it** in the right place by switching off the current. A permanent magnet would **never let go** of the steel."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-25-pm",
+          "slot": "Afternoon",
+          "subject": "English",
+          "topic": "Zooming in: Wilfred Owen's 'Dulce et Decorum Est'",
+          "minutes": 20,
+          "read": {
+            "title": "Zooming in on a war poem",
+            "intro": "Last week you spotted the techniques. This week: how to zoom in on a single word and explain its effect — the step that earns the top marks.",
+            "body": [
+              "Last week, your poetry answer said that 'Tyger Tyger, burning bright' uses alliteration and makes the tiger seem fierce. Both points were right. But the answer stopped there, so it missed the mark for explaining *how*. The skill that turns a good answer into a great one is **zooming in**: picking out one word and explaining what it suggests. This session practises that skill on one of the most famous poems in English.",
+              "## The poet and the poem",
+              "**Wilfred Owen** was born in 1893 in Shropshire. When the First World War began, many people saw fighting for your country as noble and glorious. Owen joined the army in 1915 and fought in the trenches of France. In 1917, suffering from shell shock, he was sent to a hospital in Scotland, where he met the poet Siegfried Sassoon, who encouraged him to write about the truth of war. Owen returned to the front and was killed on 4 November 1918 — just one week before the war ended. His mother received the telegram telling her of his death on Armistice Day, as church bells rang to celebrate peace.",
+              "'Dulce et Decorum Est' describes a group of exhausted soldiers caught in a **poison gas attack**. One man doesn't get his gas mask on in time, and the speaker watches him die. The title comes from a famous line by the Roman poet Horace: *Dulce et decorum est pro patria mori*, meaning 'It is sweet and fitting to die for one's country.' At the end of the poem, Owen calls this 'the old Lie'.",
+              "## Zooming in: a step-by-step method",
+              "Here's a method you can use on any line of any poem.",
+              "**1. Choose a short quotation** (just a few words). **2. Name the technique**, if there is one. **3. Pick out ONE key word** and think about its **connotations**: the ideas and feelings it suggests. **4. Explain the effect** on the reader: what do we picture or feel? **5. Link to the poet's purpose**: why would Owen want us to feel that?",
+              "## Example 1: 'Bent double, like old beggars under sacks'",
+              "This is the very first line. **Technique:** a **simile**, comparing the soldiers to beggars. **Zoom in on 'beggars':** beggars are poor, ragged, desperate and ignored by society. Soldiers were supposed to be proud, smart and heroic, so comparing them to beggars shocks the reader. **Zoom in on 'old':** most soldiers were young men, some still teenagers, but the war has aged them. **Zoom in on 'Bent double':** they are so exhausted they can't stand up straight, as if crushed by a heavy weight. **Purpose:** from the first line, Owen destroys the image of the glorious soldier.",
+              "Notice how much there is to say about just six words. That's what zooming in means.",
+              "## Example 2: 'Men marched asleep'",
+              "**Technique:** this is an exaggeration (soldiers can't literally march while asleep), and the 'm' sounds of 'Men marched' are alliteration. **Zoom in on 'asleep':** it shows how utterly exhausted the men are — so tired they are moving without being aware. The steady 'm' sounds echo the slow, heavy rhythm of trudging feet. **Effect:** the reader feels the endless, numbing tiredness of war.",
+              "## Example 3: 'GAS! Gas! Quick, boys!'",
+              "Suddenly the poem changes. **Technique:** exclamations, capital letters and short, broken phrases. **Effect:** after the slow, sleepy pace of the first stanza, this sudden burst of shouting creates panic and urgency, as if the reader is in the trench too. **Zoom in on 'boys':** the soldiers are called boys, not men. It reminds us how young they were, which makes what happens next even more tragic.",
+              "## Example 4: 'As under a green sea, I saw him drowning'",
+              "**Technique:** a **metaphor** — the gas is described as a green sea. Looking through the misty glass of his gas mask, the speaker sees his comrade as if underwater. **Zoom in on 'drowning':** the gas is filling the man's lungs, so he can't breathe, just like someone drowning. Drowning is a slow, terrifying death in which you struggle helplessly. **Zoom in on 'green':** it's an unnatural, sickly colour for the air, suggesting poison and disease. **Effect:** the reader is horrified and feels helpless, like the speaker.",
+              "Later, the speaker says the dying man haunts his dreams, plunging at him, 'guttering, choking, drowning'. The list of three '-ing' verbs suggests the suffering is still going on, over and over, in his memory.",
+              "## Owen's message",
+              "At the end of the poem, the speaker speaks directly to 'My friend' — the reader, or people back home who encouraged young men to fight — and tells them that if they had seen what he saw, they would not repeat 'the old Lie' that dying for your country is sweet and fitting. The title, which sounds patriotic, turns out to be **ironic**: the whole poem proves it wrong. Owen's message is that war is not glorious but horrific, and that people who encourage young men to fight should know the truth.",
+              "## Turning it into a paragraph",
+              "Put the steps together, and you get a top-level paragraph: *Owen shows that war destroys the soldiers' dignity. In the opening line, he describes them as 'Bent double, like old beggars under sacks'. The simile compares the soldiers to beggars, a word that suggests poverty, desperation and being ignored. This shocks the reader, who expected soldiers to be proud and heroic. The adjective 'old' is also powerful, because most of the soldiers were young; it suggests that the war has aged them beyond their years. Owen wants the reader to see that war is not glorious at all.*",
+              "That paragraph has a **point**, a **quotation**, a **technique**, **two zoomed-in words**, the **effect on the reader** and a **link to Owen's purpose**. Aim for that structure in your answer today."
+            ],
+            "keywords": [
+              {
+                "term": "Connotations",
+                "def": "The ideas and feelings a word suggests, beyond its basic meaning."
+              },
+              {
+                "term": "Zooming in",
+                "def": "Picking out one word from a quotation and explaining what it suggests."
+              },
+              {
+                "term": "Irony",
+                "def": "When the real meaning is the opposite of what's said, e.g. the poem's patriotic title."
+              },
+              {
+                "term": "Simile / metaphor",
+                "def": "Comparison with like/as / saying something IS something else."
+              },
+              {
+                "term": "Wilfred Owen",
+                "def": "First World War soldier-poet (1893–1918), killed a week before the war ended."
+              },
+              {
+                "term": "Purpose",
+                "def": "What the writer wants the reader to think or feel."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What does 'zooming in' mean when analysing a poem?",
+              "options": [
+                "Reading the poem twice",
+                "Picking out one word and explaining what it suggests",
+                "Counting the lines",
+                "Finding the rhyme scheme"
+              ],
+              "answer": 1,
+              "tag": "Poetry: writing about",
+              "explain": "Zooming in means focusing on a single word, exploring its connotations and explaining its effect. It's the step that earns the top marks."
+            },
+            {
+              "q": "What are the 'connotations' of a word?",
+              "options": [
+                "Its dictionary spelling",
+                "The number of syllables",
+                "The ideas and feelings it suggests",
+                "Its rhyme"
+              ],
+              "answer": 2,
+              "tag": "Poetry: writing about",
+              "explain": "For example, 'beggars' suggests poverty, desperation and being ignored — that's its connotations."
+            },
+            {
+              "q": "'Bent double, like old beggars under sacks' is which technique?",
+              "options": [
+                "Simile",
+                "Metaphor",
+                "Onomatopoeia",
+                "Personification"
+              ],
+              "answer": 0,
+              "tag": "Poetry: techniques",
+              "explain": "It compares the soldiers to beggars using 'like', so it's a simile."
+            },
+            {
+              "q": "Why is the word 'beggars' so shocking in a description of soldiers?",
+              "options": [
+                "Soldiers were usually rich",
+                "Beggars are heroes",
+                "It rhymes with 'sacks'",
+                "Soldiers were meant to look proud and heroic, but beggars are poor, desperate and ignored"
+              ],
+              "answer": 3,
+              "tag": "Poetry: analysis",
+              "explain": "The contrast between the glorious image of soldiers and the reality — ragged, desperate men — shocks the reader."
+            },
+            {
+              "q": "What is the effect of 'GAS! Gas! Quick, boys!'?",
+              "options": [
+                "It creates a calm, peaceful mood",
+                "It creates sudden panic and urgency after the slow first stanza",
+                "It shows the soldiers are bored",
+                "It makes the poem rhyme"
+              ],
+              "answer": 1,
+              "tag": "Poetry: analysis",
+              "explain": "Capitals, exclamations and short phrases suddenly speed the poem up, dropping the reader into the panic of the attack."
+            },
+            {
+              "q": "Why might Owen call the soldiers 'boys' rather than 'men'?",
+              "options": [
+                "To remind us how young they were, making their suffering more tragic",
+                "Because there were no men in the army",
+                "To make the line rhyme",
+                "Because they were children playing a game"
+              ],
+              "answer": 0,
+              "tag": "Poetry: analysis",
+              "explain": "'Boys' stresses their youth and innocence, which makes the horror of what happens to them even worse."
+            },
+            {
+              "q": "In 'As under a green sea, I saw him drowning', what does 'drowning' suggest?",
+              "options": [
+                "The soldier is swimming",
+                "It is raining heavily",
+                "The gas is filling his lungs so he can't breathe — a slow, terrifying death",
+                "The soldier is crying"
+              ],
+              "answer": 2,
+              "tag": "Poetry: analysis",
+              "explain": "Gas filled soldiers' lungs, so they suffocated as if drowning. The metaphor of a 'green sea' links the gas to water."
+            },
+            {
+              "q": "Why is the title 'Dulce et Decorum Est' ironic?",
+              "options": [
+                "It is in Latin",
+                "It is a quotation from Horace",
+                "It is very long",
+                "It says dying for your country is sweet and fitting, but the poem shows it is horrific"
+              ],
+              "answer": 3,
+              "tag": "Poetry: analysis",
+              "explain": "The title sounds patriotic, but the whole poem proves it wrong — Owen calls it 'the old Lie'."
+            },
+            {
+              "q": "What is Owen's main purpose in the poem?",
+              "options": [
+                "To show that war is not glorious but horrific",
+                "To encourage young men to join the army",
+                "To describe the French countryside",
+                "To praise the generals"
+              ],
+              "answer": 0,
+              "tag": "Poetry: analysis",
+              "explain": "Owen wanted people at home to understand the truth of war, and to stop telling young men that dying for their country was glorious."
+            },
+            {
+              "q": "Which sentence zooms in most effectively?",
+              "options": [
+                "Owen uses a simile.",
+                "The poem is about war and is sad.",
+                "The word 'old' suggests the war has aged the young soldiers beyond their years.",
+                "There is alliteration in line 5."
+              ],
+              "answer": 2,
+              "tag": "Poetry: writing about",
+              "explain": "It picks out one word ('old'), says what it suggests, and links to the soldiers' situation. The others just name features."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Write a paragraph analysing 'As under a green sea, I saw him drowning'. How does Owen make the gas attack seem horrific?",
+              "marks": 4,
+              "tip": "4 marks: make a point, quote, name the technique — then ZOOM IN on one or two words (e.g. 'drowning', 'green'): what do they suggest? End with how the reader feels.",
+              "points": [
+                "Clear point about how the attack is made horrific",
+                "Quotation and technique named (metaphor / imagery)",
+                "Zooms in on a specific word (e.g. 'drowning' or 'green') and explains its connotations",
+                "Explains the effect on the reader and/or links to Owen's purpose"
+              ],
+              "model": "Owen makes the gas attack seem horrific by showing a man's terrible death. He writes, **'As under a green sea, I saw him drowning'**. The **metaphor** describes the gas as a sea. The word **'drowning'** suggests the gas is filling the soldier's lungs so he **can't breathe**, a slow and terrifying death where he struggles helplessly. The colour **'green'** feels unnatural and **sickly**, suggesting poison. The reader feels **horrified and helpless**, like the speaker, which supports Owen's message that war is **not glorious**."
+            },
+            {
+              "q": "What is Owen's message in this poem, and how does the title help to show it?",
+              "marks": 2,
+              "tip": "2 marks: one sentence for the message, one for the title. Use the word 'ironic' and say what the Latin title means.",
+              "points": [
+                "Message: war is horrific / not glorious; people shouldn't encourage young men to fight",
+                "The title means it is sweet and fitting to die for your country, which is ironic because the poem shows the opposite / Owen calls it 'the old Lie'"
+              ],
+              "model": "Owen's message is that **war is horrific, not glorious**, and people should stop encouraging young men to die for their country. The title means 'it is **sweet and fitting to die for your country**', which is **ironic**, because the poem shows the opposite — Owen calls it **'the old Lie'**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "sessions": [
+        {
+          "id": "2026-11-26-am",
+          "slot": "Morning",
+          "subject": "Geography",
+          "topic": "Water, health and development",
+          "minutes": 20,
+          "read": {
+            "title": "Turn on the tap: water, health and development",
+            "intro": "Something you probably never think about is one of the biggest factors in whether a country develops.",
+            "body": [
+              "This morning, you probably turned on a tap, had a drink, brushed your teeth and flushed a toilet without thinking twice. For around **2 billion people** in the world, none of that is possible. They don't have safe drinking water at home. Even more — about **3.5 billion** — don't have safely managed toilets and sewage. Water might seem like a simple thing, but it's linked to almost every part of development: health, education, gender equality and income.",
+              "## Fetching water",
+              "In many rural parts of sub-Saharan Africa and South Asia, families collect water from a river, pond or distant well. The job usually falls to **women and girls**. Across the world, they spend an estimated 200 million hours *every day* collecting water. A full container weighs around 20 kg — more than a big bag of potatoes — and some walk for an hour or more each way. Time spent carrying water is time **not** spent in school or earning money.",
+              "## Dirty water and disease",
+              "Water from rivers and ponds is often contaminated with human and animal waste. Drinking it spreads **waterborne diseases** such as **cholera**, **typhoid** and **diarrhoea**. Diarrhoea sounds like a minor illness to us, but without clean water and medicine it causes dehydration, and it kills hundreds of thousands of young children every year. Most of those deaths could be prevented by clean water, toilets and handwashing with soap.",
+              "**Sanitation** means the safe disposal of human waste: toilets, latrines and sewers. Without it, waste ends up near homes and water sources, and the cycle of disease continues. Around 400 million people still have no toilet at all.",
+              "Water also affects other diseases. **Malaria**, which you met earlier this half-term, is spread by mosquitoes that breed in still water. It kills around 600,000 people a year, most of them young children in Africa.",
+              "## The water–poverty cycle",
+              "Here's why water matters so much for development. It's a chain of causes, and learning to explain chains like this is a key skill in geography.",
+              "**No clean water nearby** → girls spend hours fetching water, **so** they miss school. **Dirty water** → people get **ill**, **so** adults can't work and children miss school. Illness → families spend money on **medicine**, **so** they have less for food or school fees. **Less education and less income** → families stay **poor**, **so** they can't afford to improve their water supply. The cycle continues.",
+              "When you explain a chain like this in an exam, link each step with **'so'** or **'which means'**. Each link is usually worth a mark.",
+              "## Breaking the cycle",
+              "The good news is that the cycle can be broken, and some solutions are very simple.",
+              "**Wells and hand pumps.** A borehole drilled into underground water, fitted with a hand pump, can serve a whole village. It's an example of **intermediate technology**: affordable, and easy for local people to use and repair. Charities such as **WaterAid** train local people to maintain pumps, so they keep working long after the charity leaves. This makes the project **sustainable**.",
+              "**Rainwater harvesting.** Gutters on roofs channel rain into storage tanks, giving families water close to home. On Friday, you'll see how Brazil used this idea on a huge scale.",
+              "**Latrines and handwashing.** Simple pit latrines keep waste away from water, and teaching handwashing with soap cuts diarrhoea dramatically. These are cheap and effective.",
+              "**Mosquito nets** treated with insecticide protect people from malaria while they sleep.",
+              "**Large-scale projects** such as dams and water treatment plants can supply whole cities, but they are expensive, take years to build, and may not reach poor rural areas.",
+              "## What happens when water arrives?",
+              "When a village gets a clean water supply, the changes can be dramatic. Children, especially girls, have more time for **school**. Fewer people get **ill**, so adults can **work** more and families spend less on medicine. Women can use the time saved to grow vegetables or run small businesses. Health, education and income all improve together — which is why water is often described as the foundation of development.",
+              "## A global goal",
+              "In 2015, the countries of the United Nations agreed 17 **Sustainable Development Goals** to achieve by 2030. **Goal 6** is 'clean water and sanitation for all'. Since 2000, more than 2 billion people have gained access to safe drinking water. But the world is not on track to reach the goal by 2030, and climate change, with more frequent droughts, is making it harder."
+            ],
+            "keywords": [
+              {
+                "term": "Sanitation",
+                "def": "The safe disposal of human waste, e.g. toilets, latrines and sewers."
+              },
+              {
+                "term": "Waterborne disease",
+                "def": "A disease spread through dirty water, e.g. cholera or typhoid."
+              },
+              {
+                "term": "Borehole",
+                "def": "A deep, narrow hole drilled to reach underground water."
+              },
+              {
+                "term": "Rainwater harvesting",
+                "def": "Collecting rainwater, e.g. from roofs, and storing it for use."
+              },
+              {
+                "term": "Sustainable",
+                "def": "Able to keep working into the future, without outside help."
+              },
+              {
+                "term": "Sustainable Development Goals",
+                "def": "17 UN goals for 2030; Goal 6 is clean water and sanitation for all."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "About how many people in the world lack safe drinking water at home?",
+              "options": [
+                "About 2 million",
+                "About 2 billion",
+                "About 20 billion",
+                "About 200"
+              ],
+              "answer": 1,
+              "tag": "Water and development",
+              "explain": "Around 2 billion people — about a quarter of the world's population. (20 billion is more than the whole world's population!)"
+            },
+            {
+              "q": "What is sanitation?",
+              "options": [
+                "Cleaning windows",
+                "Drinking bottled water",
+                "The safe disposal of human waste, such as toilets and sewers",
+                "Collecting rainwater"
+              ],
+              "answer": 2,
+              "tag": "Water and development",
+              "explain": "Sanitation means safely getting rid of human waste. Without it, waste contaminates water and spreads disease."
+            },
+            {
+              "q": "Which disease is spread by drinking dirty water?",
+              "options": [
+                "Cholera",
+                "Malaria",
+                "Measles",
+                "Flu"
+              ],
+              "answer": 0,
+              "tag": "Water and development",
+              "explain": "Cholera is waterborne. Malaria is spread by mosquitoes (which breed in still water), and measles and flu pass from person to person."
+            },
+            {
+              "q": "Why can a lack of nearby water stop girls going to school?",
+              "options": [
+                "Schools have no water",
+                "Girls don't like school",
+                "Schools are closed in the dry season",
+                "They spend hours each day fetching water"
+              ],
+              "answer": 3,
+              "tag": "Water and development",
+              "explain": "Collecting water usually falls to women and girls, taking hours that could be spent in school."
+            },
+            {
+              "q": "Which is the best example of intermediate technology?",
+              "options": [
+                "A hand pump that villagers can repair themselves",
+                "A huge dam",
+                "A city water treatment plant",
+                "Bottled water imported from Europe"
+              ],
+              "answer": 0,
+              "tag": "Water and development",
+              "explain": "Hand pumps are affordable and easy for local people to maintain — the definition of intermediate technology."
+            },
+            {
+              "q": "Why does WaterAid train local people to maintain pumps?",
+              "options": [
+                "It's cheaper than paying engineers once",
+                "It is a legal requirement",
+                "So the pumps keep working after the charity leaves — making it sustainable",
+                "So the pumps work faster"
+              ],
+              "answer": 2,
+              "tag": "Water and development",
+              "explain": "If local people can fix the pumps, the water supply lasts. That's what makes a project sustainable."
+            },
+            {
+              "q": "Which correctly shows part of the water–poverty cycle?",
+              "options": [
+                "Clean water → more illness → more school",
+                "Dirty water → illness → can't work → less money",
+                "Less money → more education → clean water",
+                "Illness → more income → better health"
+              ],
+              "answer": 1,
+              "tag": "Water and development",
+              "explain": "Dirty water causes illness, so adults can't work and families earn less — keeping them poor."
+            },
+            {
+              "q": "What is Sustainable Development Goal 6?",
+              "options": [
+                "End all wars",
+                "Build more roads",
+                "Ban plastic",
+                "Clean water and sanitation for all"
+              ],
+              "answer": 3,
+              "tag": "Water and development",
+              "explain": "Goal 6, agreed in 2015, aims for clean water and sanitation for everyone by 2030."
+            },
+            {
+              "q": "A girl spends 3 hours a day fetching water. How many hours is that in a 7-day week?",
+              "options": [
+                "10 hours",
+                "37 hours",
+                "21 hours",
+                "3.7 hours"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "3 × 7 = 21 hours a week — almost as long as a school week."
+            },
+            {
+              "q": "If 2 billion out of 8 billion people lack safe water, what percentage is that?",
+              "options": [
+                "4%",
+                "40%",
+                "16%",
+                "25%"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "2 ÷ 8 = 0.25 = 25%, or one in four people. (Part ÷ whole × 100.)"
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Explain how a lack of clean water can keep a family in poverty.",
+              "marks": 4,
+              "tip": "4 marks = a chain of 4 linked steps. Start with 'no clean water', then link each step with 'so' or 'which means' (e.g. illness → can't work → less money…).",
+              "points": [
+                "Dirty water causes illness (e.g. diarrhoea, cholera)",
+                "So adults can't work / earn less (and spend money on medicine)",
+                "Time spent fetching water (often by girls) means children miss school",
+                "Less education/income keeps the family poor — a cycle"
+              ],
+              "model": "Without clean water, the family drinks dirty water, **so** they catch diseases such as **cholera**. When adults are ill, they **can't work**, **which means** they earn less and spend money on **medicine**. Girls spend hours **fetching water**, **so** they miss **school** and get fewer qualifications. With less education and income, the family **stays poor**, so they can't afford a better water supply — a **cycle of poverty**."
+            },
+            {
+              "q": "Describe one way of improving access to clean water, and explain why it is sustainable.",
+              "marks": 2,
+              "tip": "2 marks: one sentence describing the method, one explaining why it keeps working in the future ('because…').",
+              "points": [
+                "Describes a method (e.g. borehole with hand pump, rainwater harvesting tank, latrines)",
+                "Explains why it's sustainable (cheap, local people can maintain/repair it, uses rain/local resources)"
+              ],
+              "model": "A **borehole with a hand pump** brings up clean underground water for a whole village. It's **sustainable because** it's cheap and **local people are trained to repair it**, so it keeps working after the charity leaves."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-26-pm",
+          "slot": "Afternoon",
+          "subject": "History",
+          "topic": "India under the Raj: sources and interpretations",
+          "minutes": 20,
+          "read": {
+            "title": "India under the Raj: weighing the evidence",
+            "intro": "Last week's empire answer was balanced but needed specific evidence. This week: how historians use sources — and why two people can describe the same thing very differently.",
+            "body": [
+              "Your answer last week about whether the British Empire did more harm than good was well balanced: you looked at both sides and reached a judgement. To get to the top level, historians do two more things. They use **specific evidence** (names, dates, numbers), and they think carefully about **where their evidence comes from**. This session looks at India under British rule, the **Raj**, to practise both.",
+              "## The Raj: a quick reminder",
+              "After the rebellion of 1857, the British government took direct control of India in 1858. A small number of British officials, supported by a large army made up mostly of Indian soldiers, ruled a country of hundreds of millions of people. The Raj lasted until **1947**, when India and Pakistan became independent.",
+              "## Primary and secondary sources",
+              "Historians build their picture of the past from **sources**. A **primary source** comes from the time being studied: a letter, diary, photograph, government report, newspaper or speech. A **secondary source** is created later by someone looking back, such as a history textbook or a documentary. Both are useful, in different ways.",
+              "## Provenance: who, when, why",
+              "The most important question to ask about any source is about its **provenance**: **who** made it, **when**, and **why**. A source isn't 'right' or 'wrong'; it reflects the person who made it and their **purpose**.",
+              "Take India's **railways**. The first passenger train ran in 1853, near Bombay (now Mumbai), and by 1947 India had tens of thousands of miles of track — one of the biggest networks in the world. Two people writing in 1900 might describe them very differently.",
+              "A **British official** writing a report for Parliament might praise the railways as proof that British rule was bringing progress and modern technology to India. His purpose was to show that the Raj was working well, and his career depended on it.",
+              "An **Indian nationalist** — someone campaigning for Indian self-rule — might point out that the railways were built mainly to move **British troops** and to carry **raw materials**, such as cotton, to the ports for export to Britain, and that Indian taxpayers paid for them while British investors made the profits. One nationalist, **Dadabhai Naoroji**, argued in a famous book in 1901 that British rule was 'draining' India's wealth to Britain.",
+              "Both sources are about the same railways, and both contain truth. But each is **selective**: it chooses the facts that support its view. Neither is useless — they just need to be used carefully. In fact, the British official's report is very useful for showing how the British **wanted** the Raj to be seen.",
+              "## Specific evidence: the case against",
+              "Historians who are critical of the Raj point to evidence like this. **Famines:** in the Great Famine of 1876–78, millions of people died while grain was still being exported from India. In the **Bengal famine of 1943**, around 3 million people died; critics argue that the British government's wartime decisions made it far worse. **Economic decline:** historians estimate that India's share of the world's economic output fell from around a quarter in 1700 to just a few per cent by 1950. Cheap British factory-made cloth undercut India's own textile industry, once famous across the world. **Violence:** at **Amritsar** in **1919**, British troops under **General Dyer** fired on an unarmed crowd in an enclosed garden. The official death toll was 379; Indian estimates were much higher.",
+              "## Specific evidence: the case for",
+              "Historians and writers who see some benefits point to things like the railways, the telegraph and irrigation canals; a legal system and civil service that India kept after independence; universities; and the English language, which helps India's economy today. Some also argue that British rule unified a huge and varied land into a single country. Critics reply that India might have modernised anyway, and that these things were built mainly to serve British interests.",
+              "## Indians in the empire",
+              "It's important not to see Indians only as victims. Over a million Indian soldiers fought for Britain in the First World War, and around 2.5 million volunteered in the Second World War — the largest volunteer army in history. Meanwhile, Indians organised to win their independence: the **Indian National Congress** was founded in 1885, and campaigns led by **Mahatma Gandhi**, such as the Salt March of 1930 and the Quit India movement of 1942, put huge pressure on Britain to leave.",
+              "## Interpretations",
+              "Because historians choose different evidence and ask different questions, they reach different **interpretations** of the Raj. Some, often writing in Britain, have emphasised modernisation and order. Others, including many Indian historians, have emphasised exploitation, famine and violence. The interpretation you meet depends partly on **who** is writing, **when** and **why** — exactly like a primary source.",
+              "## How to write a top answer",
+              "When you write about the empire, include **specific evidence** (names, dates, numbers), **consider the source** of any evidence ('This source was written by… so it might…'), look at **both sides**, and reach a **judgement** supported with a reason. Last week's answer did the last two well. This week, add the first two."
+            ],
+            "keywords": [
+              {
+                "term": "Primary source",
+                "def": "A source from the time being studied, e.g. a letter or photograph."
+              },
+              {
+                "term": "Secondary source",
+                "def": "A source created later, looking back, e.g. a textbook."
+              },
+              {
+                "term": "Provenance",
+                "def": "Who made a source, when, and why."
+              },
+              {
+                "term": "Purpose",
+                "def": "Why a source was made — what its creator wanted the audience to think."
+              },
+              {
+                "term": "Interpretation",
+                "def": "A historian's view or judgement of the past, based on chosen evidence."
+              },
+              {
+                "term": "Raj",
+                "def": "British government rule of India, 1858–1947."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Which of these is a primary source about the Raj?",
+              "options": [
+                "A 2020 history textbook",
+                "A documentary made in 2015",
+                "A letter written by a British official in India in 1900",
+                "A website about the Raj"
+              ],
+              "answer": 2,
+              "tag": "Historical skills",
+              "explain": "A primary source comes from the time being studied. The letter was written during the Raj; the others were made later."
+            },
+            {
+              "q": "What does 'provenance' mean?",
+              "options": [
+                "Who made a source, when and why",
+                "How long a source is",
+                "Whether a source is true",
+                "Where a source is kept today"
+              ],
+              "answer": 0,
+              "tag": "Historical skills",
+              "explain": "Provenance is the source's background. It helps you judge its purpose and how to use it."
+            },
+            {
+              "q": "Why might a British official in 1900 praise India's railways?",
+              "options": [
+                "He had never seen a railway",
+                "He was paid by Indian nationalists",
+                "Railways were only built in Britain",
+                "His purpose was to show that British rule was bringing progress"
+              ],
+              "answer": 3,
+              "tag": "Historical skills",
+              "explain": "Officials wanted to show the Raj was successful. That purpose shapes what they chose to say."
+            },
+            {
+              "q": "According to Indian nationalists, what were the railways mainly built for?",
+              "options": [
+                "Moving British troops and carrying raw materials to ports for export",
+                "Tourism",
+                "Taking children to school",
+                "Carrying Indian goods to Indian markets only"
+              ],
+              "answer": 0,
+              "tag": "British Empire",
+              "explain": "Critics argued the railways served British interests — military control and exporting raw materials — while Indians paid for them through taxes."
+            },
+            {
+              "q": "What happened at Amritsar in 1919?",
+              "options": [
+                "India became independent",
+                "The first railway opened",
+                "British troops under General Dyer fired on an unarmed crowd",
+                "Gandhi began the Salt March"
+              ],
+              "answer": 2,
+              "tag": "British Empire",
+              "explain": "The official death toll was 379, with Indian estimates far higher. It turned many Indians against British rule."
+            },
+            {
+              "q": "Roughly how many people died in the Bengal famine of 1943?",
+              "options": [
+                "About 3,000",
+                "About 30,000",
+                "About 300 million",
+                "About 3 million"
+              ],
+              "answer": 3,
+              "tag": "British Empire",
+              "explain": "Around 3 million people died. Critics argue British wartime policies made it much worse."
+            },
+            {
+              "q": "Why is a biased source still useful to a historian?",
+              "options": [
+                "It can show what its creator believed or wanted others to think",
+                "It isn't — biased sources should be thrown away",
+                "Because all sources are completely true",
+                "Because it is old"
+              ],
+              "answer": 0,
+              "tag": "Historical skills",
+              "explain": "A one-sided source is excellent evidence of its author's views and purpose — e.g. how the British wanted the Raj to be seen."
+            },
+            {
+              "q": "About how many Indian soldiers volunteered to fight in the Second World War?",
+              "options": [
+                "About 2,500",
+                "About 2.5 million",
+                "About 25,000",
+                "None"
+              ],
+              "answer": 1,
+              "tag": "British Empire",
+              "explain": "Around 2.5 million — the largest volunteer army in history. Indians were active participants in the empire's story, not just victims."
+            },
+            {
+              "q": "Why do historians reach different interpretations of the Raj?",
+              "options": [
+                "Some historians can't read",
+                "There's no evidence about the Raj",
+                "They choose different evidence and ask different questions, influenced by who and when they are",
+                "Interpretations are always random"
+              ],
+              "answer": 2,
+              "tag": "Historical skills",
+              "explain": "Like sources, interpretations reflect their authors' backgrounds, questions and the evidence they choose."
+            },
+            {
+              "q": "The Raj began in 1858 and ended in 1947. How long did it last?",
+              "options": [
+                "79 years",
+                "89 years",
+                "99 years",
+                "109 years"
+              ],
+              "answer": 1,
+              "tag": "Chronology",
+              "explain": "1947 − 1858 = 89 years."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Why might a British official in 1900 and an Indian nationalist in 1900 describe India's railways differently?",
+              "marks": 3,
+              "tip": "3 marks: say WHO each person was and what they WANTED (their purpose), then explain how that changes what they'd say. Use the word 'purpose'.",
+              "points": [
+                "The British official's purpose was to show British rule brought progress, so he'd praise the railways (modern, useful)",
+                "The nationalist wanted self-rule / to criticise British rule, so he'd stress they served British interests (troops, raw materials, Indian taxes, British profits)",
+                "Each source is selective — chooses facts that support its view (provenance/purpose shapes content)"
+              ],
+              "model": "The **British official's purpose** was to show that British rule was bringing **progress**, so he would praise the railways as **modern technology**. The **Indian nationalist** wanted **self-rule**, so he would point out that the railways were built to move **British troops** and **raw materials**, and that **Indians paid** through taxes. Each is **selective**, choosing facts that support their **purpose**."
+            },
+            {
+              "q": "'British rule brought India more benefits than harm.' Using specific evidence, explain how far you agree.",
+              "marks": 4,
+              "tip": "4 marks: give at least one SPECIFIC piece of evidence for each side (a name, date or number), then a judgement with a reason ('I agree/disagree because…').",
+              "points": [
+                "Specific evidence of benefits (e.g. railways from 1853, legal system, universities, English language)",
+                "Specific evidence of harm (e.g. Bengal famine 1943 ~3 million deaths; Amritsar 1919; decline of textile industry; share of world economy falling)",
+                "A clear judgement",
+                "Judgement supported with a reason (e.g. who the benefits served, scale of harm, the views of Indians at the time)"
+              ],
+              "model": "Some argue British rule brought benefits, such as **railways** (the first opened in **1853**) and a **legal system** India kept after independence. But there was great harm: around **3 million** people died in the **Bengal famine of 1943**, and at **Amritsar in 1919** troops fired on an unarmed crowd. India's share of the world economy also fell from about a **quarter to a few per cent**. I **disagree** with the statement, **because** many benefits mainly served **British interests**, while the harm fell on millions of Indians. *(Either side can score full marks if it's backed by evidence.)*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "sessions": [
+        {
+          "id": "2026-11-27-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Investigating electromagnets",
+          "minutes": 20,
+          "read": {
+            "title": "How strong is your electromagnet? Planning a fair test",
+            "intro": "Science tests always include questions about experiments. This session uses an electromagnet investigation to practise variables, fair tests and reading results.",
+            "body": [
+              "On Wednesday you learned that more turns of wire make an electromagnet stronger. But how do scientists *know*? They test it with an **investigation**. Questions about planning experiments and reading results come up in every science test, whatever the topic, so the skills in this session are worth learning carefully.",
+              "## The question",
+              "A class wants to find out: **Does the number of turns on the coil affect the strength of an electromagnet?** They wrap wire around an iron nail, connect it to a battery, and count how many paperclips it can pick up. They try 10, 20, 30, 40 and 50 turns.",
+              "## Variables",
+              "Every investigation has three kinds of **variable** (things that can change).",
+              "The **independent variable** is the one **you change** on purpose. Here, it's the **number of turns**.",
+              "The **dependent variable** is the one **you measure**, to see if it's affected. Here, it's the **number of paperclips picked up** (a way of measuring strength).",
+              "The **control variables** are the things you must **keep the same**, so that only the independent variable affects the result. Here, they include: the **current** (use the same battery or power supply setting), the **same iron core**, the **same type and size of paperclips**, and the **same type of wire**.",
+              "A memory trick: you **change** the independent variable, you **measure** the dependent variable, and you **control** everything else.",
+              "## Why control variables matter",
+              "Imagine one group used a new battery for 10 turns and an old, weak battery for 50 turns. If 50 turns picked up fewer clips, you couldn't tell whether it was because of the turns or the battery. Keeping everything else the same makes it a **fair test**: any change in the result must be caused by the independent variable.",
+              "## Safety",
+              "Wires carrying a current can get **hot**, especially with many turns or a high current. To stay safe, use a low voltage, don't touch the coil while it's on, and switch off between readings. Saying how to reduce a **hazard** is often worth a mark in plans.",
+              "## Repeating and averaging",
+              "The class did each test **three times**. Repeating readings makes results more **reliable**, because it helps you spot mistakes. Here are their results (made-up but realistic):",
+              "**10 turns:** 3, 3, 3. **20 turns:** 6, 5, 7. **30 turns:** 9, 9, 9. **40 turns:** 12, 7, 12. **50 turns:** 15, 14, 16.",
+              "To find the **mean** (average), add up the readings and divide by how many there are. For 20 turns: (6 + 5 + 7) ÷ 3 = 18 ÷ 3 = **6**. For 50 turns: (15 + 14 + 16) ÷ 3 = 45 ÷ 3 = **15**.",
+              "## Spotting an anomaly",
+              "Look at 40 turns: 12, **7**, 12. The 7 doesn't fit — it's much lower than the other two readings, and it doesn't fit the pattern of the other results. A result like this is called an **anomalous result** (or an anomaly). Maybe a paperclip fell off, or the wire came loose. When you calculate the mean, **leave the anomaly out**: (12 + 12) ÷ 2 = **12**. Even better, repeat that test again.",
+              "## Finding the pattern",
+              "Now the means are: 10 turns → 3 clips; 20 → 6; 30 → 9; 40 → 12; 50 → 15. What's the pattern? A weak answer says 'more turns, more clips'. A strong answer quotes the numbers: '**As the number of turns increases, the number of paperclips picked up increases. Every extra 10 turns picks up 3 more paperclips.**' When you double the turns (20 → 40), the number of clips doubles (6 → 12). Scientists say the strength is **proportional** to the number of turns.",
+              "## Drawing a graph",
+              "To show the results, plot a **line graph**, because both variables are numbers. Put the **independent variable** (number of turns) on the **x-axis** (across) and the **dependent variable** (paperclips) on the **y-axis** (up). Plot the means, then draw a **line of best fit**: a straight line or smooth curve that passes as close as possible to all the points. Here, it would be a straight line going up from the origin. Any point far from the line is a possible anomaly.",
+              "## Writing a conclusion",
+              "A conclusion answers the original question, uses the data, and explains it with science. 'The more turns on the coil, the stronger the electromagnet. Increasing from 10 to 50 turns increased the number of paperclips from 3 to 15. **This is because** each turn of wire adds to the magnetic field, so more turns make a stronger field.' Notice the **'because'**: describing *what* happened is good, but explaining *why* gets the top marks.",
+              "## Evaluating",
+              "Finally, scientists ask how the investigation could be improved. Counting paperclips is a bit rough, because a clip is either picked up or not. A better method might use smaller objects or a **force meter** (newtonmeter) to measure the pull more precisely. You could also test more numbers of turns, such as 60, 70 and 80, to see whether the pattern carries on.",
+              "## The same skills, every topic",
+              "These words — independent, dependent, control, fair test, mean, anomalous, pattern, conclusion — apply to any experiment: plants growing in different light, chemicals reacting at different temperatures, or how far a ball rolls down a ramp. Learn them once and you can use them in every science test."
+            ],
+            "keywords": [
+              {
+                "term": "Independent variable",
+                "def": "The variable you change, e.g. the number of turns."
+              },
+              {
+                "term": "Dependent variable",
+                "def": "The variable you measure, e.g. the number of paperclips picked up."
+              },
+              {
+                "term": "Control variable",
+                "def": "A variable you keep the same to make it a fair test, e.g. the current."
+              },
+              {
+                "term": "Mean",
+                "def": "Add the readings and divide by how many there are. Leave out anomalies."
+              },
+              {
+                "term": "Anomalous result",
+                "def": "A result that doesn't fit the pattern of the others."
+              },
+              {
+                "term": "Line of best fit",
+                "def": "A line on a graph that passes as close as possible to the points."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "In this investigation, what is the independent variable?",
+              "options": [
+                "The number of paperclips",
+                "The number of turns on the coil",
+                "The battery",
+                "The iron nail"
+              ],
+              "answer": 1,
+              "tag": "Working scientifically",
+              "explain": "The independent variable is what you change on purpose: the number of turns."
+            },
+            {
+              "q": "What is the dependent variable?",
+              "options": [
+                "The number of paperclips picked up",
+                "The number of turns",
+                "The type of wire",
+                "The room temperature"
+              ],
+              "answer": 0,
+              "tag": "Working scientifically",
+              "explain": "The dependent variable is what you measure to see the effect: the number of paperclips (a measure of strength)."
+            },
+            {
+              "q": "Which is a control variable?",
+              "options": [
+                "The number of turns",
+                "The number of paperclips",
+                "The current (same battery)",
+                "The result"
+              ],
+              "answer": 2,
+              "tag": "Working scientifically",
+              "explain": "The current must be kept the same, or it could affect the strength too. That keeps the test fair."
+            },
+            {
+              "q": "What makes this a fair test?",
+              "options": [
+                "Doing it quickly",
+                "Using lots of paperclips",
+                "Using a big magnet",
+                "Changing only the number of turns and keeping everything else the same"
+              ],
+              "answer": 3,
+              "tag": "Working scientifically",
+              "explain": "Only the independent variable changes, so any difference in results must be caused by it."
+            },
+            {
+              "q": "Readings for 20 turns were 6, 5 and 7. What is the mean?",
+              "options": [
+                "18",
+                "6",
+                "5",
+                "7"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "(6 + 5 + 7) ÷ 3 = 18 ÷ 3 = 6. (18 is the total, before dividing.)"
+            },
+            {
+              "q": "Readings for 40 turns were 12, 7 and 12. Which is anomalous?",
+              "options": [
+                "The first 12",
+                "The second 12",
+                "None of them",
+                "7"
+              ],
+              "answer": 3,
+              "tag": "Working scientifically",
+              "explain": "7 is much lower than the other two readings and doesn't fit the pattern, so it's anomalous."
+            },
+            {
+              "q": "What should the mean for 40 turns be, ignoring the anomaly?",
+              "options": [
+                "12",
+                "10.3",
+                "31",
+                "7"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "Leave out the anomaly: (12 + 12) ÷ 2 = 12. Including it gives 31 ÷ 3 ≈ 10.3, which is wrongly pulled down."
+            },
+            {
+              "q": "Which is the best description of the pattern (3, 6, 9, 12, 15 clips for 10–50 turns)?",
+              "options": [
+                "More turns, more clips",
+                "The clips go up",
+                "Every extra 10 turns picks up 3 more paperclips",
+                "The electromagnet is strong"
+              ],
+              "answer": 2,
+              "tag": "Working scientifically",
+              "explain": "It describes the trend AND quotes numbers. Vague answers like 'goes up' get fewer marks."
+            },
+            {
+              "q": "On a line graph of these results, what goes on the x-axis?",
+              "options": [
+                "The number of turns (independent variable)",
+                "The number of paperclips",
+                "The date",
+                "The mean"
+              ],
+              "answer": 0,
+              "tag": "Working scientifically",
+              "explain": "The independent variable goes on the x-axis (across); the dependent variable goes on the y-axis (up)."
+            },
+            {
+              "q": "Why should you repeat each reading three times?",
+              "options": [
+                "To make the experiment longer",
+                "To use up the paperclips",
+                "To make the results more reliable and help spot anomalies",
+                "Because the teacher says so"
+              ],
+              "answer": 2,
+              "tag": "Working scientifically",
+              "explain": "Repeats let you spot mistakes (like the 7) and calculate a mean, making results more reliable."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "A student wants to find out whether the number of turns affects the strength of an electromagnet. Name the independent variable, the dependent variable and one control variable, and explain why the control variable must be kept the same.",
+              "marks": 4,
+              "tip": "4 marks = 4 parts. Write them on separate lines: Independent = … / Dependent = … / Control = … / This must stay the same because…",
+              "points": [
+                "Independent: number of turns",
+                "Dependent: number of paperclips picked up (strength)",
+                "Control: e.g. current / battery, same core, same paperclips, same wire",
+                "Explanation: so only the number of turns affects the result — a fair test"
+              ],
+              "model": "**Independent variable:** the number of turns on the coil. **Dependent variable:** the number of paperclips picked up. **Control variable:** the current (use the same battery). It must stay the same **because** a bigger current would also make the electromagnet stronger, so we **couldn't tell** whether a change was caused by the turns. Keeping it the same makes it a **fair test**."
+            },
+            {
+              "q": "A different group got these means: 10 turns – 4 clips; 20 turns – 8; 30 turns – 12; 40 turns – 5; 50 turns – 20. Describe the pattern, identify the anomalous result, and say what the group should do about it.",
+              "marks": 3,
+              "tip": "3 marks: 1) describe the pattern WITH numbers, 2) name the anomaly, 3) say what to do. One sentence each.",
+              "points": [
+                "Pattern with numbers: as turns increase, clips increase — about 4 more clips for every 10 turns",
+                "Anomaly: 40 turns / 5 clips (expected about 16)",
+                "Repeat the 40-turn test / leave it out of the pattern or line of best fit"
+              ],
+              "model": "As the number of turns increases, the number of clips increases: **every 10 extra turns picks up about 4 more clips**. The result for **40 turns (5 clips)** is **anomalous**, because the pattern suggests it should be about **16**. The group should **repeat the 40-turn test** and leave the anomaly out of their conclusion."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-27-pm",
+          "slot": "Afternoon",
+          "subject": "Geography",
+          "topic": "Brazil's sertão: drought and solutions",
+          "minutes": 20,
+          "read": {
+            "title": "Living with drought: Brazil's sertão",
+            "intro": "Back to Brazil, and a real-life comparison of top-down and bottom-up development.",
+            "body": [
+              "Earlier this half-term, you met the **sertão**: the hot, dry interior of Brazil's Northeast, the country's poorest region. It covers roughly an eighth of Brazil and is home to more than 25 million people. Life there has always depended on one thing: whether the rain comes. This session looks at why the sertão suffers from drought, what drought does to people, and two very different solutions — one huge and expensive, one small and simple.",
+              "## Why is the sertão so dry?",
+              "The sertão is **semi-arid**: it gets some rain, but not much, and not reliably. Many places get less than 800 mm a year — a bit more than parts of East Anglia — but it falls in just three or four months, and the strong tropical sun evaporates water quickly. In some years, the rains barely arrive at all. The land is covered in **caatinga**, a scrubby, thorny vegetation whose name means 'white forest' in an indigenous language, because many trees lose their leaves and turn pale in the dry season.",
+              "## The impact of drought",
+              "When the rains fail, crops die and cattle starve. Families who grow their own food, often on small plots of land, are hit hardest. In the past, droughts were devastating. The Great Drought of 1877–79 killed hundreds of thousands of people. Through the twentieth century, millions of **retirantes** ('those who retreat') left the sertão during droughts, walking or crowding onto lorries to look for work in the cities of the Southeast. Many of the workers who built São Paulo and Brasília came from the Northeast — part of the rural–urban migration you studied in Rio.",
+              "Between 2012 and 2017, the sertão suffered one of its worst droughts in decades. Reservoirs dried up and millions of animals died. Yet this time, there was no mass starvation and far less migration than in the past. Why? Partly because of payments like **Bolsa Família**, which you met in your first Brazil session — and partly because of the two water projects below.",
+              "## Solution 1: the São Francisco canals (top-down)",
+              "The **São Francisco** is one of Brazil's great rivers, flowing through the sertão all year round. In 2007, the government began one of its biggest-ever building projects: two enormous canal systems, together almost 500 km long, to carry water from the São Francisco to dry areas of four states. Pumping stations lift the water over hills, and reservoirs store it along the way. The first water reached the state of Paraíba in 2017. The government says the project can supply around 12 million people.",
+              "This is **top-down** development: planned and paid for by central government. Supporters say it brings a reliable water supply to cities and towns and supports farming and industry. But critics point out that it cost billions, took years longer than planned, and some sections have not worked as well as promised. They argue that much of the water goes to cities and large commercial farms, while many small farming families far from the canals see little benefit. Environmentalists also worry about taking water from a river that is already under pressure, and some indigenous and fishing communities along the route say they were not properly consulted.",
+              "## Solution 2: a million cisterns (bottom-up)",
+              "The second solution started with local communities. In 2003, a network of hundreds of local organisations in the semi-arid region, working with the government, launched the **One Million Cisterns** programme.",
+              "A **cistern** is a round concrete tank, built next to a family's house and partly sunk into the ground. Gutters on the roof carry rainwater into it during the rainy season. Each one holds **16,000 litres** — enough drinking and cooking water for a family of five through the long dry season. Local people are trained as builders, so the cisterns are made by the community, using local materials, and families learn how to keep the water clean.",
+              "The results have been remarkable. Over a million cisterns have now been built. Women and girls, who used to walk for hours to fetch water from distant, often dirty ponds, now have clean water at their door. Children have fewer stomach illnesses and more time for school. This is **bottom-up** development and **intermediate technology**: cheap, simple and controlled by the people who use it. It links directly to Thursday's session on water and health.",
+              "The cisterns have limits too. They only store drinking water, not enough to water crops or animals, and they depend on at least some rain falling each year. So the programme has since added larger tanks for growing food.",
+              "## Which is better?",
+              "There's no simple answer, and that's what makes this a good geography question. The canals can move huge amounts of water and support cities and big farms, but they are expensive, slow to build and may not reach the poorest families. The cisterns are cheap, quick to build and reach individual homes, but each one only stores a limited amount of water. Many geographers argue that the best approach combines both. When you answer a 'which is better' question, compare the two directly — cost, who benefits, how sustainable it is — and finish with your own judgement and a reason."
+            ],
+            "keywords": [
+              {
+                "term": "Semi-arid",
+                "def": "A climate with low, unreliable rainfall — drier than most places, but not a desert."
+              },
+              {
+                "term": "Drought",
+                "def": "A long period with much less rain than normal."
+              },
+              {
+                "term": "Retirantes",
+                "def": "People who left the sertão during droughts to find work in cities."
+              },
+              {
+                "term": "Cistern",
+                "def": "A tank that collects and stores rainwater, e.g. from a roof."
+              },
+              {
+                "term": "Top-down development",
+                "def": "Large projects planned and funded by government, e.g. the São Francisco canals."
+              },
+              {
+                "term": "Bottom-up development",
+                "def": "Small projects run with local communities, e.g. the cistern programme."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What does 'semi-arid' mean?",
+              "options": [
+                "Very wet all year",
+                "Low and unreliable rainfall, but not a full desert",
+                "Covered in ice",
+                "Rainforest"
+              ],
+              "answer": 1,
+              "tag": "Brazil: regions",
+              "explain": "Semi-arid areas get some rain, but not much and not reliably. The sertão is semi-arid."
+            },
+            {
+              "q": "Why does the sertão suffer from water shortages even though it gets some rain?",
+              "options": [
+                "The rain falls in just a few months and evaporates quickly in the heat",
+                "It never rains there",
+                "The rain is salty",
+                "All the water flows to the Amazon"
+              ],
+              "answer": 0,
+              "tag": "Brazil: regions",
+              "explain": "Rain comes in a short season, and strong sun evaporates it fast. In some years the rains fail completely."
+            },
+            {
+              "q": "Who were the 'retirantes'?",
+              "options": [
+                "Retired people moving to the coast",
+                "Tourists visiting the sertão",
+                "People who left the sertão in droughts to find work in cities",
+                "Farmers who never left their land"
+              ],
+              "answer": 2,
+              "tag": "Urbanisation",
+              "explain": "Retirantes migrated to cities like São Paulo during droughts — part of Brazil's rural–urban migration."
+            },
+            {
+              "q": "Why is the São Francisco canal project an example of top-down development?",
+              "options": [
+                "It was built by one family",
+                "It is very small",
+                "It goes downhill",
+                "It was planned and funded by central government"
+              ],
+              "answer": 3,
+              "tag": "Closing the gap",
+              "explain": "Top-down projects are large and run by governments. The canals are almost 500 km long and cost billions."
+            },
+            {
+              "q": "How much water does a cistern hold?",
+              "options": [
+                "160 litres",
+                "1,600 litres",
+                "16,000 litres",
+                "16 million litres"
+              ],
+              "answer": 2,
+              "tag": "Brazil: development",
+              "explain": "16,000 litres — enough drinking and cooking water for a family of five through the dry season."
+            },
+            {
+              "q": "Why is the cistern programme an example of bottom-up development?",
+              "options": [
+                "Local communities build and control them, at a small scale",
+                "They are built underground",
+                "They are paid for by foreign TNCs",
+                "They are very expensive"
+              ],
+              "answer": 0,
+              "tag": "Closing the gap",
+              "explain": "The cisterns are small, cheap, built by trained local people and used by individual families — bottom-up."
+            },
+            {
+              "q": "Which is a criticism of the São Francisco canal project?",
+              "options": [
+                "It was too cheap",
+                "It brought too much water to small farms",
+                "It was finished early",
+                "Much of the water goes to cities and big farms, not the poorest families"
+              ],
+              "answer": 3,
+              "tag": "Closing the gap",
+              "explain": "Critics say it was expensive, delayed, and benefits cities and commercial farms more than small farming families far from the canals."
+            },
+            {
+              "q": "What is one limitation of the cisterns?",
+              "options": [
+                "They poison the water",
+                "They only store drinking water, not enough for crops or animals",
+                "They are too expensive to build",
+                "They can only be built in cities"
+              ],
+              "answer": 1,
+              "tag": "Closing the gap",
+              "explain": "Cisterns are great for drinking water but don't hold enough for farming, and they still need some rain each year."
+            },
+            {
+              "q": "A family uses 50 litres a day from a 16,000-litre cistern. How many days will it last?",
+              "options": [
+                "32 days",
+                "3,200 days",
+                "320 days",
+                "80 days"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "16,000 ÷ 50 = 320 days. Quick method: 16,000 ÷ 100 = 160, so ÷ 50 is double that: 320."
+            },
+            {
+              "q": "Over 1 million cisterns have been built, each serving a family of about 5 people. Roughly how many people do they help?",
+              "options": [
+                "About 200,000",
+                "About 5 million",
+                "About 1 million",
+                "About 50 million"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "1 million families × 5 people = about 5 million people. (200,000 comes from dividing instead of multiplying.)"
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Explain how a rainwater cistern helps a family living in the sertão.",
+              "marks": 3,
+              "tip": "3 marks = 3 linked points: how it works, then TWO benefits, each with 'so' or 'which means' (think health, time, school).",
+              "points": [
+                "How it works: collects rainwater from the roof and stores it (16,000 litres) for the dry season",
+                "Benefit: clean water at home, so less illness / better health",
+                "Benefit: women and girls no longer walk hours to fetch water, so more time for school or work"
+              ],
+              "model": "A cistern **collects rainwater** from the roof in the rainy season and **stores 16,000 litres** for the dry season. The water is **clean**, **so** the family gets **ill less often**. Women and girls no longer **walk for hours** to fetch water, **which means** children have **more time for school**."
+            },
+            {
+              "q": "Compare the São Francisco canals and the cistern programme. Which do you think is better for the people of the sertão? Explain your answer.",
+              "marks": 4,
+              "tip": "4 marks: one strength AND one weakness of each project, compared directly (cost, who benefits, sustainability). Then your judgement with 'because…'.",
+              "points": [
+                "Canals: strength (large amounts of water, reliable, supplies cities/millions of people)",
+                "Canals: weakness (cost billions, delays, benefits cities/big farms more than the poorest)",
+                "Cisterns: strength (cheap, quick, built by locals, clean water at home) and/or weakness (limited water, not for crops)",
+                "Clear judgement with a reason"
+              ],
+              "model": "The **canals** move **huge amounts of water** and can supply around **12 million people**, but they **cost billions**, were **delayed**, and much of the water goes to **cities and big farms**. The **cisterns** are **cheap**, built by **local people**, and give families **clean water at home**, but they only hold enough for **drinking**, not crops. I think the cisterns are better for the poorest people, **because** they reach **individual homes** and keep working without expensive help — though the best approach uses both."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

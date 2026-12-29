@@ -38,3 +38,8 @@ Open `https://<your-username>.github.io/daily-reads/parent.html?key=<READ_KEY>` 
 - If she closes the app mid-session it resumes where she left off.
 - `WRITE_KEY` is visible in the public repo; it only lets someone *add* rows. Your results can only be read with `READ_KEY`, which never goes in the repo.
 - After changing `Code.gs`, use Deploy → Manage deployments → Edit → New version, so the URL stays the same.
+
+## Starting a new term
+- Copy the finished `content/week.json` files into `content/archive/<term>/` (without their `feedback` card).
+- Set `"term": { "name": "Spring term", "start": "YYYY-MM-DD" }` in the new `week.json`. The dashboard then counts only results from that date; older ones stay in the Sheet and appear under "Earlier results".
+- Diagrams: an item in `read.body`, or a question's `fig`, can be `{ "svg": "<svg …>", "caption": "…" }`.

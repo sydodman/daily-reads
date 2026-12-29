@@ -24,6 +24,7 @@
   input{width:100%;font:inherit;padding:12px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);margin-top:6px}
   blockquote{margin:6px 0 0;padding-left:10px;border-left:3px solid var(--line);color:var(--ink);white-space:pre-wrap}
   .scroll{overflow-x:auto}
+  summary{cursor:pointer;font-weight:600} .past{padding:8px 0;border-top:1px solid var(--line)} .past summary{font-weight:400}
 </style>
 </head>
 <body>
@@ -68,7 +69,10 @@
   }
 
   function render(data, pack){
-    const sessions = data.sessions||[], answers = data.answers||[];
+    // week.json's term.start splits the Sheet: this term drives the page, older results stay under "Earlier results".
+    const day = x => String(x.date).slice(0,10), start = (pack&&pack.term&&pack.term.start)||"";
+    const sessions = (data.sessions||[]).filter(s=>day(s)>=start), answers = (data.answers||[]).filter(a=>day(a)>=start);
+    const past = (data.sessions||[]).filter(s=>day(s)<start).sort((a,b)=>day(a)<day(b)?1:-1);
     const byId = {}; sessions.forEach(s=>byId[s.sessionId]=s);
     const planned = []; if (pack) (pack.days||[]).forEach(d=>(d.sessions||[]).forEach(s=>planned.push(Object.assign({date:d.date},s))));
     const wk = planned.map(p=>byId[p.id]).filter(Boolean);
@@ -78,7 +82,7 @@
     const totMin = Math.round(wk.reduce((a,s)=>a+Number(s.activeMin||0),0));
 
     let h = '<div class="topbar"><h1>Daily Reads</h1><button class="link" id="refresh">Refresh</button></div>';
-    h += '<p class="muted">'+(pack?esc(pack.title||"This week")+' · week of '+esc(nice(pack.week||planned[0]?.date||today)):"No content pack found")+'</p>';
+    h += '<p class="muted">'+(pack?(pack.term?esc(pack.term.name)+' · ':'')+esc(pack.title||"This week")+' · week of '+esc(nice(pack.week||planned[0]?.date||today)):"No content pack found")+'</p>';
     h += '<div class="tiles">'+
       tile(wk.length+"/"+due.length, "sessions done (so far)")+
       tile(avgPct==null?"–":avgPct+"%", "average score")+
@@ -126,6 +130,8 @@
       h += '<h2>In her own words</h2>'+refl.map(s=>'<div class="card"><div class="small muted">'+esc(nice(s.date))+' · '+esc(s.topic)+'</div><blockquote>'+esc(s.reflection)+'</blockquote></div>').join("");
     }
 
+    if (past.length) h += earlier(past);
+
     h += '<h2>Weekend planning</h2><div class="card"><p style="margin-top:0">Copies a compact summary you can paste into Claude when you plan next week.</p><button class="btn" id="copy">Copy summary for Claude</button></div>';
     h += '<p class="small muted"><button class="link" id="forget">Forget key on this device</button></p>';
     app.innerHTML = h;
@@ -140,6 +146,15 @@
         missed, weakTags: tagList.filter(t=>t.pct<70).map(t=>t.subject+": "+t.tag+" "+t.ok+"/"+t.n), wrongAnswers: wrong }, null, 1);
       try { await navigator.clipboard.writeText(txt); e.target.textContent="Copied ✓"; } catch(err){ prompt("Copy this:", txt); }
     };
+  }
+  function earlier(past){
+    const avg = (list,k)=>Math.round(list.reduce((a,s)=>a+Number(s[k]||0),0)/list.length);
+    const subj = {}; past.forEach(s=>(subj[s.subject]=subj[s.subject]||[]).push(s));
+    return '<h2>Earlier results</h2><details class="card"><summary>Last term: '+past.length+' sessions · '+avg(past,"pct")+'% average · '+avg(past,"activeMin")+' min each</summary>'+
+      '<table><tr><th>Subject</th><th class="num">Sessions</th><th class="num">Average</th></tr>'+
+      Object.keys(subj).sort().map(k=>{const p=avg(subj[k],"pct");return '<tr><td><span class="pill '+esc(k)+'">'+esc(k)+'</span></td><td class="num">'+subj[k].length+'</td><td class="num '+cls(p)+'">'+p+'%</td></tr>';}).join("")+'</table>'+
+      past.map(s=>'<details class="past"><summary>'+esc(nice(s.date))+' · '+esc(s.topic)+' · <span class="'+cls(s.pct)+'">'+esc(s.score)+'/'+esc(s.total)+'</span></summary>'+
+        (String(s.reflection||"").trim()?'<blockquote>'+esc(s.reflection)+'</blockquote>':'<p class="small muted">No written answer.</p>')+'</details>').join("")+'</details>';
   }
   function tile(b,s){ return '<div class="tile"><b>'+esc(b)+'</b><span>'+esc(s)+'</span></div>'; }
   load();

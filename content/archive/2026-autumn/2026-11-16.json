@@ -1,0 +1,2779 @@
+{
+  "week": "2026-11-16",
+  "title": "Week 2 — Test revision, Brazil & poetry",
+  "days": [
+    {
+      "date": "2026-11-15",
+      "sessions": [
+        {
+          "id": "2026-11-15-rev1",
+          "slot": "Revision 1",
+          "subject": "Science",
+          "topic": "Test revision: inheritance, twins and variation",
+          "minutes": 20,
+          "read": {
+            "title": "Inheritance: why you look like your parents (but not exactly)",
+            "intro": "Revision for Monday's test. Exam questions on this topic are about explaining — so pay attention to the key words in bold.",
+            "body": [
+              "Look at a family photo. A daughter might have her father's brown hair and her mother's blue eyes. Her brother might have curly hair like their grandmother. Characteristics passed from parents to children are called **inherited characteristics**, and exam questions love asking you to explain exactly how that happens. The good news is that the explanation always uses the same handful of key words. Learn them, and you can pick up marks on almost any inheritance question.",
+              "## Where genetic information is kept",
+              "Start from the biggest structure and work down. Inside almost every cell is a **nucleus**. Inside the nucleus are **chromosomes**: 46 of them in a human body cell, arranged in 23 pairs. Each chromosome is a long molecule of **DNA**. Along the DNA are sections called **genes**, and each gene carries the instructions for a characteristic, such as eye colour.",
+              "A useful way to remember the order: nucleus → chromosome → DNA → gene. It's like a library (nucleus) containing books (chromosomes) written in a language (DNA), with each recipe in the book being a gene.",
+              "## How it gets from parents to a child",
+              "This is the explanation examiners are looking for, so learn it almost word for word.",
+              "Genetic information is carried in **genes**, on the chromosomes in the **nucleus** of the **sperm** cell and the **egg** cell. Sperm and egg cells are made by meiosis, so each one carries only **half** the normal number of chromosomes: 23 instead of 46. At **fertilisation**, the nucleus of the sperm **joins** with the nucleus of the egg. The fertilised egg now has a full set of 46 chromosomes — **half from the mother and half from the father**. It then divides again and again by mitosis, so every cell in the baby's body gets a copy of those same genes.",
+              "Notice how many key words are in that paragraph: genes, chromosomes, nucleus, sperm, egg, half, fertilisation, join. In a two-mark question, a typical mark scheme gives one mark for saying the information is in the sperm and egg (or in genes or chromosomes), and one mark for saying they join at fertilisation.",
+              "## Why children have characteristics of both parents",
+              "Because half of a child's genes come from the mother and half from the father, the child inherits instructions from both of them. That is why a girl can have her father's brown hair *and* her mother's blue eyes. For each characteristic, she has genes from both parents, and the mixture decides what she looks like.",
+              "Brothers and sisters are not identical because every sperm and every egg carries a **different mixture** of the parent's genes, thanks to the shuffling in meiosis. So each child gets a different combination.",
+              "## Identical twins",
+              "Identical twins are the big exception. They come from **one fertilised egg** which splits into two, and each half grows into a baby. Because they started as the same cell, they have **exactly the same genes**. That is the answer to the classic one-mark question: 'Why do identical twins have identical inherited characteristics?' — *because they have the same genes, as they developed from the same fertilised egg*.",
+              "Non-identical twins come from two different eggs fertilised by two different sperm. They are no more alike than any other brothers and sisters, and they can even be a boy and a girl.",
+              "## Nature and nurture: two causes of variation",
+              "Differences between people are called **variation**, and they have two causes.",
+              "**Inherited variation** is caused by genes. Examples include natural eye colour, natural hair colour, blood group and whether your earlobes are attached.",
+              "**Environmental variation** is caused by your surroundings and the way you live: your diet, exercise, the climate you live in, accidents and so on. Examples include scars, tattoos, dyed hair, the language you speak and how many languages you know.",
+              "Many characteristics are affected by **both**. Your genes affect how tall you could grow, but so does your diet as a child. Your genes give you a natural skin colour, but sunlight makes your skin produce more of a dark pigment, so you **tan**. Your genes affect your build, but your **weight** depends a lot on what you **eat** and how much **exercise** you do.",
+              "## Twin studies",
+              "Identical twins are perfect for working out whether a characteristic is inherited or environmental, because their genes are the same. **Any difference between identical twins must be caused by the environment.**",
+              "Imagine identical twins, Amy and Beth. Amy moves abroad to work outdoors in a hot, sunny country, while Beth works in an office in Manchester. Years later, their eye colour is still exactly the same, because eye colour is controlled **only by genes**, and the environment can't change it. But Amy's skin is darker, because she spends much more time in the **sun**, which makes her skin tan. And their weights are different, because they have different **diets** and do different amounts of **exercise**. Same genes, different environments.",
+              "## Continuous and discontinuous variation",
+              "Scientists also sort variation by the kind of data it gives. **Discontinuous** variation falls into separate groups, with nothing in between: blood group (A, B, AB or O), or attached and unattached earlobes. You show it on a **bar chart**. **Continuous** variation can take any value within a range: height, weight, arm span. You show it on a **histogram** or line graph. Characteristics affected by the environment are usually continuous.",
+              "## Exam technique: count the marks",
+              "Every written question in a science test shows the number of marks. **One mark usually means one clear point.** For a two-mark question, make two separate points. For a three-mark 'explain' question, give three linked points, using the key words. The written questions in this app now work the same way, so use them as practice for Monday."
+            ],
+            "keywords": [
+              {
+                "term": "Gene",
+                "def": "A section of DNA on a chromosome that carries the instructions for a characteristic."
+              },
+              {
+                "term": "Fertilisation",
+                "def": "When the nucleus of a sperm joins with the nucleus of an egg."
+              },
+              {
+                "term": "Inherited variation",
+                "def": "Differences caused by genes, e.g. natural eye colour or blood group."
+              },
+              {
+                "term": "Environmental variation",
+                "def": "Differences caused by surroundings or lifestyle, e.g. scars, tanning, weight from diet."
+              },
+              {
+                "term": "Identical twins",
+                "def": "Twins from one fertilised egg that split in two, so they have the same genes."
+              },
+              {
+                "term": "Continuous / discontinuous",
+                "def": "Variation with any value in a range (height) / variation in separate groups (blood group)."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Where in a cell is genetic information stored?",
+              "options": [
+                "In the cell membrane",
+                "In the cytoplasm",
+                "In the nucleus",
+                "In the cell wall"
+              ],
+              "answer": 2,
+              "tag": "Inheritance",
+              "explain": "Genes are on chromosomes, which are found in the nucleus — the cell's control centre."
+            },
+            {
+              "q": "Which list goes in order from largest to smallest?",
+              "options": [
+                "Nucleus → chromosome → gene",
+                "Gene → chromosome → nucleus",
+                "Chromosome → nucleus → gene",
+                "Gene → nucleus → chromosome"
+              ],
+              "answer": 0,
+              "tag": "Inheritance",
+              "explain": "The nucleus contains chromosomes, and each chromosome carries many genes. Library → book → recipe."
+            },
+            {
+              "q": "Which sentence best describes how genetic information is passed from parents to a child?",
+              "options": [
+                "The baby's blood mixes with the mother's blood",
+                "Genes are carried in the sperm and egg, which join at fertilisation",
+                "The child copies its parents while growing up",
+                "Genes are passed on through breast milk"
+              ],
+              "answer": 1,
+              "tag": "Inheritance",
+              "explain": "This is the two-mark answer: the information is in genes in the sperm and egg (1 mark), and they join at fertilisation (1 mark)."
+            },
+            {
+              "q": "What fraction of a child's genes come from its mother?",
+              "options": [
+                "All of them",
+                "A quarter",
+                "Three-quarters",
+                "Half"
+              ],
+              "answer": 3,
+              "tag": "Inheritance",
+              "explain": "The egg carries 23 chromosomes and the sperm 23, so half of the child's genes come from each parent."
+            },
+            {
+              "q": "Why do identical twins have identical inherited characteristics?",
+              "options": [
+                "They live in the same house",
+                "They eat the same food",
+                "They developed from the same fertilised egg, so they have the same genes",
+                "They were born on the same day"
+              ],
+              "answer": 2,
+              "tag": "Variation",
+              "explain": "One fertilised egg split into two, so both babies have exactly the same genes. Living together or eating the same food are environmental, not inherited."
+            },
+            {
+              "q": "Which characteristic is caused only by the environment?",
+              "options": [
+                "A scar",
+                "Natural eye colour",
+                "Blood group",
+                "Natural hair colour"
+              ],
+              "answer": 0,
+              "tag": "Variation",
+              "explain": "A scar is caused by an injury — nothing to do with your genes. The other three are inherited."
+            },
+            {
+              "q": "Which characteristic is affected by both genes and the environment?",
+              "options": [
+                "Blood group",
+                "Weight",
+                "Natural eye colour",
+                "Having attached earlobes"
+              ],
+              "answer": 1,
+              "tag": "Variation",
+              "explain": "Genes affect your build, but diet and exercise have a big effect on weight. The others are controlled by genes alone."
+            },
+            {
+              "q": "Identical twins have different skin colours after one of them works outdoors in a hot country for years. What is the best explanation?",
+              "options": [
+                "Their genes have changed",
+                "They were never really identical",
+                "Skin colour is controlled only by genes",
+                "Sunlight made one twin's skin tan, which is environmental variation"
+              ],
+              "answer": 3,
+              "tag": "Variation",
+              "explain": "Identical twins have the same genes, so any difference must come from the environment. Sunlight makes skin produce more dark pigment, so the outdoor twin is tanned."
+            },
+            {
+              "q": "Which of these is an example of continuous variation?",
+              "options": [
+                "Blood group",
+                "Height",
+                "Attached or unattached earlobes",
+                "Eye colour group (blue, green or brown)"
+              ],
+              "answer": 1,
+              "tag": "Variation",
+              "explain": "Height can be any value within a range, so it is continuous. The others fall into separate groups, so they are discontinuous."
+            },
+            {
+              "q": "In a class of 30 pupils, 6 have blue eyes. What percentage is that?",
+              "options": [
+                "6%",
+                "30%",
+                "20%",
+                "18%"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "6 out of 30 = 6 ÷ 30 = 0.2 = 20%. Quick check: 10% of 30 is 3, so 6 is 20%."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Describe how genetic information is passed on from parents to their child.",
+              "marks": 2,
+              "points": [
+                {
+                  "idea": "Genetic information (genes / chromosomes / DNA) is carried in the sperm and the egg",
+                  "keys": [
+                    [
+                      "sperm",
+                      "egg",
+                      "gamete",
+                      "sex cell"
+                    ],
+                    [
+                      "gene",
+                      "chromosome",
+                      "dna",
+                      "genetic"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "The sperm and egg join at fertilisation",
+                  "keys": [
+                    [
+                      "fertilis",
+                      "fertiliz",
+                      "join",
+                      "fuse",
+                      "combine",
+                      "meet"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "The child gets half its genes from each parent",
+                  "keys": [
+                    [
+                      "half",
+                      "23",
+                      "50%",
+                      "each parent"
+                    ]
+                  ]
+                }
+              ],
+              "model": "Genetic information is carried in genes on the chromosomes in the nucleus of the **sperm** and the **egg**. At **fertilisation** the sperm and egg **join**, so the child gets **half** its genes from each parent."
+            },
+            {
+              "q": "Identical twins Amy and Beth have the same eye colour. Amy works outdoors in a hot, sunny country and Beth works in an office in England. Amy now has darker skin and weighs less. Explain why their eye colour is the same, but their skin colour and weight are different.",
+              "marks": 3,
+              "points": [
+                {
+                  "idea": "They have the same genes, because they came from the same fertilised egg",
+                  "keys": [
+                    [
+                      "same gene",
+                      "identical gene",
+                      "same dna",
+                      "same genetic",
+                      "same chromosome",
+                      "same egg",
+                      "one egg",
+                      "same fertilised",
+                      "identical twin"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Eye colour is controlled only by genes, so the environment can't change it",
+                  "keys": [
+                    [
+                      "eye"
+                    ],
+                    [
+                      "only",
+                      "just",
+                      "inherit",
+                      "not affected",
+                      "isn't affected",
+                      "can't change",
+                      "cannot change",
+                      "can't be changed",
+                      "doesn't change"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Skin colour is affected by the environment: the sun makes Amy's skin tan",
+                  "keys": [
+                    [
+                      "sun",
+                      "uv",
+                      "tan",
+                      "heat",
+                      "hot"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Weight is affected by the environment: diet and exercise",
+                  "keys": [
+                    [
+                      "diet",
+                      "food",
+                      "eat",
+                      "exercise",
+                      "active",
+                      "lifestyle",
+                      "activit",
+                      "work"
+                    ]
+                  ]
+                }
+              ],
+              "model": "Amy and Beth are identical twins, so they have the **same genes**. Eye colour is controlled **only by genes**, so it is the same. Skin colour and weight are also affected by the **environment**: Amy's skin is darker because the **sun** has made it tan, and their weights differ because of different **diets** and amounts of **exercise**."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-15-rev2",
+          "slot": "Revision 2",
+          "subject": "Science",
+          "topic": "Test revision: selective breeding",
+          "minutes": 20,
+          "read": {
+            "title": "Selective breeding: when humans do the choosing",
+            "intro": "Revision for Monday's test. Learn the three steps — they come up again and again.",
+            "body": [
+              "Ten thousand years ago, the ancestor of maize (corn) was a scrappy wild grass called teosinte, with a tiny 'cob' of a dozen or so hard seeds. Today, an ear of sweetcorn can have hundreds of fat, juicy kernels. Wild cabbage, a straggly plant from the coasts of Europe, has been turned into cabbages, broccoli, cauliflower, kale and Brussels sprouts. And every breed of dog, from a Chihuahua to a Great Dane, is descended from wolves. None of this happened by accident. It happened through **selective breeding**.",
+              "## What is selective breeding?",
+              "Selective breeding (also called **artificial selection**) is when **humans choose** which plants or animals breed together, so that the offspring have the characteristics people want. Farmers have done it for thousands of years, long before anyone knew what a gene was. They simply noticed that offspring tend to resemble their parents. So if you only let your best plants or animals breed, the next generation will be a bit better — and if you keep doing it, the improvements build up.",
+              "## The three steps",
+              "This is the part that exam questions ask about most. There are three steps.",
+              "**Step 1: choose the parents.** Select parent plants or animals that have the characteristic you want. If you want cows that produce lots of milk, choose the cows that give the most milk and a bull whose mother gave lots of milk.",
+              "**Step 2: breed them and select the best offspring.** Breed the chosen parents together. Then look at the offspring and **select** the ones that show the wanted characteristic most strongly.",
+              "**Step 3: repeat over many generations.** Breed those best offspring together, then choose the best of *their* offspring, and so on, for many **generations**. Eventually, all the offspring reliably have the characteristic. Breeders say the variety now 'breeds true'.",
+              "## Combining two characteristics",
+              "Often a breeder wants to combine the good points of two different varieties. Imagine a wheat breeder with two varieties. Variety P has **short stalks** but produces only a little grain. Variety Q produces **lots of grain** but has long stalks. The breeder wants a variety with short stalks *and* lots of grain.",
+              "The steps are the same. First, **cross** (breed) variety P with variety Q. Some of the offspring will, by chance, have inherited both short stalks and high grain. Second, **select** only those offspring with both characteristics. Third, breed them together and keep selecting the ones with both characteristics, over many generations, until all the offspring have short stalks and high grain every time.",
+              "A common mistake is to cross two varieties that *both* lack one of the wanted characteristics. If neither parent variety has short stalks, the offspring can't inherit short stalks. At least one parent must have each characteristic you want.",
+              "## Why short stalks? A lesson in glucose",
+              "In the 1950s and 1960s, scientists bred new varieties of wheat and rice with much shorter stalks. These 'dwarf' varieties helped to more than double crop harvests in countries such as India and Mexico, a change called the **Green Revolution**. Why did shorter stalks help?",
+              "Plants make **glucose** by photosynthesis. The glucose has several jobs: it provides energy (through respiration) for growth, it is used to make **cellulose** for cell walls, and it is turned into **starch**, which is stored in the grain. A plant only makes so much glucose. If it puts lots of glucose into growing a long stalk, with all the cell walls that needs, there is less left over to store as starch in the grain. A plant with a short stalk uses **less glucose** on the stalk, so **more glucose can be turned into starch and stored in the grain**. Short stalks have another advantage: tall plants heavy with grain tend to fall over in wind and rain, and grain that lies on wet ground can rot.",
+              "## Reading the data",
+              "Exam questions often give you a table. Here is one (with made-up figures). Old wheat variety: average stalk length 140 cm; grain produced 0.4 kg per square metre. Modern wheat variety: average stalk length 80 cm; grain produced 0.7 kg per square metre.",
+              "You can say the modern variety's stalk is 60 cm shorter (140 − 80), and that it produces 0.3 kg more grain per square metre (0.7 − 0.4). As a **percentage increase**, that's 0.3 ÷ 0.4 × 100 = 75% more grain. Always quote numbers from the table, with units, when you describe data.",
+              "## What else do farmers breed for?",
+              "If an exam asks for **one other characteristic** farmers might want, think about what increases the amount of food produced: **resistance to disease**, **resistance to pests**, **drought resistance** (surviving with little water), **faster growth**, **more grains per ear**, or **bigger fruit**. For animals: more milk, more meat, more eggs, a gentle temperament, or resistance to disease.",
+              "## Selective breeding vs natural selection",
+              "These two ideas are closely related. In both, individuals with certain characteristics breed and pass them on, so the population changes over generations. The difference is **who does the choosing**. In natural selection, the environment does it: the individuals best suited to their surroundings survive and breed. In selective breeding, **humans** do it, choosing the characteristics that are useful to *us*, not necessarily to the plant or animal.",
+              "## The downsides",
+              "Selective breeding reduces **variation**, because breeders keep using the same few 'best' parents. If all the wheat in a region is genetically very similar, a new disease that attacks one plant can wipe out the whole crop. In the 1840s, Ireland relied on a small number of potato varieties; when potato blight arrived, crops failed across the country and around a million people died in the famine. Inbreeding can also cause health problems: some dog breeds, such as pugs and bulldogs, have been bred for flat faces and now often struggle to breathe."
+            ],
+            "keywords": [
+              {
+                "term": "Selective breeding",
+                "def": "When humans choose plants or animals with wanted characteristics to breed together (artificial selection)."
+              },
+              {
+                "term": "Cross",
+                "def": "To breed two different varieties together."
+              },
+              {
+                "term": "Generation",
+                "def": "One step in a family line: parents, then offspring, then their offspring…"
+              },
+              {
+                "term": "Starch",
+                "def": "A store of glucose, kept in grains, seeds and potatoes."
+              },
+              {
+                "term": "Yield",
+                "def": "The amount of crop produced, e.g. kg of grain per square metre."
+              },
+              {
+                "term": "Variation",
+                "def": "Differences between individuals. Selective breeding reduces variation."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What is selective breeding?",
+              "options": [
+                "When animals choose their own mates",
+                "When the environment decides which individuals survive",
+                "When humans choose plants or animals with wanted characteristics to breed together",
+                "When genes are changed in a laboratory"
+              ],
+              "answer": 2,
+              "tag": "Selective breeding",
+              "explain": "In selective breeding, humans do the choosing. When the environment decides, it's natural selection. Changing genes in a lab is genetic engineering."
+            },
+            {
+              "q": "What is the first step in selective breeding?",
+              "options": [
+                "Choose parents that have the wanted characteristic",
+                "Kill the weakest offspring",
+                "Wait for a mutation",
+                "Plant as many seeds as possible"
+              ],
+              "answer": 0,
+              "tag": "Selective breeding",
+              "explain": "Step 1: choose parents with the characteristic. Step 2: breed them and select the best offspring. Step 3: repeat over many generations."
+            },
+            {
+              "q": "Why must selective breeding be repeated over many generations?",
+              "options": [
+                "Because the first offspring always die",
+                "So that the wanted characteristic becomes reliable in all the offspring",
+                "Because animals forget what they've learned",
+                "To increase variation"
+              ],
+              "answer": 1,
+              "tag": "Selective breeding",
+              "explain": "One round improves things a little. Repeating it over many generations makes the characteristic appear reliably in every offspring. (It actually reduces variation.)"
+            },
+            {
+              "q": "Variety P has short stalks and little grain. Variety Q has long stalks and lots of grain. How should a breeder get short stalks and lots of grain?",
+              "options": [
+                "Breed P with P for many generations",
+                "Breed Q with Q for many generations",
+                "Cut the stalks of variety Q",
+                "Cross P with Q, select offspring with both features, and repeat"
+              ],
+              "answer": 3,
+              "tag": "Selective breeding",
+              "explain": "Each parent variety supplies one wanted feature. Cross them, select offspring that have both, and keep breeding and selecting over many generations."
+            },
+            {
+              "q": "Why can a wheat plant with a short stalk store more starch in its grain?",
+              "options": [
+                "Short stalks get more sunlight",
+                "Less glucose is used to make the stalk, so more can be turned into starch in the grain",
+                "Short stalks contain starch",
+                "Short plants need no glucose for growth"
+              ],
+              "answer": 1,
+              "tag": "Selective breeding",
+              "explain": "Glucose is used for energy, for cell walls (cellulose) and for starch. Less glucose spent building a long stalk leaves more to store as starch in the grain."
+            },
+            {
+              "q": "Old wheat produces 0.4 kg of grain per m² and modern wheat 0.7 kg per m². How much more does modern wheat produce?",
+              "options": [
+                "0.3 kg per m²",
+                "1.1 kg per m²",
+                "0.03 kg per m²",
+                "3 kg per m²"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "0.7 − 0.4 = 0.3 kg per m². Always include units when you quote data."
+            },
+            {
+              "q": "Using the same figures (0.4 kg rising to 0.7 kg), what is the percentage increase?",
+              "options": [
+                "30%",
+                "57%",
+                "43%",
+                "75%"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "Percentage increase = increase ÷ original × 100 = 0.3 ÷ 0.4 × 100 = 75%. Divide by the ORIGINAL amount (0.4), not the new one."
+            },
+            {
+              "q": "Which characteristic would most help a farmer increase the amount of corn produced?",
+              "options": [
+                "Prettier leaves",
+                "Taller stalks",
+                "Resistance to disease",
+                "Fewer grains per cob"
+              ],
+              "answer": 2,
+              "tag": "Selective breeding",
+              "explain": "Disease resistance means fewer plants are damaged or killed, so more grain is harvested. Other good answers: pest resistance, drought resistance, faster growth, more grains per cob."
+            },
+            {
+              "q": "What is the main difference between selective breeding and natural selection?",
+              "options": [
+                "Only natural selection involves genes",
+                "In selective breeding humans choose; in natural selection the environment 'chooses'",
+                "Selective breeding takes longer",
+                "Natural selection only happens to plants"
+              ],
+              "answer": 1,
+              "tag": "Natural selection",
+              "explain": "Both change a population over generations. The difference is who selects: humans (for characteristics useful to us) or the environment (characteristics that help survival)."
+            },
+            {
+              "q": "Why can selective breeding make a crop more at risk from a new disease?",
+              "options": [
+                "It makes the plants grow too fast",
+                "It removes all the genes",
+                "It reduces variation, so if one plant is vulnerable, they all may be",
+                "It makes the plants too tall"
+              ],
+              "answer": 2,
+              "tag": "Selective breeding",
+              "explain": "With little variation, there may be no plants with resistance to a new disease, so the whole crop can fail — as happened with potatoes in the Irish famine."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "A farmer has one tomato variety that gives lots of fruit but catches disease easily, and another that resists disease but gives little fruit. Describe the three steps the farmer should use to breed a variety that always gives lots of fruit and resists disease.",
+              "marks": 3,
+              "points": [
+                {
+                  "idea": "Cross (breed) the two varieties together",
+                  "keys": [
+                    [
+                      "cross",
+                      "breed",
+                      "pollinat",
+                      "mate",
+                      "reproduce",
+                      "combine"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Select the offspring that have both characteristics",
+                  "keys": [
+                    [
+                      "select",
+                      "choose",
+                      "pick",
+                      "keep",
+                      "take"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Breed those together and repeat over many generations",
+                  "keys": [
+                    [
+                      "repeat",
+                      "generation",
+                      "again",
+                      "over and over",
+                      "many times",
+                      "keep doing",
+                      "continue"
+                    ]
+                  ]
+                }
+              ],
+              "model": "1. **Cross** the high-fruit variety with the disease-resistant variety. 2. **Select** the offspring that have both lots of fruit and disease resistance. 3. Breed these together and **repeat** for **many generations** until all the offspring always have both characteristics."
+            },
+            {
+              "q": "Modern wheat has much shorter stalks than old wheat, but it stores more starch in its grain. Use what you know about glucose to explain why.",
+              "marks": 2,
+              "points": [
+                {
+                  "idea": "Less glucose is used to make the stalk (its cell walls) / for growth",
+                  "keys": [
+                    [
+                      "glucose",
+                      "energy",
+                      "sugar",
+                      "food"
+                    ],
+                    [
+                      "stalk",
+                      "stem",
+                      "cell wall",
+                      "grow",
+                      "cellulose"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "So more glucose is turned into starch and stored in the grain",
+                  "keys": [
+                    [
+                      "starch",
+                      "store"
+                    ],
+                    [
+                      "grain",
+                      "seed"
+                    ]
+                  ]
+                }
+              ],
+              "model": "A shorter stalk needs **less glucose** to grow it and make its **cell walls**, so **more glucose** is left to be turned into **starch** and **stored in the grain**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "sessions": [
+        {
+          "id": "2026-11-16-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Test day: peppered moths, natural selection and data",
+          "minutes": 20,
+          "read": {
+            "title": "Test day: natural selection and reading the data",
+            "intro": "Last revision before your test. Two things to nail: explaining natural selection step by step, and getting the marks for graphs and maps.",
+            "body": [
+              "Good luck today! This last session pulls together two things that often appear in science tests: explaining **natural selection** properly, and answering questions about **graphs, tables and maps**. You already know the story of the peppered moth. Today is about turning what you know into marks.",
+              "## Natural selection: chance and not chance",
+              "Last week, some of your answers said that whether a giraffe's neck is longer than its parent's 'is a chance'. That's half right, and it's worth sorting out because it could cost marks.",
+              "**The variation is down to chance.** Which genes an animal is born with depends on the random shuffle of meiosis and fertilisation, and occasionally on a random change in a gene, called a **mutation**. So whether a particular giraffe is born with a slightly longer neck is luck.",
+              "**The survival is not down to chance.** Once there is variation, the environment 'tests' it. Giraffes with longer necks can reach more leaves, especially when food is scarce, so they are **more likely to survive and breed**. That's why it's called *selection*: the environment selects which variations get passed on. Over many generations, the longer-neck genes become more common.",
+              "So a full natural selection answer always has these links. Learn them as a chain:",
+              "**1. Variation:** individuals in a population are different (e.g. some moths dark, some pale). **2. Advantage:** some variations help an individual survive in its environment (e.g. camouflage). **3. Survival:** those individuals are more likely to survive (e.g. fewer are eaten by birds). **4. Breeding and passing on:** they breed and pass on their genes to their offspring. **5. Over many generations:** the useful characteristic becomes more common in the population.",
+              "In a four-mark question, each of these links is likely to be worth a mark. If you only say 'it's chance', you get none of them.",
+              "## The peppered moth, using the chain",
+              "Before the 1800s, most peppered moths in Britain were pale and speckled, which camouflaged them on pale, lichen-covered trees. A few were dark (**variation**). During the Industrial Revolution, soot from factories blackened trees near cities. Now dark moths were **camouflaged** and pale ones stood out (**advantage**). Birds ate more of the pale moths, so more dark moths **survived** (**survival**). The dark moths bred and **passed on** the gene for dark wings to their offspring (**passing on**). Over many generations, dark moths became **more common** — by the 1890s, around 98% of the peppered moths near Manchester were dark (**over generations**). After the Clean Air Act of 1956 cut pollution, the trees became paler, and the chain ran the other way: pale moths became common again.",
+              "One trap: never write that soot made the moths turn dark, or that moths 'changed colour to hide'. Moths can't choose their colour, and soot doesn't change genes.",
+              "## Reading a line graph",
+              "Imagine a survey in one city recorded the percentage of dark moths every ten years (these figures are made up, but follow the real pattern): 1960: 95%. 1970: 90%. 1980: 70%. 1990: 30%. 2000: 10%.",
+              "**Reading a value:** in 1980, the percentage of dark moths was 70%. Every moth is either dark or speckled, so the percentages always add up to **100%**. That means in 1980, 100 − 70 = **30%** were speckled. Questions that give you one percentage and ask for the other are testing exactly this.",
+              "**Reading between points:** when were dark and speckled moths equally common (50% each)? It's between 1980 (70%) and 1990 (30%). 50% is exactly halfway between 70% and 30%, so it's about halfway between the years: **1985**. On a graph, you'd find 50% on the y-axis, go across to the line, then straight down to the x-axis.",
+              "**Describing a trend:** say what happened *and* quote numbers with units. A one-mark answer: 'The percentage of dark moths decreased.' A better answer: 'The percentage of dark moths **decreased from 95% in 1960 to 10% in 2000**, falling fastest between 1980 and 1990.'",
+              "**Continuing a line:** if a question asks you to sketch how the dark moths changed, remember it must mirror the speckled moths: when speckled go up, dark go down, and at every point they add up to 100%.",
+              "## Reading a map",
+              "Maps often show data as small **pie charts** at different places: the dark part of each circle shows the proportion of dark moths there. If a circle is completely dark, 100% of moths there were dark; if it is three-quarters dark, about 75%; half dark, 50%. Comparing two maps from different years lets you see how each place changed. For example, if a place went from a fully dark circle to a circle that is only a quarter dark, the percentage of dark moths **fell from about 100% to about 25%**.",
+              "## Graph or map: which is better?",
+              "This is a favourite exam question. Each type of data display has a strength.",
+              "A **line graph** for one place shows **how the numbers changed over time**, year by year, so you can see the **trend** and exactly *when* the change happened. But it only tells you about **one place**.",
+              "A set of **maps** shows the data at **many different places**, so you can compare areas — for example, cities against countryside, or east against west. But maps usually only show **a few years**, so you can't see what happened in between.",
+              "So: graph = more **years** (time), map = more **places** (locations).",
+              "## Quick data skills check",
+              "Last week, the questions you found hardest were the **data** ones, especially **doubling**. If something doubles each time, multiply by 2 each step and count the steps carefully: 1 → 2 → 4 → 8 → 16 → 32 is **five** doublings. Write the chain out; don't try to do it in your head. For **percentages**, remember: percentage = part ÷ whole × 100. And for 'how many times bigger', **divide**, don't subtract.",
+              "In the test, underline the command word. **Describe** means say what happens (with numbers). **Explain** means say *why* (use 'because'). And count the marks: one mark, one point. Good luck!"
+            ],
+            "keywords": [
+              {
+                "term": "Natural selection",
+                "def": "Individuals best suited to their environment are more likely to survive, breed and pass on their genes."
+              },
+              {
+                "term": "Mutation",
+                "def": "A random change in a gene. A source of new variation."
+              },
+              {
+                "term": "Camouflage",
+                "def": "Colouring that helps an organism blend into its surroundings."
+              },
+              {
+                "term": "Trend",
+                "def": "The general pattern in data — rising, falling or staying the same."
+              },
+              {
+                "term": "Describe / explain",
+                "def": "Describe = say what happens, with data. Explain = say why, using 'because'."
+              },
+              {
+                "term": "Percentage",
+                "def": "Part ÷ whole × 100."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "In natural selection, which part is down to chance?",
+              "options": [
+                "Which variations an individual is born with",
+                "Which individuals survive",
+                "Which individuals the environment favours",
+                "Whether useful characteristics spread"
+              ],
+              "answer": 0,
+              "tag": "Natural selection",
+              "explain": "Variation comes from the random shuffle of genes in meiosis and fertilisation (and mutations). But survival isn't random: individuals with useful variations are more likely to survive — that's the 'selection'."
+            },
+            {
+              "q": "Which order shows natural selection correctly?",
+              "options": [
+                "Survival → variation → passing on",
+                "Variation → survival of the best suited → breeding and passing on genes",
+                "Passing on → variation → survival",
+                "Survival → passing on → variation"
+              ],
+              "answer": 1,
+              "tag": "Natural selection",
+              "explain": "There must be variation first. The best-suited individuals survive, then breed and pass on their genes. Over generations, the useful feature becomes more common."
+            },
+            {
+              "q": "Why did dark peppered moths become more common near cities in the 1800s?",
+              "options": [
+                "Soot dyed the moths' wings black",
+                "The moths changed colour to hide",
+                "Dark moths were camouflaged on sooty trees, so fewer were eaten and more survived to breed",
+                "Birds preferred eating dark moths"
+              ],
+              "answer": 2,
+              "tag": "Natural selection",
+              "explain": "Dark moths were already in the population (variation). On blackened trees they were camouflaged, so birds ate fewer of them; they survived, bred and passed on their genes."
+            },
+            {
+              "q": "In 1980, 70% of moths in a city were dark. All moths are either dark or speckled. What percentage were speckled?",
+              "options": [
+                "70%",
+                "100%",
+                "170%",
+                "30%"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "The percentages must add up to 100%, so 100 − 70 = 30% were speckled."
+            },
+            {
+              "q": "Dark moths were 70% in 1980 and 30% in 1990, falling steadily. In about which year were dark and speckled moths equally common?",
+              "options": [
+                "1985",
+                "1980",
+                "1990",
+                "1995"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "Equal means 50% each. 50% is halfway between 70% and 30%, so it happened about halfway between 1980 and 1990: around 1985."
+            },
+            {
+              "q": "Which is the best description of the trend? (Dark moths: 95% in 1960, 10% in 2000.)",
+              "options": [
+                "The moths changed",
+                "The percentage of dark moths decreased from 95% in 1960 to 10% in 2000",
+                "Dark moths went down",
+                "The graph goes down then up"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "A good 'describe' answer says what happened and quotes the data with units and years. The other answers are too vague to get full marks."
+            },
+            {
+              "q": "What is one advantage of a line graph for one city, compared with maps for two years?",
+              "options": [
+                "It shows many different places",
+                "It is more colourful",
+                "It shows how the percentage changed over many years",
+                "It shows where the moths were caught"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "A graph for one place shows the change over time, year by year, so you can see the trend. Graph = more years; map = more places."
+            },
+            {
+              "q": "What is one advantage of maps showing many places, compared with a graph for one city?",
+              "options": [
+                "They show every single year",
+                "They are easier to draw",
+                "They show the exact number of moths",
+                "They let you compare the percentage of dark moths in different areas"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "Maps let you compare locations, e.g. cities against countryside. But they only show a few years, so you can't see what happened in between."
+            },
+            {
+              "q": "A population of 50 moths doubles every year. How many will there be after 4 years?",
+              "options": [
+                "800",
+                "200",
+                "400",
+                "250"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "Write the chain: 50 → 100 (1 year) → 200 (2) → 400 (3) → 800 (4). Count the doublings carefully — this is where marks were lost last week."
+            },
+            {
+              "q": "In a sample of 40 moths, 10 are dark. What percentage are dark?",
+              "options": [
+                "10%",
+                "25%",
+                "40%",
+                "4%"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "Percentage = part ÷ whole × 100 = 10 ÷ 40 × 100 = 25%. Quick check: 10 is a quarter of 40, and a quarter is 25%."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Use the idea of natural selection to explain why dark peppered moths became more common near industrial cities in the 1800s.",
+              "marks": 4,
+              "points": [
+                {
+                  "idea": "Variation: some moths were dark and some were pale",
+                  "keys": [
+                    [
+                      "variation",
+                      "some were dark",
+                      "some moths were dark",
+                      "dark and pale",
+                      "pale and dark",
+                      "different colour",
+                      "some dark",
+                      "already dark"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Dark moths were camouflaged on the soot-blackened trees",
+                  "keys": [
+                    [
+                      "camouflag",
+                      "blend",
+                      "hidden",
+                      "hide",
+                      "harder to see",
+                      "hard to see",
+                      "couldn't see",
+                      "can't see",
+                      "cannot see",
+                      "not seen",
+                      "less visible",
+                      "stood out",
+                      "stand out"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Birds ate more of the pale moths, so dark moths were more likely to survive",
+                  "keys": [
+                    [
+                      "bird",
+                      "predator",
+                      "eaten",
+                      "eat"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "The dark moths bred and passed on their genes to their offspring",
+                  "keys": [
+                    [
+                      "pass",
+                      "inherit",
+                      "offspring",
+                      "babies",
+                      "young",
+                      "reproduce",
+                      "breed"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "Over many generations, dark moths became more common",
+                  "keys": [
+                    [
+                      "generation",
+                      "over time",
+                      "more common",
+                      "increase",
+                      "proportion",
+                      "population"
+                    ]
+                  ]
+                }
+              ],
+              "model": "There was **variation**: some moths were dark and some pale. Soot made the trees dark, so dark moths were **camouflaged** while pale moths stood out. **Birds** ate more pale moths, so dark moths were more likely to **survive**. They **bred and passed on** their genes for dark wings, so over **many generations** dark moths became more common."
+            },
+            {
+              "q": "One scientist drew a line graph of the percentage of dark moths in one city from 1960 to 2000. Another drew maps showing the percentage at 20 places across Britain in 1960 and 2000. Give one advantage of the graph and one advantage of the maps.",
+              "marks": 2,
+              "points": [
+                {
+                  "idea": "The graph shows how the percentage changed over many years (the trend over time)",
+                  "keys": [
+                    [
+                      "year",
+                      "time",
+                      "trend",
+                      "decade",
+                      "every 10",
+                      "each 10",
+                      "over"
+                    ]
+                  ]
+                },
+                {
+                  "idea": "The maps show many different places, so you can compare areas",
+                  "keys": [
+                    [
+                      "place",
+                      "area",
+                      "location",
+                      "countr",
+                      "cities",
+                      "across",
+                      "region",
+                      "where",
+                      "britain"
+                    ]
+                  ]
+                }
+              ],
+              "model": "The **graph** shows how the percentage changed **year by year over time**, so you can see the trend. The **maps** show **many different places**, so you can compare areas of Britain."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-16-pm",
+          "slot": "Afternoon",
+          "subject": "Spanish",
+          "topic": "What I did on holiday",
+          "minutes": 20,
+          "read": {
+            "title": "¿Qué hiciste en las vacaciones? Talking about the past",
+            "intro": "The key to this topic is one tense: the preterite. Once you know its pattern, you can describe any holiday.",
+            "body": [
+              "Your Spanish penfriend asks: *¿Qué hiciste en las vacaciones?* — 'What did you do in the holidays?' To answer, you need to talk about things that **happened and finished in the past**: I went to Spain, I swam in the sea, I ate paella. In Spanish, this uses a tense called the **preterite** (*el pretérito*). It's one of the most important tenses you'll learn, and the good news is that regular verbs follow a very clear pattern.",
+              "## Setting the scene: when?",
+              "Start your answer with a **time phrase**, so the listener knows you're talking about the past. Useful ones: *el verano pasado* (last summer), *el año pasado* (last year), *las vacaciones pasadas* (last holidays), *hace dos semanas* (two weeks ago), *ayer* (yesterday) and *el fin de semana pasado* (last weekend). Examiners love a time phrase at the start of a sentence: it shows you know which tense you need.",
+              "## Where did you go? The verb ir",
+              "The most useful verb of all is *ir* (to go), and it's **irregular** in the preterite, so learn it on its own: *fui* (I went), *fuiste* (you went), *fue* (he/she went), *fuimos* (we went), *fuisteis* (you all went), *fueron* (they went).",
+              "So: *El verano pasado **fui** a España* (Last summer I went to Spain). *Fuimos a la playa* (We went to the beach). Use **a** for 'to': *a Francia*, *a Escocia*, *a la costa* (to the coast), *a la montaña* (to the mountains). And *a* + *el* joins up to make **al**: *fui al campo* (I went to the countryside).",
+              "## How did you travel?",
+              "Use **en** + transport: *fui **en** avión* (by plane), *en coche* (by car), *en tren* (by train), *en barco* (by boat), *en autobús* (by bus). The odd one out is walking: *fui **a pie*** (on foot).",
+              "## What did you do? Regular -ar verbs",
+              "For regular verbs, take off the -ar, -er or -ir ending and add the preterite ending. For **-ar verbs**, the 'I' form ends in **-é**: *visitar* → *visité* (I visited); *nadar* → *nadé* (I swam); *bailar* → *bailé* (I danced); *comprar* → *compré* (I bought); *tomar el sol* → *tomé el sol* (I sunbathed); *montar en bici* → *monté en bici* (I rode a bike).",
+              "That accent on the **é** matters. *Visito* means 'I visit' (present), but *visité* means 'I visited'. And *nado* (I swim) is not the same as *nadé* (I swam).",
+              "For 'he' or 'she', -ar verbs end in **-ó**: *mi hermano nadó* (my brother swam). For 'we', they end in **-amos**: *visitamos un museo* (we visited a museum).",
+              "## Regular -er and -ir verbs",
+              "For **-er and -ir verbs**, the 'I' form ends in **-í**: *comer* → *comí* (I ate); *beber* → *bebí* (I drank); *salir* → *salí* (I went out); *escribir* → *escribí* (I wrote). For 'he' or 'she', they end in **-ió**: *mi madre comió* (my mum ate). For 'we', **-imos**: *comimos paella* (we ate paella).",
+              "## A few useful irregulars",
+              "Some common verbs break the rules, so learn them as vocabulary: *hice* (I did / made), *vi* (I saw), *tuve* (I had), *estuve* (I was / stayed) and *jugué* (I played — it gains a **u** to keep the hard 'g' sound). Watch out for *fue*: it means both 'he/she went' (from *ir*) **and** 'it was' (from *ser*). The meaning is usually obvious from the sentence.",
+              "## The weather in the past",
+              "Weather phrases use *hizo* (from *hacer*): *hizo calor* (it was hot), *hizo sol* (it was sunny), *hizo frío* (it was cold), *hizo buen tiempo* (the weather was good). For rain, use *llovió* (it rained).",
+              "## Giving your opinion",
+              "To reach the higher marks, always say what you thought, and why. *Fue genial* (it was great), *fue divertido* (it was fun), *fue aburrido* (it was boring), *fue un desastre* (it was a disaster). Even better: *Lo pasé bomba* or *lo pasé fenomenal* (I had a brilliant time), *lo pasé bien* (I had a good time), *lo pasé mal* (I had a bad time). Add a reason with **porque** (because): *Lo pasé fenomenal porque hizo sol todos los días* (I had a great time because it was sunny every day).",
+              "## Putting it together",
+              "Here's a paragraph that would impress your teacher: *El verano pasado fui a Mallorca con mi familia. Fuimos en avión. Me alojé en un hotel cerca de la playa. Todos los días nadé en el mar y tomé el sol. Una noche comí paella en un restaurante y bebí una limonada. Hizo mucho calor. Lo pasé fenomenal porque fue muy relajante, pero el último día llovió.*",
+              "Notice what it includes: a time phrase, *fui* and *fuimos*, transport with *en*, regular -ar and -er verbs in the preterite, weather in the past, an opinion with a reason, and the connective *pero* (but). That's the formula: **when, where, how, what you did, the weather, and what you thought**.",
+              "## A final tip: spot the tense",
+              "In reading and listening tasks, look for clues. Time phrases like *ayer* and *el año pasado* mean past. Endings like **-é**, **-í**, **-ó** and **-ió** usually signal the preterite. And if you see *voy a* + a verb (*voy a nadar*), that's the future: 'I'm going to swim'."
+            ],
+            "keywords": [
+              {
+                "term": "fui / fue",
+                "def": "I went / he or she went (also: it was)"
+              },
+              {
+                "term": "-ar verbs: -é",
+                "def": "visité (I visited), nadé (I swam), compré (I bought)"
+              },
+              {
+                "term": "-er / -ir verbs: -í",
+                "def": "comí (I ate), bebí (I drank), salí (I went out)"
+              },
+              {
+                "term": "en avión / en coche",
+                "def": "by plane / by car (but a pie = on foot)"
+              },
+              {
+                "term": "hizo calor / llovió",
+                "def": "it was hot / it rained"
+              },
+              {
+                "term": "lo pasé fenomenal",
+                "def": "I had a brilliant time"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How do you say 'I went' in Spanish?",
+              "options": [
+                "voy",
+                "fui",
+                "fue",
+                "iba"
+              ],
+              "answer": 1,
+              "tag": "Spanish: preterite",
+              "explain": "Fui = I went. Voy = I go (present), fue = he/she went (or 'it was')."
+            },
+            {
+              "q": "Which is the preterite 'I' form of visitar (to visit)?",
+              "options": [
+                "visito",
+                "visitó",
+                "visitamos",
+                "visité"
+              ],
+              "answer": 3,
+              "tag": "Spanish: preterite",
+              "explain": "-ar verbs: remove -ar and add -é for 'I'. Visito is present ('I visit'); visitó is 'he/she visited'."
+            },
+            {
+              "q": "What does 'comí' mean?",
+              "options": [
+                "I ate",
+                "I eat",
+                "he ate",
+                "we ate"
+              ],
+              "answer": 0,
+              "tag": "Spanish: preterite",
+              "explain": "Comer is an -er verb; the 'I' preterite ending is -í, so comí = I ate. He ate = comió; we ate = comimos."
+            },
+            {
+              "q": "How do you say 'by plane'?",
+              "options": [
+                "a avión",
+                "por avión",
+                "en avión",
+                "con avión"
+              ],
+              "answer": 2,
+              "tag": "Spanish: holidays",
+              "explain": "Use en + transport: en avión, en coche, en tren. The exception is a pie (on foot)."
+            },
+            {
+              "q": "What does 'Hizo calor' mean?",
+              "options": [
+                "It is hot",
+                "It was hot",
+                "It will be hot",
+                "I was hot"
+              ],
+              "answer": 1,
+              "tag": "Spanish: holidays",
+              "explain": "Hizo is the preterite of hacer, used for weather in the past: hizo calor = it was hot. Hace calor = it is hot."
+            },
+            {
+              "q": "Which sentence is in the past?",
+              "options": [
+                "Voy a nadar en el mar",
+                "Nado en el mar",
+                "Nadé en el mar",
+                "Me gusta nadar en el mar"
+              ],
+              "answer": 2,
+              "tag": "Spanish: preterite",
+              "explain": "Nadé (with the accent) = I swam. Voy a nadar = I'm going to swim; nado = I swim; me gusta nadar = I like swimming."
+            },
+            {
+              "q": "What does 'Lo pasé fenomenal' mean?",
+              "options": [
+                "I had a brilliant time",
+                "It was a disaster",
+                "I passed the exam",
+                "I spent a lot of money"
+              ],
+              "answer": 0,
+              "tag": "Spanish: holidays",
+              "explain": "Lo pasé fenomenal = I had a brilliant time. Lo pasé mal = I had a bad time."
+            },
+            {
+              "q": "'Mi hermano ____ en la piscina.' (My brother swam in the pool.) Which word fills the gap?",
+              "options": [
+                "nadé",
+                "nada",
+                "nadamos",
+                "nadó"
+              ],
+              "answer": 3,
+              "tag": "Spanish: preterite",
+              "explain": "For he/she, -ar verbs end in -ó: nadó. Nadé is 'I swam' and nadamos is 'we swam'."
+            },
+            {
+              "q": "Which time phrase means 'last summer'?",
+              "options": [
+                "el verano pasado",
+                "el próximo verano",
+                "este verano",
+                "en verano"
+              ],
+              "answer": 0,
+              "tag": "Spanish: holidays",
+              "explain": "Pasado = last/past. El próximo verano = next summer; este verano = this summer; en verano = in summer."
+            },
+            {
+              "q": "In 'Fue muy divertido', what does 'fue' mean?",
+              "options": [
+                "he went",
+                "it was",
+                "I went",
+                "it is"
+              ],
+              "answer": 1,
+              "tag": "Spanish: preterite",
+              "explain": "Fue can be from ir (he/she went) or ser (it was). With an adjective like divertido, it means 'it was fun'."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Write three sentences in Spanish about a real or imaginary holiday: say where you went, how you travelled, and one thing you did. Use the preterite.",
+              "marks": 3,
+              "points": [
+                "Where: fui a … (correct use of fui + a)",
+                "How: en avión / en coche / en tren etc.",
+                "An activity in the preterite with the correct ending (e.g. nadé, visité, comí)"
+              ],
+              "model": "*El verano pasado **fui a** España. Fui **en avión**. **Nadé** en el mar y **comí** paella.*"
+            },
+            {
+              "q": "Add an opinion: write one sentence in Spanish saying whether you enjoyed the holiday and why, using 'porque'. Then explain in English how you know your sentence is in the past.",
+              "marks": 2,
+              "points": [
+                "Opinion with a reason in Spanish (e.g. Lo pasé bien porque hizo sol)",
+                "English explanation: a preterite form/ending (-é, -í, -ó, fue, hizo) or a past time phrase shows it's in the past"
+              ],
+              "model": "*Lo pasé fenomenal porque **hizo sol**.* It's in the past because *pasé* has the preterite **-é** ending and *hizo* is the past of *hacer*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "sessions": [
+        {
+          "id": "2026-11-17-am",
+          "slot": "Morning",
+          "subject": "Geography",
+          "topic": "Brazil's economy: farms, factories and TNCs",
+          "minutes": 20,
+          "read": {
+            "title": "How Brazil makes its money",
+            "intro": "From soya fields to aircraft factories: how Brazil's economy has changed, and the big companies behind it.",
+            "body": [
+              "Seventy years ago, most Brazilians worked on the land, growing coffee, sugar and food for their families. Today, Brazil builds passenger jets, drills for oil deep beneath the Atlantic, and is home to some of the biggest companies in the world. Understanding how Brazil's economy changed helps explain why it is a newly emerging economy, and why development brings both winners and losers.",
+              "## Four kinds of work",
+              "Geographers sort jobs into four **sectors**. The **primary sector** takes raw materials from the land or sea: farming, mining, fishing and forestry. The **secondary sector** turns raw materials into products: manufacturing, such as making cars, steel or clothes. The **tertiary sector** provides services: shops, teaching, healthcare, banking, tourism and transport. The **quaternary sector** is high-tech work based on knowledge, such as research and developing software.",
+              "The share of workers in each sector is called a country's **employment structure**, and it changes as a country develops. Poor, farming-based countries have most people in the primary sector. As they industrialise, more people work in factories (secondary). In rich countries, most people work in services (tertiary), with a growing quaternary sector. In the UK today, over 80% of workers are in services.",
+              "## Brazil's changing employment structure",
+              "Brazil has followed this pattern. In 1950, around 60% of Brazilian workers were in farming. Today, only about 9% work in agriculture, about 20% in industry, and about 70% in services. That shift is one of the clearest signs of Brazil's development. But farming hasn't disappeared — it has become far more **mechanised** and efficient, so fewer workers produce far more food.",
+              "## Primary: farming and mining giants",
+              "Brazil is an agricultural superpower. It is the world's largest exporter of soya beans, coffee, beef, chicken, sugar and orange juice. Much of this is **agribusiness**: huge, highly mechanised farms run like businesses, especially on the cerrado grasslands of the Centre-West. China is Brazil's biggest customer, buying vast amounts of soya to feed its pigs and chickens.",
+              "Brazil is also rich in minerals. **Vale**, a Brazilian company, is one of the world's biggest producers of iron ore, which is used to make steel. And in 2006, geologists found huge oil reserves deep under the seabed off the south-east coast, under a thick layer of salt. Brazil's state-controlled oil company, **Petrobras**, now pumps millions of barrels of oil a day.",
+              "## Secondary: making things",
+              "From the 1950s, Brazil's government encouraged factories to set up, partly by making imported goods expensive so that people would buy Brazilian-made ones instead. Car makers moved in. **Volkswagen** opened a factory near São Paulo in the 1950s, and **Fiat** built a giant plant near Belo Horizonte in the 1970s. Brazil now makes over 2 million vehicles a year.",
+              "To spread industry beyond the south-east, the government created the **Manaus Free Trade Zone** in 1967, deep in the Amazon. Companies there pay lower taxes, so hundreds of firms — including makers of motorbikes, televisions and mobile phones — have set up factories, creating tens of thousands of jobs in a city surrounded by rainforest.",
+              "## Transnational corporations (TNCs)",
+              "Many of these businesses are **transnational corporations** (TNCs): companies that operate in more than one country. Some TNCs in Brazil come from abroad, like Volkswagen (Germany) and Fiat (Italy). Others are Brazilian companies that have grown into global giants: Vale (mining), Petrobras (oil), Embraer (aircraft) and JBS, which is one of the world's biggest meat-processing companies.",
+              "TNCs bring real **advantages** to a country like Brazil. They create jobs, often better paid than farm work. They train workers in new skills. They pay taxes, which fund schools and hospitals. They often build roads, ports and power supplies. And they bring in money from abroad, called **foreign investment**.",
+              "But there are **disadvantages** too. Much of the profit from foreign TNCs goes back to their home countries rather than staying in Brazil. Some factories pay low wages or offer insecure jobs. TNCs can close a factory and move to a cheaper country, leaving workers unemployed. And some have caused serious environmental damage. In 2015 and 2019, two dams holding back mining waste collapsed in the state of Minas Gerais, at mines owned by or linked to Vale. Torrents of toxic mud buried villages, polluted rivers, and killed hundreds of people, most of them in the 2019 disaster at Brumadinho.",
+              "## Ups and downs",
+              "Brazil's growth hasn't been smooth. Because so much of its income comes from exporting **commodities** (raw materials like soya, iron ore and oil), the economy depends heavily on world prices. When prices are high, Brazil booms; when they fall, it suffers. In 2015–16, falling commodity prices and a political crisis caused Brazil's deepest recession in decades, and millions of people lost their jobs.",
+              "## Why it matters",
+              "Brazil's story shows how a country can develop by moving from farming to industry and services, with help from TNCs and natural resources. It also shows the costs: inequality between regions, environmental damage, and dependence on things it can't control. When you study any country's development, look at its employment structure, the role of TNCs, and who gains and who loses."
+            ],
+            "keywords": [
+              {
+                "term": "Primary / secondary / tertiary / quaternary",
+                "def": "Raw materials / manufacturing / services / research and high-tech."
+              },
+              {
+                "term": "Employment structure",
+                "def": "The percentage of workers in each sector of the economy."
+              },
+              {
+                "term": "TNC",
+                "def": "Transnational corporation: a company that operates in more than one country."
+              },
+              {
+                "term": "Agribusiness",
+                "def": "Large-scale, mechanised farming run as a business."
+              },
+              {
+                "term": "Commodity",
+                "def": "A raw material that is bought and sold, e.g. soya, oil, iron ore."
+              },
+              {
+                "term": "Foreign investment",
+                "def": "Money put into a country's businesses by people or companies from abroad."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Which sector does a coal miner work in?",
+              "options": [
+                "Secondary",
+                "Primary",
+                "Tertiary",
+                "Quaternary"
+              ],
+              "answer": 1,
+              "tag": "Brazil: economy",
+              "explain": "Mining takes raw materials from the ground, so it's primary. Secondary is manufacturing, tertiary is services, quaternary is research and high-tech."
+            },
+            {
+              "q": "Which job is in the tertiary sector?",
+              "options": [
+                "A nurse",
+                "A car factory worker",
+                "A soya farmer",
+                "An iron ore miner"
+              ],
+              "answer": 0,
+              "tag": "Brazil: economy",
+              "explain": "Nursing is a service, so it's tertiary. Factory work is secondary; farming and mining are primary."
+            },
+            {
+              "q": "How has Brazil's employment structure changed since 1950?",
+              "options": [
+                "Most people still work in farming",
+                "More people now work in farming",
+                "Most people now work in services, and few in farming",
+                "Manufacturing has disappeared"
+              ],
+              "answer": 2,
+              "tag": "Brazil: economy",
+              "explain": "Farming fell from around 60% of workers to about 9%; services now employ about 70%. That shift is a sign of development."
+            },
+            {
+              "q": "What is a TNC?",
+              "options": [
+                "A type of tropical crop",
+                "A company that operates in more than one country",
+                "A government department",
+                "A trade union"
+              ],
+              "answer": 1,
+              "tag": "TNCs",
+              "explain": "Transnational corporations operate across countries, e.g. Volkswagen (German) has factories in Brazil."
+            },
+            {
+              "q": "Which of these is a Brazilian TNC?",
+              "options": [
+                "Volkswagen",
+                "Fiat",
+                "Toyota",
+                "Vale"
+              ],
+              "answer": 3,
+              "tag": "TNCs",
+              "explain": "Vale is a Brazilian mining company that operates worldwide. Volkswagen is German, Fiat is Italian and Toyota is Japanese."
+            },
+            {
+              "q": "Which is an advantage of TNCs for Brazil?",
+              "options": [
+                "They create jobs and pay taxes",
+                "All their profits stay in Brazil",
+                "They can never close a factory",
+                "They always protect the environment"
+              ],
+              "answer": 0,
+              "tag": "TNCs",
+              "explain": "TNCs create jobs, train workers and pay taxes. But profits often leave the country, and factories can close or move."
+            },
+            {
+              "q": "Why did the government create the Manaus Free Trade Zone?",
+              "options": [
+                "To protect the rainforest from all development",
+                "To grow more coffee",
+                "To attract factories to the Amazon region with lower taxes",
+                "To build a new capital city"
+              ],
+              "answer": 2,
+              "tag": "Brazil: economy",
+              "explain": "Lower taxes attracted hundreds of manufacturers to Manaus, spreading industry and jobs away from the crowded south-east."
+            },
+            {
+              "q": "Why did Brazil's economy suffer in 2015–16?",
+              "options": [
+                "It stopped exporting entirely",
+                "Commodity prices fell and there was a political crisis",
+                "The Amazon was declared a national park",
+                "It had no oil"
+              ],
+              "answer": 1,
+              "tag": "Brazil: economy",
+              "explain": "Brazil relies on exporting commodities, so falling world prices hit it hard. A political crisis made things worse."
+            },
+            {
+              "q": "In Brazil, about 9% of workers are in agriculture and about 20% in industry. What percentage work in services?",
+              "options": [
+                "About 29%",
+                "About 50%",
+                "About 91%",
+                "About 71%"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "The sectors add up to 100%: 100 − 9 − 20 = 71%. (Quaternary jobs are usually counted within services in these figures.)"
+            },
+            {
+              "q": "Brazil's share of farm workers fell from about 60% to about 9%. Roughly what fraction of the 1950 share is that?",
+              "options": [
+                "About a half",
+                "About a third",
+                "About a sixth",
+                "About a twentieth"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "9 ÷ 60 = 0.15, which is close to 1/6 (about 0.17). Divide to compare sizes; subtracting (60 − 9 = 51) gives the difference instead."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Describe how Brazil's employment structure has changed since 1950, and explain one reason why. Use numbers in your answer.",
+              "marks": 3,
+              "points": [
+                "Farming fell from about 60% to about 9% (quotes data)",
+                "Services rose to about 70% / industry about 20%",
+                "Reason: mechanisation of farming / growth of factories and TNCs / development and urbanisation"
+              ],
+              "model": "In 1950 about **60%** of workers were in farming, but now it's only about **9%**, while about **70%** work in **services** and **20%** in industry. One reason is that farming became **mechanised**, so fewer workers were needed, while **factories and TNCs** created jobs in cities."
+            },
+            {
+              "q": "Give one advantage and one disadvantage of TNCs for Brazil, and explain each.",
+              "marks": 4,
+              "points": [
+                "Advantage stated (jobs / taxes / skills / infrastructure / investment)",
+                "Advantage explained (e.g. taxes pay for schools and hospitals)",
+                "Disadvantage stated (profits leave / low wages / can close / environmental damage)",
+                "Disadvantage explained (e.g. Brumadinho dam collapse killed hundreds and polluted rivers)"
+              ],
+              "model": "An advantage is that TNCs **create jobs**, which pay more than farm work, so families can afford better food and education. A disadvantage is that they can cause **environmental damage**: the Brumadinho mining dam collapse in 2019 killed hundreds of people and polluted rivers."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-17-pm",
+          "slot": "Afternoon",
+          "subject": "Maths",
+          "topic": "Percentages, doubling and 'how many times'",
+          "minutes": 20,
+          "read": {
+            "title": "Number skills that win marks in every subject",
+            "intro": "These skills turn up in science, geography and maths. Last week they cost you the most marks — so grab a pencil and work through the examples.",
+            "body": [
+              "Some of the trickiest questions in the app aren't really about science or geography at all. They're about numbers: working out a percentage, counting how many times something doubles, or comparing two figures. Get these right and you pick up marks in every subject. This session goes through each skill step by step, with the traps to avoid.",
+              "## Percentages: the basics",
+              "**Per cent** means 'out of 100'. So 30% means 30 out of every 100. To find a percentage of an amount without a calculator, build it from easy pieces. **10%** means divide by 10. **1%** means divide by 100. **50%** means halve it. **25%** means divide by 4 (or halve, then halve again).",
+              "**Example:** find 35% of 80. 10% of 80 is 8, so 30% is 3 × 8 = 24. 5% is half of 10%, so 4. Then 35% = 24 + 4 = **28**.",
+              "## Writing one number as a percentage of another",
+              "This is the one people mix up most. Use: **percentage = part ÷ whole × 100**. The 'whole' is the total, and it goes on the bottom.",
+              "**Example:** Sam got 18 out of 24 on a test. 18 ÷ 24 = 0.75, and 0.75 × 100 = **75%**. Quick check: 24 is the whole, half of 24 is 12 (50%), and 18 is more than half, so the answer should be more than 50%. ✓",
+              "## Percentage increase and decrease",
+              "To find the percentage change: **change ÷ original × 100**. Always divide by the **original** amount — the starting value, before the change.",
+              "**Example:** a plant grows from 50 cm to 65 cm. The change is 65 − 50 = 15 cm. 15 ÷ 50 × 100 = **30% increase**.",
+              "A neat shortcut for increasing or decreasing by a percentage is a **multiplier**. To increase by 20%, you want 100% + 20% = 120%, so multiply by **1.2**. To decrease by 15%, you want 100% − 15% = 85%, so multiply by **0.85**. So a £40 coat reduced by 15% costs 40 × 0.85 = **£34**.",
+              "## Percentages vs percentage points",
+              "Here's a trap that caught you in the PRE session. If something rises from 25% to 37%, it has risen by **12 percentage points** (37 − 25). But as a percentage of the original, it has risen by 12 ÷ 25 × 100 = **48%**. Both are true; they just measure different things. If a question asks 'by how many percentage points', just subtract.",
+              "## Doubling",
+              "Lots of things in science double: cells dividing by mitosis, bacteria reproducing, money in a bank. The trap is **miscounting the number of doublings**.",
+              "The safest method is to **write out the chain** and number each step. Starting with 1 cell: 1 → 2 (1st doubling) → 4 (2nd) → 8 (3rd) → 16 (4th) → 32 (5th). So after 5 doublings there are 32 cells. Last week, some answers stopped one step early (16 instead of 32). Labelling each arrow with its number stops that.",
+              "It helps to know the **powers of 2** by heart: 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024. After *n* doublings, you multiply the starting number by the *n*th number in that list. Starting with 5 and doubling 3 times: 5 × 8 = 40. (Check: 5 → 10 → 20 → 40 ✓.)",
+              "Watch for time clues. If bacteria divide **every 20 minutes**, how many doublings happen in **2 hours**? 2 hours = 120 minutes, and 120 ÷ 20 = **6 doublings**. Starting from 1 bacterium: 1 × 64 = **64**. Always work out the number of doublings first, then do the doubling.",
+              "Halving works the same way in reverse. Something that halves 3 times from 80 becomes 80 → 40 → 20 → 10.",
+              "## 'How many times bigger?' vs 'how much bigger?'",
+              "These sound similar but need different operations. **'How much bigger'** or **'what is the difference'** means **subtract**. **'How many times bigger'** means **divide**.",
+              "**Example:** Brazil's area is about 8.5 million km² and the UK's is about 0.24 million km². The difference is 8.5 − 0.24 = 8.26 million km². But Brazil is 8.5 ÷ 0.24 ≈ **35 times** bigger. If the question says 'times', divide the bigger number by the smaller one.",
+              "Dividing by a decimal is easier if you make both numbers bigger by the same amount. 8.5 ÷ 0.24 is the same as 850 ÷ 24 (multiply both by 100). 24 × 35 = 840, which is close to 850, so the answer is about 35.",
+              "## Estimating to check",
+              "Before you choose an answer, do a rough estimate. If GNI per capita is $49,000 in one country and $9,000 in another, round to 50,000 and 10,000: about 5 times. If an option says 40 times, you know it's wrong without doing any long division.",
+              "## Checklist",
+              "1. **Percentage of an amount:** build from 10%, 5%, 1%. 2. **Part as a percentage:** part ÷ whole × 100. 3. **Percentage change:** change ÷ original × 100. 4. **Percentage points:** just subtract. 5. **Doubling:** count the doublings first, write the chain, label each step. 6. **Times bigger:** divide. **How much bigger:** subtract. 7. **Estimate** to check."
+            ],
+            "keywords": [
+              {
+                "term": "Per cent",
+                "def": "Out of 100."
+              },
+              {
+                "term": "Part as a percentage",
+                "def": "Part ÷ whole × 100."
+              },
+              {
+                "term": "Percentage change",
+                "def": "Change ÷ original × 100."
+              },
+              {
+                "term": "Multiplier",
+                "def": "A number to multiply by to change an amount, e.g. × 1.2 for a 20% increase."
+              },
+              {
+                "term": "Percentage points",
+                "def": "The simple difference between two percentages, e.g. 25% to 37% is 12 points."
+              },
+              {
+                "term": "Powers of 2",
+                "def": "2, 4, 8, 16, 32, 64, 128… — the result of repeated doubling."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What is 10% of 350?",
+              "options": [
+                "3.5",
+                "35",
+                "350",
+                "34"
+              ],
+              "answer": 1,
+              "tag": "Percentages",
+              "explain": "10% means divide by 10: 350 ÷ 10 = 35."
+            },
+            {
+              "q": "What is 35% of 80?",
+              "options": [
+                "28",
+                "35",
+                "24",
+                "45"
+              ],
+              "answer": 0,
+              "tag": "Percentages",
+              "explain": "10% = 8, so 30% = 24. 5% = 4. 35% = 24 + 4 = 28."
+            },
+            {
+              "q": "Sam scores 18 out of 24. What percentage is that?",
+              "options": [
+                "18%",
+                "24%",
+                "60%",
+                "75%"
+              ],
+              "answer": 3,
+              "tag": "Percentages",
+              "explain": "Part ÷ whole × 100 = 18 ÷ 24 × 100 = 75%."
+            },
+            {
+              "q": "Increase 60 by 20%.",
+              "options": [
+                "80",
+                "62",
+                "72",
+                "48"
+              ],
+              "answer": 2,
+              "tag": "Percentages",
+              "explain": "Multiplier for a 20% increase is 1.2: 60 × 1.2 = 72. Or: 20% of 60 is 12, and 60 + 12 = 72."
+            },
+            {
+              "q": "A £40 coat is reduced by 15%. What is the new price?",
+              "options": [
+                "£25",
+                "£34",
+                "£46",
+                "£6"
+              ],
+              "answer": 1,
+              "tag": "Percentages",
+              "explain": "Multiplier 0.85: 40 × 0.85 = £34. (£6 is the discount, not the new price.)"
+            },
+            {
+              "q": "A population starts at 3 and doubles 5 times. How many is that?",
+              "options": [
+                "96",
+                "48",
+                "30",
+                "15"
+              ],
+              "answer": 0,
+              "tag": "Doubling",
+              "explain": "3 → 6 (1) → 12 (2) → 24 (3) → 48 (4) → 96 (5). Labelling each step avoids stopping one early at 48."
+            },
+            {
+              "q": "How many doublings does it take to get from 1 to 64?",
+              "options": [
+                "8",
+                "32",
+                "6",
+                "5"
+              ],
+              "answer": 2,
+              "tag": "Doubling",
+              "explain": "1 → 2 → 4 → 8 → 16 → 32 → 64: that's 6 doublings. 64 is the 6th power of 2."
+            },
+            {
+              "q": "Town A has 2,400 people and town B has 300. How many times bigger is town A?",
+              "options": [
+                "2,100 times",
+                "7 times",
+                "80 times",
+                "8 times"
+              ],
+              "answer": 3,
+              "tag": "How many times",
+              "explain": "'How many times' means divide: 2,400 ÷ 300 = 8. (2,100 is the difference.)"
+            },
+            {
+              "q": "A plant grows from 50 cm to 65 cm. What is the percentage increase?",
+              "options": [
+                "15%",
+                "30%",
+                "65%",
+                "23%"
+              ],
+              "answer": 1,
+              "tag": "Percentages",
+              "explain": "Change ÷ original × 100 = 15 ÷ 50 × 100 = 30%. Divide by the original (50), not the new value (65)."
+            },
+            {
+              "q": "Support for a team rose from 20% to 30%. Which statement is correct?",
+              "options": [
+                "It rose by 10 percentage points, which is a 50% increase",
+                "It rose by 10%",
+                "It rose by 50 percentage points",
+                "It rose by 30%"
+              ],
+              "answer": 0,
+              "tag": "Percentages",
+              "explain": "30 − 20 = 10 percentage points. As a percentage of the original: 10 ÷ 20 × 100 = 50% increase."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "A colony of bacteria starts with 5 cells and doubles every hour. How many cells will there be after 6 hours? Show every step of your working.",
+              "marks": 2,
+              "points": [
+                "Correct chain of 6 doublings shown (5, 10, 20, 40, 80, 160, 320)",
+                "Correct answer: 320"
+              ],
+              "model": "5 → 10 (1 h) → 20 (2 h) → 40 (3 h) → 80 (4 h) → 160 (5 h) → **320** (6 h). Or 5 × 2⁶ = 5 × 64 = **320**."
+            },
+            {
+              "q": "A shop raises the price of a £60 jacket by 25%. Later, it reduces the new price by 25%. Is the jacket back to £60? Show your working and explain.",
+              "marks": 3,
+              "points": [
+                "Increase: 60 × 1.25 = £75 (or 25% of 60 = 15)",
+                "Decrease: 75 × 0.75 = £56.25 (or 25% of 75 = 18.75)",
+                "Explains: no, because the 25% decrease is taken from a bigger amount (£75), so it's a bigger reduction"
+              ],
+              "model": "After the increase: 60 × 1.25 = **£75**. After the decrease: 75 × 0.75 = **£56.25**. So it's **not** back to £60, because the second 25% is taken from **£75**, a bigger amount, so it takes off more (£18.75) than was added (£15)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "sessions": [
+        {
+          "id": "2026-11-18-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "DNA: the molecule, and the race to find it",
+          "minutes": 20,
+          "read": {
+            "title": "The secret of life: discovering DNA",
+            "intro": "Top-up revision on genes and inheritance — plus one of the most dramatic stories in science.",
+            "body": [
+              "On 28 February 1953, two scientists walked into the Eagle pub in Cambridge, and one of them announced to everyone having lunch that they had 'found the secret of life'. Francis Crick and James Watson had just worked out the shape of **DNA**, the molecule that carries the instructions for every living thing. It was one of the greatest discoveries of the twentieth century. But the story of how they did it — and whose work they relied on — is just as interesting as the discovery itself.",
+              "## A quick recap: where DNA fits",
+              "Remember the order from your revision: inside the **nucleus** are **chromosomes**; each chromosome is one very long molecule of **DNA**; and along the DNA are **genes**, each carrying the instructions for a characteristic. If you unwound all the DNA from just one of your cells and laid it end to end, it would stretch about 2 metres — yet it's packed into a nucleus far too small to see without a microscope.",
+              "## The monk and his peas",
+              "The story really begins in the 1850s and 1860s, in a monastery garden in what is now the Czech Republic. A monk called **Gregor Mendel** grew thousands of pea plants and carefully recorded their characteristics: tall or short, purple flowers or white, smooth peas or wrinkled. He discovered that characteristics were passed on in predictable patterns, as if carried by separate 'factors' — one from each parent. Some factors, which he called **dominant**, would show up even if only one parent passed them on; others, called **recessive**, only showed if both parents passed them on.",
+              "Mendel published his results in 1866, but almost nobody paid attention. His work was rediscovered in 1900, sixteen years after he died, and his 'factors' became what we now call **genes**. He is now known as the father of genetics. It's a good reminder that scientists aren't always recognised in their own lifetime.",
+              "## What were genes made of?",
+              "By the 1940s, scientists knew that genes were on chromosomes, and experiments showed that they were made of DNA. But nobody knew what DNA looked like, and its shape mattered: it had to explain how DNA could store information and copy itself perfectly every time a cell divided by mitosis. Several teams raced to solve the puzzle.",
+              "## Rosalind Franklin and Photo 51",
+              "At King's College London, a brilliant chemist called **Rosalind Franklin** was using a technique called **X-ray crystallography**. She fired X-rays at DNA fibres and photographed the pattern they made as they scattered. It was painstaking work: a single image could need days of exposure. In 1952, she and her student Raymond Gosling produced an extraordinarily clear picture, now famous as **Photo 51**. Its X-shaped pattern was strong evidence that DNA was a **helix** — a spiral shape.",
+              "Franklin worked in the same department as **Maurice Wilkins**, but the two didn't get on. In early 1953, without Franklin's knowledge, Wilkins showed Photo 51 to James Watson. Watson later wrote that his 'mouth fell open' when he saw it. Watson and Crick also saw a report containing Franklin's measurements. Using her data, they built a model out of metal plates and rods.",
+              "## The double helix",
+              "Watson and Crick's model showed that DNA is a **double helix**: two long strands twisted around each other, like a twisted ladder. The 'rungs' of the ladder are made of four chemicals called **bases**, known by their letters: **A, T, C and G**. The bases always pair up the same way: **A with T**, and **C with G**.",
+              "This explained everything. The order of the bases along the strand is a code — like letters spelling out words — and that code is the genetic information. And because A always pairs with T and C with G, each strand can act as a template. When a cell copies its DNA before dividing, the two strands unzip, and each one builds a new partner strand, making two identical copies. That's how mitosis gives each new cell exactly the same genes.",
+              "Watson and Crick published their model in the journal *Nature* in April 1953. In the same issue, Franklin and Wilkins published their X-ray evidence.",
+              "## Who gets the credit?",
+              "In 1962, Watson, Crick and Wilkins were awarded the **Nobel Prize**. Rosalind Franklin was not. She had died of cancer in 1958, aged just 37, and the Nobel Prize is never awarded to people who have died. For many years, her vital contribution was played down. Today she is widely recognised as one of the key figures in the discovery — a Mars rover is even named after her.",
+              "Her story raises important questions about how science works. Scientists build on each other's data, which is why sharing results matters. But using someone's work without their permission, and without giving them credit, is wrong. Good science depends on honesty about who discovered what.",
+              "## DNA today",
+              "The discovery of DNA's structure opened up a whole new world. In 2003, the **Human Genome Project** finished reading the entire sequence of human DNA: about 3 billion base pairs, containing around 20,000 genes. In 1984, a British scientist, **Alec Jeffreys**, at the University of Leicester, invented **DNA profiling** (or 'fingerprinting'). Because everyone's DNA is different (except identical twins!), it can identify people. It was first used to solve a crime in 1988, and it has since helped convict the guilty and free innocent people from prison.",
+              "Scientists now also understand **mutations** — random changes in the DNA code. Most have no effect, some are harmful, and a very few are useful. Mutations are the original source of all variation, and therefore the raw material for evolution by natural selection."
+            ],
+            "keywords": [
+              {
+                "term": "DNA",
+                "def": "The molecule that carries genetic information. It forms chromosomes."
+              },
+              {
+                "term": "Double helix",
+                "def": "The shape of DNA: two strands twisted around each other."
+              },
+              {
+                "term": "Bases",
+                "def": "The four chemicals (A, T, C, G) whose order forms the genetic code. A pairs with T; C with G."
+              },
+              {
+                "term": "Dominant / recessive",
+                "def": "A dominant version of a gene shows with one copy; a recessive one needs two copies to show."
+              },
+              {
+                "term": "Rosalind Franklin",
+                "def": "Scientist whose X-ray image (Photo 51) showed DNA is a helix."
+              },
+              {
+                "term": "Mutation",
+                "def": "A random change in the DNA code. The source of new variation."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What shape is a DNA molecule?",
+              "options": [
+                "A single straight line",
+                "A double helix",
+                "A circle",
+                "A cube"
+              ],
+              "answer": 1,
+              "tag": "DNA",
+              "explain": "DNA is a double helix: two strands twisted around each other, like a twisted ladder."
+            },
+            {
+              "q": "Put these in order from largest to smallest.",
+              "options": [
+                "Gene, DNA, chromosome, nucleus",
+                "Chromosome, nucleus, gene, DNA",
+                "Nucleus, chromosome, DNA, gene",
+                "DNA, gene, nucleus, chromosome"
+              ],
+              "answer": 2,
+              "tag": "Inheritance",
+              "explain": "The nucleus contains chromosomes; each chromosome is a long DNA molecule; genes are sections of that DNA."
+            },
+            {
+              "q": "Which scientist produced 'Photo 51', the X-ray image showing DNA is a helix?",
+              "options": [
+                "Rosalind Franklin",
+                "Francis Crick",
+                "Gregor Mendel",
+                "Charles Darwin"
+              ],
+              "answer": 0,
+              "tag": "DNA",
+              "explain": "Rosalind Franklin, with her student Raymond Gosling, took Photo 51 at King's College London in 1952."
+            },
+            {
+              "q": "Why didn't Rosalind Franklin share the 1962 Nobel Prize?",
+              "options": [
+                "She refused it",
+                "She had died in 1958, and Nobel Prizes aren't awarded after death",
+                "She hadn't contributed anything",
+                "She had already won one"
+              ],
+              "answer": 1,
+              "tag": "DNA",
+              "explain": "Franklin died aged 37 in 1958. The Nobel Prize isn't awarded posthumously, so it went to Watson, Crick and Wilkins."
+            },
+            {
+              "q": "Which base always pairs with A?",
+              "options": [
+                "C",
+                "G",
+                "A",
+                "T"
+              ],
+              "answer": 3,
+              "tag": "DNA",
+              "explain": "A pairs with T, and C pairs with G. This pairing lets DNA copy itself exactly."
+            },
+            {
+              "q": "How does the base pairing explain how DNA copies itself?",
+              "options": [
+                "The strands unzip and each acts as a template for a new matching strand",
+                "DNA melts and re-forms randomly",
+                "New DNA is taken from food",
+                "Only one strand is ever copied"
+              ],
+              "answer": 0,
+              "tag": "DNA",
+              "explain": "Because A always pairs with T and C with G, each separated strand can build an exact partner — giving two identical copies for mitosis."
+            },
+            {
+              "q": "What did Gregor Mendel use in his experiments on inheritance?",
+              "options": [
+                "Fruit flies",
+                "Mice",
+                "Pea plants",
+                "Bacteria"
+              ],
+              "answer": 2,
+              "tag": "Inheritance",
+              "explain": "Mendel bred thousands of pea plants and found that characteristics are inherited in predictable patterns."
+            },
+            {
+              "q": "A dominant version of a gene…",
+              "options": [
+                "only shows if both parents pass it on",
+                "is always harmful",
+                "never shows",
+                "shows even if only one parent passes it on"
+              ],
+              "answer": 3,
+              "tag": "Inheritance",
+              "explain": "Dominant needs only one copy to show. A recessive version only shows if the child inherits it from both parents."
+            },
+            {
+              "q": "Why can DNA profiling identify a person?",
+              "options": [
+                "Everyone's DNA is different, except identical twins",
+                "Everyone has the same DNA",
+                "DNA changes every day",
+                "DNA is only found in blood"
+              ],
+              "answer": 0,
+              "tag": "DNA",
+              "explain": "Apart from identical twins (who came from one fertilised egg), each person's DNA is unique — so it can link a person to a sample."
+            },
+            {
+              "q": "In a DNA sample, 30% of the bases are A. What percentage are C?",
+              "options": [
+                "30%",
+                "70%",
+                "40%",
+                "20%"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "A pairs with T, so T is also 30%. That's 60% A + T, leaving 40% for C + G. C pairs with G, so they're equal: 40 ÷ 2 = 20% C."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Describe how the nucleus, chromosomes, DNA and genes are related to each other.",
+              "marks": 2,
+              "points": [
+                "Chromosomes are found in the nucleus",
+                "Chromosomes are made of DNA, and genes are sections of DNA (on chromosomes)"
+              ],
+              "model": "The **nucleus** contains **chromosomes**. Each chromosome is a long molecule of **DNA**, and **genes** are short sections of that DNA, each carrying the instructions for a characteristic."
+            },
+            {
+              "q": "Explain why Rosalind Franklin's work was so important to the discovery of DNA's structure, and why she is often described as not getting the credit she deserved.",
+              "marks": 3,
+              "points": [
+                "Her X-ray image (Photo 51) showed DNA was a helix / her data was used to build the model",
+                "Watson and Crick saw her photo/data without her knowledge or permission",
+                "She didn't share the Nobel Prize because she had died (1958) / her contribution was played down for years"
+              ],
+              "model": "Franklin's X-ray image, **Photo 51**, showed that DNA is a **helix**, and Watson and Crick used her **data** to build their model. But Wilkins showed them the photo **without her knowledge**, and when the **Nobel Prize** was awarded in 1962 she had already **died**, so she didn't share it. Her role was played down for many years."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-18-pm",
+          "slot": "Afternoon",
+          "subject": "English",
+          "topic": "How to read (and write about) a poem",
+          "minutes": 20,
+          "read": {
+            "title": "Unlocking poetry: techniques and how to write about them",
+            "intro": "Poems pack a lot into a few words. Here's a toolkit for noticing what poets do — and turning it into marks.",
+            "body": [
+              "Some people find poetry off-putting. It can look like a puzzle with a hidden answer that only the teacher knows. But a poem isn't a riddle. It's a piece of writing where every word has been chosen carefully, so a lot of meaning is squeezed into a small space. Your job as a reader is to slow down, notice the choices the poet has made, and think about their **effect** — how they make you feel or what they make you picture. This session gives you the toolkit.",
+              "## First, the basics",
+              "A poem is written in lines, and groups of lines are called **stanzas** (like paragraphs in prose). The voice that speaks in a poem is called the **speaker**. Be careful: the speaker isn't always the poet. A poet might write as a soldier, a child or even an animal, so in your writing, say 'the speaker' unless you're sure.",
+              "The **tone** is the attitude or feeling in the poem: angry, joyful, bitter, peaceful, nostalgic. The **mood** is the atmosphere it creates for the reader. Asking 'How does this poem make me feel, and how has the poet done that?' is the best starting question for any poem.",
+              "## Imagery: painting pictures with words",
+              "**Imagery** means language that creates a picture in the reader's mind, often by appealing to the senses.",
+              "A **simile** compares one thing to another using 'like' or 'as'. In 1807, William Wordsworth began a famous poem with the line *'I wandered lonely as a cloud'*. Comparing himself to a cloud suggests he is drifting aimlessly and alone, high above the world.",
+              "A **metaphor** says something *is* something else, without 'like' or 'as'. The American poet Emily Dickinson wrote that *'Hope' is the thing with feathers*, turning hope into a small bird that lives inside us. A metaphor is usually stronger than a simile, because it doesn't just say something is *similar*: it says it *is* that thing.",
+              "**Personification** gives human qualities to something that isn't human. Later in Wordsworth's poem, the daffodils are *'Fluttering and dancing in the breeze'*. Flowers can't really dance; personifying them makes them seem joyful and alive.",
+              "## Sound: making the poem heard",
+              "Poems are meant to be heard, so poets use sound deliberately.",
+              "**Alliteration** is when nearby words begin with the same sound. In William Blake's poem 'The Tyger' (1794), the tiger is *'burning bright'*: the repeated 'b' sound is strong and forceful, like the fierce animal itself.",
+              "**Onomatopoeia** is when a word sounds like what it means: *bang*, *crash*, *buzz*, *hiss*. The First World War poet Wilfred Owen describes *'the stuttering rifles' rapid rattle'*. 'Rattle' is onomatopoeic, and the hard, repeated 'r' and 't' sounds imitate the noise of gunfire, so the reader almost hears the battle.",
+              "**Rhyme** links words with matching end sounds. A **rhyme scheme** is shown with letters: if lines 1 and 3 rhyme, and lines 2 and 4 rhyme, the scheme is **ABAB**. Regular rhyme can feel musical, cheerful or controlled; a poem with no regular rhyme or rhythm is called **free verse**, and can feel more natural, like speech.",
+              "**Rhythm** is the beat of the lines. Alfred, Lord Tennyson's 'The Charge of the Light Brigade' (1854) opens *'Half a league, half a league'*, and its pounding rhythm sounds like galloping horses charging into battle.",
+              "## Structure: how the poem is built",
+              "**Enjambment** is when a sentence runs on from one line to the next without a pause. It can create a sense of speed, flow or things spilling over. A **caesura** is a pause in the middle of a line, usually created by punctuation such as a full stop or a dash. It can make the reader stop suddenly, adding drama or emphasis. Also look at how a poem changes: a shift in tone between stanzas (called a **volta**, or turn) often reveals the poem's main message.",
+              "## Writing about a poem: PEE",
+              "Spotting techniques is only half the job. To get marks, you need to explain their **effect**. The simplest structure is **PEE**: **Point, Evidence, Explain**. (Your teacher might use PETAL or PEEL, which work the same way with extra steps.)",
+              "**Point:** make a clear statement answering the question. **Evidence:** give a short quotation from the poem. **Explain:** name the technique, and explain what it suggests and how it affects the reader. Zoom in on individual words.",
+              "Here's an example: *Wordsworth presents the speaker as lonely at the start of the poem. He writes, 'I wandered lonely as a cloud'. The simile compares the speaker to a cloud, which suggests he is drifting aimlessly with no purpose. The word 'lonely' emphasises that he is isolated, and the image of a cloud high in the sky makes him seem distant from other people. This makes the reader feel his sense of emptiness, which makes the joy he finds in the daffodils later even more powerful.*",
+              "Notice what it does: it **names** the technique, **zooms in** on a single word ('lonely'), explains what it **suggests**, and says how it affects the **reader**. That last part is what lifts an answer from basic to good.",
+              "## Avoid 'feature spotting'",
+              "The most common weakness in poetry answers is just listing techniques: 'The poet uses a simile and alliteration and personification.' That earns almost nothing on its own. Examiners want to know **why** the poet chose that technique and **what effect** it has. One technique explained well is worth more than five just named.",
+              "## Facing an unseen poem",
+              "If you get a poem you've never seen before, don't panic. Read it twice. Look at the title. Ask: Who is speaking? What is happening? What's the tone? Which words or images stand out? Then pick two or three techniques you can explain well. You don't need to understand every line to write a strong answer."
+            ],
+            "keywords": [
+              {
+                "term": "Simile / metaphor",
+                "def": "Comparison using 'like' or 'as' / saying something IS something else."
+              },
+              {
+                "term": "Personification",
+                "def": "Giving human qualities to something that isn't human."
+              },
+              {
+                "term": "Alliteration",
+                "def": "Repeating the same sound at the start of nearby words."
+              },
+              {
+                "term": "Onomatopoeia",
+                "def": "A word that sounds like what it means, e.g. 'rattle'."
+              },
+              {
+                "term": "Enjambment / caesura",
+                "def": "A sentence running over a line break / a pause in the middle of a line."
+              },
+              {
+                "term": "PEE",
+                "def": "Point, Evidence, Explain — a structure for analysing a quotation."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "'I wandered lonely as a cloud' is an example of which technique?",
+              "options": [
+                "Metaphor",
+                "Simile",
+                "Onomatopoeia",
+                "Caesura"
+              ],
+              "answer": 1,
+              "tag": "Poetry: techniques",
+              "explain": "It compares the speaker to a cloud using 'as', so it's a simile. A metaphor would say he IS a cloud."
+            },
+            {
+              "q": "Which of these is a metaphor?",
+              "options": [
+                "The classroom was a zoo",
+                "The classroom was like a zoo",
+                "The classroom was as noisy as a zoo",
+                "The classroom was noisy"
+              ],
+              "answer": 0,
+              "tag": "Poetry: techniques",
+              "explain": "A metaphor says something IS something else, with no 'like' or 'as'. The second and third are similes."
+            },
+            {
+              "q": "The daffodils are 'dancing in the breeze'. Which technique is this?",
+              "options": [
+                "Alliteration",
+                "Rhyme",
+                "Simile",
+                "Personification"
+              ],
+              "answer": 3,
+              "tag": "Poetry: techniques",
+              "explain": "Flowers can't really dance, so giving them a human action is personification. It makes them seem joyful and alive."
+            },
+            {
+              "q": "Which phrase uses alliteration?",
+              "options": [
+                "The sun went down",
+                "Burning bright",
+                "Like a bird",
+                "The wind whispered softly to the trees"
+              ],
+              "answer": 1,
+              "tag": "Poetry: techniques",
+              "explain": "'Burning bright' repeats the 'b' sound at the start of both words. (The last option is personification, though 'whispered… softly' has some sound patterning too.)"
+            },
+            {
+              "q": "Which word is onomatopoeic?",
+              "options": [
+                "Rattle",
+                "Lonely",
+                "Cloud",
+                "Bright"
+              ],
+              "answer": 0,
+              "tag": "Poetry: techniques",
+              "explain": "'Rattle' sounds like the noise it describes. Owen uses it to make the reader hear gunfire."
+            },
+            {
+              "q": "In a four-line stanza, lines 1 and 3 rhyme, and lines 2 and 4 rhyme. What is the rhyme scheme?",
+              "options": [
+                "AABB",
+                "ABBA",
+                "ABAB",
+                "ABCD"
+              ],
+              "answer": 2,
+              "tag": "Poetry: structure",
+              "explain": "Give each new end sound a new letter. Line 1 = A, line 2 = B, line 3 rhymes with 1 = A, line 4 rhymes with 2 = B: ABAB."
+            },
+            {
+              "q": "What is enjambment?",
+              "options": [
+                "A pause in the middle of a line",
+                "A poem with no rhyme",
+                "A word that sounds like its meaning",
+                "When a sentence runs on from one line to the next without a pause"
+              ],
+              "answer": 3,
+              "tag": "Poetry: structure",
+              "explain": "Enjambment carries a sentence over the line break, often creating flow or speed. A pause in the middle of a line is a caesura."
+            },
+            {
+              "q": "Why should you usually write 'the speaker' rather than 'the poet'?",
+              "options": [
+                "Because poets are always anonymous",
+                "Because the voice in a poem isn't always the poet's own",
+                "Because it's shorter",
+                "Because poets never write about themselves"
+              ],
+              "answer": 1,
+              "tag": "Poetry: writing about",
+              "explain": "Poets often write in the voice of a character. 'The speaker' avoids assuming the poem is autobiographical."
+            },
+            {
+              "q": "What does PEE stand for?",
+              "options": [
+                "Poem, Explain, End",
+                "Point, Example, Ending",
+                "Point, Evidence, Explain",
+                "Personification, Emotion, Effect"
+              ],
+              "answer": 2,
+              "tag": "Poetry: writing about",
+              "explain": "Point (your idea), Evidence (a quotation), Explain (the technique, what it suggests and its effect on the reader)."
+            },
+            {
+              "q": "Which sentence would earn the most marks?",
+              "options": [
+                "The poet uses a simile, alliteration and personification.",
+                "There is a simile in line 1.",
+                "The poem is about daffodils.",
+                "The simile 'lonely as a cloud' suggests the speaker is drifting and isolated, making the reader feel his emptiness."
+              ],
+              "answer": 3,
+              "tag": "Poetry: writing about",
+              "explain": "It names the technique, quotes evidence, explains what it suggests and its effect on the reader. The first option is 'feature spotting', which earns little."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Write a PEE paragraph about the line 'Tyger Tyger, burning bright' from William Blake's poem. What impression does it give of the tiger?",
+              "marks": 3,
+              "points": [
+                "Point: a clear impression of the tiger (e.g. powerful, fierce, dangerous, beautiful)",
+                "Evidence: quotes the line or part of it, and names a technique (alliteration / metaphor / repetition)",
+                "Explain: explains the effect of a specific word or sound on the reader (e.g. 'burning' suggests fire and danger; the hard 'b' sounds feel forceful)"
+              ],
+              "model": "Blake presents the tiger as **powerful and dangerous**. He writes **'Tyger Tyger, burning bright'**. The **metaphor** 'burning' suggests the tiger is like a **fire**: bright, beautiful but also dangerous and impossible to touch. The **alliteration** of the hard 'b' sounds in 'burning bright' feels **forceful**, and the **repetition** of 'Tyger' sounds like the speaker is calling out in awe, making the reader feel the tiger's power."
+            },
+            {
+              "q": "Write your own line of poetry that uses personification to describe the weather, then explain the effect you wanted it to have on the reader.",
+              "marks": 2,
+              "points": [
+                "An original line that correctly uses personification (weather given a human action/quality)",
+                "Explains the effect on the reader (mood or picture created)"
+              ],
+              "model": "*'The wind howled angrily at my window, demanding to be let in.'* Giving the wind human anger and making it 'demand' makes the storm seem **threatening and alive**, so the reader feels **uneasy**, as if something is trying to get into the house."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "sessions": [
+        {
+          "id": "2026-11-19-am",
+          "slot": "Morning",
+          "subject": "Geography",
+          "topic": "Closing the gap: aid, fair trade and more",
+          "minutes": 20,
+          "read": {
+            "title": "Closing the development gap",
+            "intro": "You've seen why some countries are poorer. Now: what actually helps — and what doesn't?",
+            "body": [
+              "Earlier this half-term, you looked at why the development gap exists: colonialism, unfair trade, debt, disease, conflict and being landlocked. The natural next question is: what can be done about it? Governments, charities, businesses and ordinary shoppers have all tried different approaches. Some have worked brilliantly; others have backfired. Geographers judge them by asking: who benefits, does it last, and does it help the people who need it most?",
+              "## Aid",
+              "**Aid** is help given by one country or organisation to another, in the form of money, goods, equipment or expertise. There are several kinds.",
+              "**Short-term (emergency) aid** is given after a disaster such as an earthquake, flood or famine: food, water, tents, medical care. It saves lives quickly but doesn't tackle the causes of poverty.",
+              "**Long-term (development) aid** aims to improve lives for years to come: building schools and clinics, training teachers and nurses, providing clean water, or improving farming.",
+              "Aid can be given in different ways. **Bilateral aid** goes directly from one government to another. **Multilateral aid** is given through international organisations such as the World Bank or the United Nations. And **NGOs** (non-governmental organisations) — charities such as Oxfam, Save the Children and WaterAid — raise money from the public and run projects themselves.",
+              "For many years, the UK government aimed to spend **0.7%** of the country's national income (GNI) on aid, and it met that target from 2013 to 2020. It was cut to 0.5% in 2021, and the government has announced plans to reduce it further, to 0.3%. People disagree strongly about this: some argue money should be spent at home first; others argue aid saves lives and helps make the world more stable.",
+              "## Top-down or bottom-up?",
+              "Large projects such as dams, motorways or power stations are called **top-down** development: planned by governments or big organisations and paid for with large loans or aid. They can transform a country's economy, but local people often have little say, and some, like the Belo Monte dam in Brazil, force people from their homes.",
+              "**Bottom-up** development works with local communities on small projects they choose themselves, such as a village well, a school garden or a health worker. These are cheaper and usually meet people's real needs, but each one only helps a small area.",
+              "A related idea is **intermediate technology**: simple, affordable technology that local people can build, use and repair themselves, without expensive parts or fuel. Examples include hand-operated water pumps, solar-powered lamps and fuel-efficient cooking stoves. The charity Practical Action, founded in Britain in 1966, specialises in this approach.",
+              "## Problems with aid",
+              "Aid isn't always as helpful as it sounds. In the past, some aid was **tied**: the receiving country had to spend it on goods or services from the donor country. Some aid has been lost to **corruption**, never reaching the people it was meant for. And critics worry about **dependency**: if a country relies on aid, it may not build up its own industries. On the other hand, there are huge success stories. Global vaccination programmes, funded largely by aid, have helped to more than halve child deaths since 1990.",
+              "## Fair trade",
+              "As you saw with cocoa, farmers in poorer countries often receive only a tiny share of the price of the products we buy. **Fair trade** tries to change that. Products with the **Fairtrade Mark**, launched in the UK in 1994, guarantee farmers a **minimum price**, so they're protected when world prices fall. Farmers also receive an extra sum called the **Fairtrade Premium**, which their community decides how to spend — on things like schools, clean water or better farming equipment.",
+              "You can find Fairtrade bananas, coffee, tea, sugar and chocolate in most UK supermarkets. Critics point out that fair trade products can cost more, and that only a small share of world trade is fair trade. But for the farmers involved, it can make a real difference.",
+              "## Small loans, big changes",
+              "Many poor people can't borrow money from banks, because they have nothing to offer as security. **Microfinance** provides very small loans, often to women, to help them start or grow a business: a sewing machine, a few goats or a market stall. In the 1970s, an economics professor in Bangladesh, **Muhammad Yunus**, began lending small sums to villagers and founded the Grameen Bank. Most borrowers repaid their loans, and he won the Nobel Peace Prize in 2006. Microfinance has helped millions of people, though it doesn't work for everyone, and some borrowers have ended up in debt.",
+              "## Other approaches",
+              "**Debt relief** cancels some of the money owed by poorer countries, so they can spend more on schools and hospitals. In 2005, rich countries agreed to cancel the debts of many of the world's poorest countries. **Tourism** can bring in money and jobs, as in Kenya, where wildlife safaris are a major industry, though much of the profit may go to foreign tour companies. And **remittances** — money sent home by people who have moved abroad to work — now add up to far more each year than all the world's aid put together.",
+              "## Which is best?",
+              "There's no single answer. Emergency aid saves lives in a crisis; long-term, bottom-up projects build lasting change; fair trade and microfinance help people earn their own way. Most geographers argue that the best approaches are **sustainable** — they keep working after the outside help stops — and that they involve local people in the decisions."
+            ],
+            "keywords": [
+              {
+                "term": "Short-term / long-term aid",
+                "def": "Emergency help after a disaster / help aimed at lasting improvements."
+              },
+              {
+                "term": "NGO",
+                "def": "Non-governmental organisation: a charity such as Oxfam or WaterAid."
+              },
+              {
+                "term": "Top-down / bottom-up",
+                "def": "Large projects planned by governments / small projects run with local communities."
+              },
+              {
+                "term": "Intermediate technology",
+                "def": "Simple, affordable technology local people can use and repair, e.g. hand pumps."
+              },
+              {
+                "term": "Fair trade",
+                "def": "Trade that guarantees farmers a minimum price and a premium for community projects."
+              },
+              {
+                "term": "Microfinance",
+                "def": "Very small loans to people who can't borrow from banks, to start businesses."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What is short-term (emergency) aid?",
+              "options": [
+                "Help given straight after a disaster, such as food, water and tents",
+                "A loan that lasts 50 years",
+                "Building a motorway",
+                "Training teachers over many years"
+              ],
+              "answer": 0,
+              "tag": "Closing the gap",
+              "explain": "Emergency aid saves lives quickly after a disaster. Training teachers is long-term development aid."
+            },
+            {
+              "q": "Which is an example of bottom-up development?",
+              "options": [
+                "A huge hydroelectric dam",
+                "A villagers' project to build their own well",
+                "A new national motorway",
+                "A loan from the World Bank for a power station"
+              ],
+              "answer": 1,
+              "tag": "Closing the gap",
+              "explain": "Bottom-up projects are small and chosen by local communities. Dams, motorways and power stations are top-down."
+            },
+            {
+              "q": "What does an NGO stand for?",
+              "options": [
+                "National Government Office",
+                "New Global Organisation",
+                "Non-governmental organisation",
+                "Northern Growth Order"
+              ],
+              "answer": 2,
+              "tag": "Closing the gap",
+              "explain": "NGOs are charities and organisations independent of governments, such as Oxfam or WaterAid."
+            },
+            {
+              "q": "What is intermediate technology?",
+              "options": [
+                "The most advanced technology available",
+                "Technology that only works in rich countries",
+                "Robots that replace farm workers",
+                "Simple, affordable technology local people can use and repair"
+              ],
+              "answer": 3,
+              "tag": "Closing the gap",
+              "explain": "Examples include hand pumps and solar lamps. It works because it doesn't need expensive parts, fuel or specialist engineers."
+            },
+            {
+              "q": "How does fair trade help farmers?",
+              "options": [
+                "It guarantees a minimum price and pays a premium for community projects",
+                "It makes chocolate cheaper for shoppers",
+                "It bans farmers from selling abroad",
+                "It gives farmers free land"
+              ],
+              "answer": 0,
+              "tag": "Trade and development",
+              "explain": "The minimum price protects farmers when world prices crash, and the Fairtrade Premium pays for things like schools and clean water."
+            },
+            {
+              "q": "Why is 'tied aid' criticised?",
+              "options": [
+                "It's always given in emergencies",
+                "The receiving country must spend it on goods or services from the donor country",
+                "It's given by charities",
+                "It's too small to matter"
+              ],
+              "answer": 1,
+              "tag": "Closing the gap",
+              "explain": "Tied aid benefits the donor's businesses and may not buy what the receiving country really needs."
+            },
+            {
+              "q": "What is microfinance?",
+              "options": [
+                "Cancelling a country's debts",
+                "Large loans to governments",
+                "Very small loans to help poor people start businesses",
+                "Money sent home by migrant workers"
+              ],
+              "answer": 2,
+              "tag": "Closing the gap",
+              "explain": "Pioneered by Muhammad Yunus and the Grameen Bank, it helps people who can't borrow from banks. Money sent home by migrants is called remittances."
+            },
+            {
+              "q": "Why might a large top-down project such as a dam be criticised?",
+              "options": [
+                "It's always too small",
+                "It never produces electricity",
+                "It is always run by charities",
+                "Local people may have little say and some may lose their homes"
+              ],
+              "answer": 3,
+              "tag": "Closing the gap",
+              "explain": "Big projects can boost a whole economy but may flood land and displace people, as with Belo Monte in Brazil."
+            },
+            {
+              "q": "A country's GNI is £2,000 billion. How much is 0.7% of that?",
+              "options": [
+                "£14 billion",
+                "£140 billion",
+                "£1.4 billion",
+                "£7 billion"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "1% of 2,000 is 20, so 0.1% is 2, and 0.7% is 7 × 2 = £14 billion. Or 2,000 × 0.007 = 14."
+            },
+            {
+              "q": "If aid falls from 0.7% to 0.5% of GNI, by how many percentage points has it fallen?",
+              "options": [
+                "2 percentage points",
+                "20 percentage points",
+                "0.5 percentage points",
+                "0.2 percentage points"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "Percentage points: just subtract. 0.7 − 0.5 = 0.2 percentage points. (As a share of the original, that's a cut of about 29%.)"
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Compare emergency aid and long-term development aid. Give one advantage of each.",
+              "marks": 2,
+              "points": [
+                "Emergency aid saves lives quickly after a disaster (food, water, shelter)",
+                "Long-term aid tackles causes of poverty / lasting improvements (schools, wells, training)"
+              ],
+              "model": "**Emergency aid** saves lives **quickly** after a disaster by providing food, water and shelter. **Long-term aid** creates **lasting** improvements, such as schools and wells, which tackle the **causes** of poverty."
+            },
+            {
+              "q": "Which approach do you think does the most to close the development gap: aid, fair trade or microfinance? Explain your choice and give one weakness of it.",
+              "marks": 4,
+              "points": [
+                "Clear choice of approach",
+                "Explains how it helps (with detail, e.g. minimum price / premium / small loans to start businesses)",
+                "Gives a supporting example or reason it's sustainable / lasts",
+                "Identifies a genuine weakness (e.g. higher prices, small share of trade, debt, corruption, dependency)"
+              ],
+              "model": "I think **fair trade** does the most, because it guarantees farmers a **minimum price**, so they're protected when world prices crash, and the **Fairtrade Premium** pays for community projects like schools. It's **sustainable** because farmers earn their own income rather than relying on handouts. One **weakness** is that only a **small share** of world trade is fair trade, so many farmers don't benefit."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-19-pm",
+          "slot": "Afternoon",
+          "subject": "French",
+          "topic": "Getting negatives and genders right",
+          "minutes": 20,
+          "read": {
+            "title": "Ne… pas, un ou une? Fixing the two most common French mistakes",
+            "intro": "Two small things that cost lots of marks: making sentences negative, and knowing whether a word is masculine or feminine.",
+            "body": [
+              "Last week, two French questions tripped you up: saying 'there isn't a swimming pool', and choosing between *un* and *une*. Your written sentences showed the same thing. You wrote *Je ne pas ine piscine pace que c'est sale*. You clearly knew what you wanted to say — 'I don't like the swimming pool because it's dirty' — but the grammar went wrong in a few places. These are some of the most common mistakes in French, so this session fixes them properly.",
+              "## Rule 1: ne… pas goes around the verb",
+              "In English, we make a sentence negative by adding 'don't' or 'not'. In French, you need **two** words, *ne* and *pas*, and they make a sandwich **around the verb**.",
+              "*J'aime* (I like) → *Je **n'**aime **pas*** (I don't like). *Je joue au foot* → *Je **ne** joue **pas** au foot* (I don't play football). *C'est sale* → *Ce **n'**est **pas** sale* (It isn't dirty).",
+              "In your sentence, *Je ne pas…* was missing the verb in the middle of the sandwich. The verb you needed was *aime*: *Je n'aime pas…*",
+              "## Rule 2: ne becomes n' before a vowel",
+              "If the verb starts with a vowel (a, e, i, o, u) or a silent h, *ne* shortens to **n'**: *je **n'**aime pas*, *ce **n'**est pas*, *il **n'**y a pas*, *je **n'**habite pas*. It's the same idea as *le* becoming *l'*: French doesn't like two vowel sounds bumping together.",
+              "## Rule 3: un, une and des become de after a negative",
+              "This is the one from last week. After a negative, *un*, *une* and *des* all change to **de** (or **d'** before a vowel). It doesn't matter whether the word is masculine, feminine or plural.",
+              "*Il y a **une** piscine* → *Il n'y a pas **de** piscine*. *J'ai **un** frère* → *Je n'ai pas **de** frère* (I don't have a brother). *Il y a **des** magasins* → *Il n'y a pas **de** magasins*. *J'ai **un** animal* → *Je n'ai pas **d'**animal*.",
+              "**But** — and this catches people out — *le*, *la* and *les* (meaning 'the') **don't** change. *J'aime **la** piscine* → *Je n'aime pas **la** piscine*. That's because you're talking about a particular thing you don't like, not saying the thing doesn't exist. So your sentence should be: ***Je n'aime pas la piscine parce que c'est sale.***",
+              "## Other negatives",
+              "Once you know *ne… pas*, you can swap *pas* for other words that work the same way. *Ne… **jamais*** = never: *Je ne vais **jamais** au cinéma* (I never go to the cinema). *Ne… **plus*** = no longer / not any more: *Je n'habite **plus** à Londres* (I don't live in London any more). *Ne… **rien*** = nothing: *Je ne mange **rien*** (I'm not eating anything). Using one of these instead of *pas* is an easy way to impress.",
+              "You might hear French people leave out the *ne* when they speak casually: *J'aime pas ça*. That's normal in conversation, but in written work, always include it.",
+              "## Masculine or feminine?",
+              "Every French noun is either masculine or feminine, and it affects the little words in front of it: **le / un / mon** for masculine, and **la / une / ma** for feminine. There's often no logical reason — a table is feminine (*la table*) but a desk is masculine (*le bureau*). The best habit is to learn every new noun **with** its *le* or *la*, as if it were one word.",
+              "But there are helpful clues in the endings. Words ending in **-tion**, **-sion**, **-ette**, **-ure**, **-ence** and **-ie** are usually **feminine**: *la natation* (swimming), *la télévision*, *la baguette*, *la voiture*, *la boulangerie*. Words ending in **-age**, **-ment**, **-eau**, **-isme** and **-oir** are usually **masculine**: *le fromage*, *le bâtiment*, *le château*, *le tourisme*, *le miroir*.",
+              "There are always exceptions — *la plage* (beach) and *la page* are feminine despite ending in -age, and *le musée* and *le lycée* are masculine despite ending in -ée — but the patterns work most of the time.",
+              "And remember the shortcut from before: *le* and *la* both become **l'** before a vowel (*l'église*, *l'hôtel*), and both become **les** in the plural. So if you're not sure of a gender, using *les* (plural) is sometimes a clever way round it!",
+              "## Adjectives must agree",
+              "Adjectives (describing words) change to match the noun. For a feminine noun, you usually add **-e**: *un petit village* but *une petite ville*. For plurals, add **-s**: *des petits villages*, *des petites villes*.",
+              "One trap: after **c'est**, the adjective is always **masculine**, even when you're talking about something feminine. So *Ma ville? C'est très **petit***. But if you use *elle* instead: *Elle est très **petite***. Both are correct.",
+              "## Putting it right",
+              "Here are your sentences from last week, corrected: *Dans ma ville, il y a une piscine.* ✓ (That one was right!) *Je n'aime pas la piscine parce que c'est sale.* *Dans ma ville, il n'y a pas de patinoire parce que c'est très petit.*",
+              "And a quick check for every negative sentence you write: 1. Is the verb inside the *ne… pas* sandwich? 2. Does *ne* need to be *n'*? 3. Did *un/une/des* change to *de*?"
+            ],
+            "keywords": [
+              {
+                "term": "ne… pas",
+                "def": "not — goes around the verb: je ne joue pas."
+              },
+              {
+                "term": "pas de / pas d'",
+                "def": "After a negative, un/une/des become de: il n'y a pas de parc."
+              },
+              {
+                "term": "ne… jamais / plus / rien",
+                "def": "never / no longer / nothing."
+              },
+              {
+                "term": "-tion, -ette, -ure, -ie",
+                "def": "Endings that are usually feminine (la natation)."
+              },
+              {
+                "term": "-age, -ment, -eau",
+                "def": "Endings that are usually masculine (le fromage) — but la plage!"
+              },
+              {
+                "term": "petit / petite",
+                "def": "Adjectives add -e for feminine nouns; after c'est, use masculine."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How do you say 'I don't like football'?",
+              "options": [
+                "Je ne pas aime le foot",
+                "Je n'aime pas le foot",
+                "Je aime ne pas le foot",
+                "Je n'aime le foot pas"
+              ],
+              "answer": 1,
+              "tag": "French: negatives",
+              "explain": "Ne… pas goes around the verb (aime), and ne becomes n' before a vowel: je n'aime pas."
+            },
+            {
+              "q": "Make negative: 'Il y a un cinéma.'",
+              "options": [
+                "Il n'y a pas un cinéma",
+                "Il y a pas cinéma",
+                "Il n'y a pas de cinéma",
+                "Il ne y a pas de cinéma"
+              ],
+              "answer": 2,
+              "tag": "French: negatives",
+              "explain": "Un changes to de after a negative, and ne shortens to n' before y: il n'y a pas de cinéma."
+            },
+            {
+              "q": "Make negative: 'J'aime la piscine.'",
+              "options": [
+                "Je n'aime pas la piscine",
+                "Je n'aime pas de piscine",
+                "Je ne aime pas la piscine",
+                "J'aime pas de la piscine"
+              ],
+              "answer": 0,
+              "tag": "French: negatives",
+              "explain": "La (the) does NOT change after a negative — only un, une and des become de. So: je n'aime pas la piscine."
+            },
+            {
+              "q": "What does 'Je ne vais jamais au parc' mean?",
+              "options": [
+                "I'm not going to the park now",
+                "I always go to the park",
+                "I don't go to the park any more",
+                "I never go to the park"
+              ],
+              "answer": 3,
+              "tag": "French: negatives",
+              "explain": "Ne… jamais = never. Ne… plus would be 'not any more'."
+            },
+            {
+              "q": "Make negative: 'J'ai un animal.'",
+              "options": [
+                "Je n'ai pas un animal",
+                "Je n'ai pas d'animal",
+                "Je ne ai pas de animal",
+                "J'ai pas animal"
+              ],
+              "answer": 1,
+              "tag": "French: negatives",
+              "explain": "Un becomes de, and de becomes d' before a vowel: je n'ai pas d'animal."
+            },
+            {
+              "q": "Which word is most likely to be feminine?",
+              "options": [
+                "fromage",
+                "château",
+                "natation",
+                "bâtiment"
+              ],
+              "answer": 2,
+              "tag": "French: gender",
+              "explain": "Words ending in -tion are usually feminine: la natation. -age, -eau and -ment are usually masculine."
+            },
+            {
+              "q": "Which is correct?",
+              "options": [
+                "le plage",
+                "la plage",
+                "un plage",
+                "le page"
+              ],
+              "answer": 1,
+              "tag": "French: gender",
+              "explain": "Plage is an exception: it ends in -age but is feminine (la plage). Page is also feminine (la page)."
+            },
+            {
+              "q": "Which is correct for 'a small town'? (ville is feminine)",
+              "options": [
+                "un petit ville",
+                "une petit ville",
+                "un petite ville",
+                "une petite ville"
+              ],
+              "answer": 3,
+              "tag": "French: gender",
+              "explain": "Ville is feminine, so it takes une, and the adjective adds -e: une petite ville."
+            },
+            {
+              "q": "'Ma ville? C'est très ____.' Which word fills the gap?",
+              "options": [
+                "petit",
+                "petite",
+                "petits",
+                "petites"
+              ],
+              "answer": 0,
+              "tag": "French: gender",
+              "explain": "After c'est, the adjective is always masculine: c'est très petit. With elle, it agrees: elle est très petite."
+            },
+            {
+              "q": "Before which word does 'le' become 'l''?",
+              "options": [
+                "château",
+                "musée",
+                "hôtel",
+                "parc"
+              ],
+              "answer": 2,
+              "tag": "French: gender",
+              "explain": "Hôtel starts with a silent h, which counts as a vowel sound: l'hôtel. The others start with consonants."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Translate into French: 1) There isn't a cinema. 2) I don't like the park. 3) I never play tennis.",
+              "marks": 3,
+              "points": [
+                "Il n'y a pas de cinéma (pas de, not pas un)",
+                "Je n'aime pas le parc (le stays after a negative)",
+                "Je ne joue jamais au tennis (ne… jamais around the verb)"
+              ],
+              "model": "1) *Il n'y a pas **de** cinéma.* 2) *Je n'aime pas **le** parc.* 3) *Je ne joue **jamais** au tennis.*"
+            },
+            {
+              "q": "This sentence has two mistakes: 'Je ne pas aime une piscine.' Write it correctly, and explain in English what you changed.",
+              "marks": 2,
+              "points": [
+                "Corrects word order: ne… pas around the verb (Je n'aime pas…)",
+                "Corrects article: la piscine (talking about the pool) or pas de piscine — with a clear explanation"
+              ],
+              "model": "*Je **n'aime pas la** piscine.* The verb **aime** must go **inside** ne… pas, and ne becomes **n'** before a vowel. **Une** changes to **la** (I don't like *the* pool). If you meant 'there isn't a pool', it would be *il n'y a pas **de** piscine*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "sessions": [
+        {
+          "id": "2026-11-20-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Extinction: when natural selection can't keep up",
+          "minutes": 20,
+          "read": {
+            "title": "Gone for ever: extinction and how to prevent it",
+            "intro": "Top-up revision on variation and natural selection — through the story of the species we've lost, and the ones we're trying to save.",
+            "body": [
+              "The dodo was a large, flightless bird that lived on the island of Mauritius in the Indian Ocean. It had no natural predators, so it had never needed to fly or to fear anything. When sailors arrived in the late 1500s, they hunted it, and the animals they brought with them — rats, pigs and monkeys — ate its eggs. Within about a hundred years, the dodo was gone. The last confirmed sighting was in 1662. Today, 'dead as a dodo' is a phrase for something that has vanished completely. The dodo had become **extinct**.",
+              "## What is extinction?",
+              "A species is **extinct** when there are no individuals of that species left alive anywhere. It can never come back. Extinction is a natural part of life's history: scientists estimate that more than 99% of all the species that have ever lived are now extinct. Fossils show us many of them.",
+              "Sometimes, huge numbers of species die out at once. These are called **mass extinctions**, and there have been five in Earth's history. The most famous happened about 66 million years ago, when a giant asteroid struck what is now Mexico. The impact threw dust into the atmosphere, blocking out sunlight and changing the climate. Around three-quarters of all species died out, including the dinosaurs (apart from the ones that became birds).",
+              "## Why do species become extinct?",
+              "Remember how natural selection works: there is **variation** in a population; individuals with useful characteristics are more likely to survive and breed; and over many generations, the population adapts. But this takes time — usually many generations. If the environment changes **too quickly**, or if a species has **too little variation**, there may be no individuals with the characteristics needed to survive. Then the species dies out.",
+              "Here are the main causes of extinction.",
+              "**New predators.** Like the dodo, many island species evolved with no predators, so they had no defences. When humans arrived with cats, rats and dogs, they were wiped out.",
+              "**Competition from new species.** Grey squirrels were brought to Britain from North America in the 1870s. They are bigger and better at finding food than native red squirrels, and they carry a virus, squirrelpox, that kills reds but doesn't harm greys. Today there are roughly nine or ten times as many grey squirrels as red squirrels in the UK, and reds survive mainly in parts of Scotland, northern England and a few islands.",
+              "**New diseases.** A disease that a species has never met before can spread rapidly, because few individuals have any resistance.",
+              "**Habitat destruction.** When forests are cleared, wetlands drained or land built on, species lose their homes and food supplies. This is the biggest cause of extinction today, as you saw with the Amazon.",
+              "**Hunting and over-fishing.** The passenger pigeon was once the most common bird in North America, with flocks of billions that darkened the sky for hours. They were hunted on a massive scale, and the last one, named Martha, died in a zoo in 1914.",
+              "**Climate change.** As the climate warms, some species can't move or adapt fast enough. Coral reefs, for example, are damaged when seas become too warm.",
+              "## Why variation matters",
+              "A species with lots of genetic variation is more likely to survive a change, because some individuals may happen to have characteristics that help. Cheetahs, for example, have very little genetic variation, probably because their numbers fell to very low levels thousands of years ago. This makes them more vulnerable to new diseases. It's the same problem you met with selectively bred crops: low variation means high risk.",
+              "## Endangered species",
+              "A species is **endangered** when it is at risk of becoming extinct. Scientists keep a list of threatened species called the Red List, and it includes more than 45,000 species, from tigers and orangutans to many frogs, sharks and corals.",
+              "## How can we prevent extinction?",
+              "**Protecting habitats.** National parks, nature reserves and marine protected areas give species safe places to live.",
+              "**Breeding programmes.** Zoos breed endangered animals in captivity and release them back into the wild. The Arabian oryx, a desert antelope, was hunted to extinction in the wild by 1972. Animals bred in zoos were released in Oman in 1982, and today there are herds living wild again.",
+              "**Reintroductions.** In Britain, red kites had almost disappeared by the 1980s. From 1989, birds were brought from Spain and released, and now there are thousands across the country. Beavers, hunted to extinction in Britain hundreds of years ago, have returned to rivers in Scotland and England.",
+              "**Seed banks.** Seeds can be dried and frozen to keep them alive for decades or even centuries. The Millennium Seed Bank, run by Kew Gardens in Sussex, stores seeds from tens of thousands of plant species. In the Arctic, the Svalbard Global Seed Vault, opened in 2008, holds backup copies of crop seeds from around the world. If a species dies out in the wild, it can be grown again.",
+              "**Laws and education.** Banning hunting or trade in endangered species, controlling pollution, and teaching people why biodiversity matters all help.",
+              "## Why should we care?",
+              "Every species is part of a food web, so losing one can affect many others. Many medicines and crops come from wild species, and we may lose cures we never knew existed. And many people feel that we simply have a responsibility to protect the living world. Extinction is natural — but today, species are disappearing far faster than they naturally would, mainly because of human activity. That means the solutions are in human hands too."
+            ],
+            "keywords": [
+              {
+                "term": "Extinct",
+                "def": "When no individuals of a species are left alive anywhere."
+              },
+              {
+                "term": "Endangered",
+                "def": "At risk of becoming extinct."
+              },
+              {
+                "term": "Mass extinction",
+                "def": "When a large proportion of species die out in a short time."
+              },
+              {
+                "term": "Biodiversity",
+                "def": "The variety of living things in an area."
+              },
+              {
+                "term": "Breeding programme",
+                "def": "Breeding endangered animals in captivity to release them into the wild."
+              },
+              {
+                "term": "Seed bank",
+                "def": "A store of dried, frozen seeds kept to protect plant species."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What does it mean when a species is extinct?",
+              "options": [
+                "Its numbers are very low",
+                "It only lives in zoos",
+                "There are no individuals of the species left alive anywhere",
+                "It has moved to a new habitat"
+              ],
+              "answer": 2,
+              "tag": "Extinction",
+              "explain": "Extinct means gone for ever. Very low numbers means endangered; living only in zoos means 'extinct in the wild'."
+            },
+            {
+              "q": "Why did the dodo become extinct?",
+              "options": [
+                "It was hunted and animals brought by sailors ate its eggs",
+                "It flew away to another island",
+                "The climate became too cold",
+                "It was killed by an asteroid"
+              ],
+              "answer": 0,
+              "tag": "Extinction",
+              "explain": "The dodo had never had predators, so it had no defences against humans and the rats, pigs and monkeys they brought."
+            },
+            {
+              "q": "Why might a species die out if its environment changes very quickly?",
+              "options": [
+                "Animals choose not to adapt",
+                "There isn't enough time for natural selection to adapt the population",
+                "Fast changes always make animals stronger",
+                "Variation increases too much"
+              ],
+              "answer": 1,
+              "tag": "Natural selection",
+              "explain": "Natural selection needs many generations. If change is too fast, or no individuals have the right variation, the species can't adapt."
+            },
+            {
+              "q": "How have grey squirrels caused red squirrels to decline in Britain?",
+              "options": [
+                "They hunt and eat red squirrels",
+                "They are smaller and need less food",
+                "Greys and reds can't live in the same country",
+                "They out-compete reds for food and carry squirrelpox, which kills reds"
+              ],
+              "answer": 3,
+              "tag": "Extinction",
+              "explain": "Grey squirrels compete better for food and spread a virus that kills reds but doesn't harm greys."
+            },
+            {
+              "q": "Why are cheetahs more at risk from a new disease than many other species?",
+              "options": [
+                "They have very little genetic variation",
+                "They run too fast",
+                "They only live in zoos",
+                "They have too much variation"
+              ],
+              "answer": 0,
+              "tag": "Variation",
+              "explain": "With little variation, it's less likely that any individuals have resistance to a new disease — the same risk as with selectively bred crops."
+            },
+            {
+              "q": "What is the biggest cause of extinction today?",
+              "options": [
+                "Asteroid strikes",
+                "Volcanoes",
+                "Habitat destruction",
+                "Old age"
+              ],
+              "answer": 2,
+              "tag": "Extinction",
+              "explain": "Clearing forests, draining wetlands and building on land destroys the homes and food of huge numbers of species."
+            },
+            {
+              "q": "How does a seed bank help prevent extinction?",
+              "options": [
+                "It sells seeds to farmers",
+                "It stores frozen seeds so plants can be grown again if they die out",
+                "It plants trees in cities",
+                "It makes new species"
+              ],
+              "answer": 1,
+              "tag": "Conservation",
+              "explain": "Dried, frozen seeds can stay alive for decades. If a plant dies out in the wild, it can be regrown from the bank."
+            },
+            {
+              "q": "The Arabian oryx was extinct in the wild by 1972 but now lives wild again. What saved it?",
+              "options": [
+                "It evolved a new defence",
+                "A seed bank",
+                "Hunting it more",
+                "A breeding programme in zoos, then release into the wild"
+              ],
+              "answer": 3,
+              "tag": "Conservation",
+              "explain": "Oryx bred in zoos were released in Oman in 1982. Breeding programmes can rescue species that are gone from the wild."
+            },
+            {
+              "q": "There are about 2.7 million grey squirrels and 287,000 red squirrels in the UK. Roughly how many times more greys are there?",
+              "options": [
+                "About 9 times",
+                "About 90 times",
+                "About 2.4 million times",
+                "About 3 times"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "'How many times' means divide: 2,700,000 ÷ 287,000 ≈ 9.4, so about 9 times. Round first: 2,700 ÷ 300 = 9."
+            },
+            {
+              "q": "Recap: why do saucepans often have wooden or plastic handles?",
+              "options": [
+                "Wood and plastic conduct electricity well",
+                "Wood and plastic are poor conductors of heat, so the handle stays cool",
+                "Metal handles would melt",
+                "Wood and plastic are heavier than metal"
+              ],
+              "answer": 1,
+              "tag": "Metals and non-metals",
+              "explain": "The pan is metal because metals are good conductors of HEAT, carrying heat to the food. The handle is wood or plastic because they're poor conductors of heat (insulators), so you don't burn your hand. It's about heat, not electricity."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Use the idea of natural selection to explain why a species might become extinct if its environment changes very quickly.",
+              "marks": 3,
+              "points": [
+                "Natural selection/adaptation needs many generations / takes a long time",
+                "There may be no individuals with variation that helps them survive the new conditions",
+                "So individuals don't survive to breed and pass on genes, and the population dies out"
+              ],
+              "model": "Natural selection only works if some individuals have **variation** that helps them **survive** the new conditions, and it takes **many generations**. If the environment changes too quickly, there may be **no individuals** with the right characteristics, so they don't survive to **breed and pass on** their genes, and the species dies out."
+            },
+            {
+              "q": "Describe two different ways scientists try to prevent species becoming extinct, and explain how each one helps.",
+              "marks": 4,
+              "points": [
+                "First method named (e.g. breeding programme, seed bank, protected areas, reintroduction, laws)",
+                "First method explained",
+                "Second method named",
+                "Second method explained"
+              ],
+              "model": "1. **Breeding programmes**: zoos breed endangered animals and **release them into the wild**, as with the Arabian oryx in Oman. 2. **Seed banks**: seeds are **dried and frozen**, so if a plant dies out in the wild it can be **grown again**."
+            }
+          ]
+        },
+        {
+          "id": "2026-11-20-pm",
+          "slot": "Afternoon",
+          "subject": "History",
+          "topic": "The British Empire: rise, rule and end",
+          "minutes": 20,
+          "read": {
+            "title": "The empire on which the sun never set",
+            "intro": "How did a small island come to rule a quarter of the world — and how should we remember it?",
+            "body": [
+              "By the 1920s, the British Empire was the largest empire in history. It covered about a quarter of the world's land and ruled around a fifth of the world's people — more than 450 million of them. It stretched across every continent, so people said it was 'the empire on which the sun never set': somewhere in it, it was always daytime. How did this happen? Why did Britain want an empire? And why does it still cause so much debate today?",
+              "## How the empire began",
+              "In the 1500s and 1600s, European countries such as Spain, Portugal, France, the Netherlands and England competed to claim land and trade overseas. In 1607, the English founded their first permanent colony in North America, at Jamestown in Virginia. Colonies soon followed along the American coast and in the **Caribbean**, where islands such as Barbados and Jamaica became sugar plantations worked by enslaved Africans. As you learned earlier this half-term, the transatlantic slave trade was a central part of how the early empire made its money.",
+              "## Trade and India",
+              "In 1600, Queen Elizabeth I gave a group of London merchants the right to trade with Asia. Their business, the **East India Company**, became one of the most powerful companies the world has ever seen. It traded in spices, silk, tea and cotton, and it had its own private army. In 1757, at the **Battle of Plassey**, Company forces led by Robert Clive defeated the ruler of Bengal, and the Company began to take control of large parts of India.",
+              "In 1857, Indian soldiers in the Company's army rose up against British rule, and the rebellion spread across northern India. It was crushed with great brutality on both sides. Afterwards, in 1858, the British government took direct control of India from the Company. This period of rule is known as the **British Raj**, and in 1876 Queen Victoria was given the title Empress of India. India was often called the 'jewel in the crown' of the empire.",
+              "## Losses and gains",
+              "The empire didn't only grow. In 1776, thirteen American colonies declared independence, and after a war, Britain recognised the United States in 1783. But Britain expanded elsewhere. From 1788, it sent convicts to **Australia**, claiming the land even though Aboriginal peoples had lived there for tens of thousands of years. It took control of New Zealand, Canada and parts of South-East Asia. After the Opium Wars with China, it gained **Hong Kong** in 1842, and kept it until 1997.",
+              "## The Scramble for Africa",
+              "In the 1880s, European powers raced to claim almost all of Africa, in what became known as the **Scramble for Africa**. At the Berlin Conference of 1884–85, they agreed rules for dividing the continent between them, without a single African present. Britain took control of a huge area, including Egypt, Sudan, Kenya, Uganda, Nigeria, the Gold Coast (now Ghana) and South Africa. The businessman Cecil Rhodes dreamed of a British railway running all the way from Cape Town to Cairo.",
+              "## Why did Britain want an empire?",
+              "Historians point to several **motives**. **Trade and profit**: colonies supplied valuable goods such as sugar, cotton, tea, rubber and gold, and they were markets where British factories could sell their products. **Raw materials** fed Britain's Industrial Revolution. **Strategy**: controlling ports and routes, such as the Suez Canal in Egypt, protected trade and the route to India. **Power and pride**: owning an empire was a sign of a great nation, and Britain competed with France, Germany and others. **Religion and 'civilising'**: missionaries wanted to spread Christianity, and many British people believed they had a duty to 'civilise' other peoples. That belief was based on **racist** ideas that Europeans were superior — ideas used to justify taking land and power.",
+              "## The impact of empire",
+              "Historians and the public still argue about the empire's impact, and it looked very different depending on who you were.",
+              "Supporters at the time, and some people today, point to things the British built or introduced: railways (India had tens of thousands of miles of track by 1900), ports, schools, hospitals, a legal system and the English language, which links many countries today. Some also argue that Britain later used its navy to stop the slave trade after 1807.",
+              "Critics point to the terrible costs. Land was taken from local people, and wealth flowed to Britain. India's own cloth industry was damaged so that British cloth could be sold there. Millions died in famines made worse by British policies, including the Bengal famine of 1943, in which around 3 million people died. Protest was often met with violence: in 1919, at **Amritsar** in India, British troops fired on a peaceful crowd, killing hundreds of people. In Kenya in the 1950s, thousands of people suspected of rebellion were held in camps where many were tortured; in 2013, the British government paid compensation to survivors.",
+              "## The end of empire",
+              "People across the empire resisted British rule, and in the twentieth century, independence movements grew. In India, **Mahatma Gandhi** led campaigns of non-violent protest, such as the Salt March of 1930. After the Second World War, Britain was exhausted and in debt. In 1947, India and Pakistan became independent, but the **Partition** of the land between them led to terrible violence: hundreds of thousands of people were killed, and around 15 million were forced from their homes. In 1957, the Gold Coast became **Ghana**, the first colony in sub-Saharan Africa to gain independence from Britain, led by Kwame Nkrumah. Over the next twenty years, most of the empire became independent.",
+              "## The legacy",
+              "Many former colonies joined the **Commonwealth**, a voluntary association of 56 countries today. From 1948, when the ship *Empire Windrush* arrived from the Caribbean, many people from across the Commonwealth came to live and work in Britain, helping to rebuild the country after the war. That's one reason modern Britain is so diverse.",
+              "When you study the British Empire, there is no single 'right' opinion to learn. What matters is to use **evidence**, consider **different perspectives** — including those of the people who were colonised — and reach a reasoned judgement."
+            ],
+            "keywords": [
+              {
+                "term": "Empire",
+                "def": "A group of countries or territories ruled by one country."
+              },
+              {
+                "term": "Colony",
+                "def": "A territory controlled and settled by another country."
+              },
+              {
+                "term": "East India Company",
+                "def": "A British trading company that took control of much of India from 1757."
+              },
+              {
+                "term": "British Raj",
+                "def": "Direct British government rule of India, 1858–1947."
+              },
+              {
+                "term": "Scramble for Africa",
+                "def": "The race by European powers to claim African land, 1880s–1914."
+              },
+              {
+                "term": "Decolonisation",
+                "def": "The process of colonies gaining independence."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "At its largest, roughly how much of the world's land did the British Empire cover?",
+              "options": [
+                "About a tenth",
+                "About half",
+                "About a quarter",
+                "Almost all of it"
+              ],
+              "answer": 2,
+              "tag": "British Empire",
+              "explain": "By the 1920s it covered about a quarter of the world's land and ruled about a fifth of its people — the largest empire in history."
+            },
+            {
+              "q": "What was the East India Company?",
+              "options": [
+                "A British trading company that gained control of much of India",
+                "An Indian government department",
+                "A shipping company owned by India",
+                "A charity that built schools"
+              ],
+              "answer": 0,
+              "tag": "British Empire",
+              "explain": "Founded in 1600 to trade with Asia, it had its own army and took control of Bengal after the Battle of Plassey in 1757."
+            },
+            {
+              "q": "What happened after the Indian Rebellion of 1857?",
+              "options": [
+                "India became independent",
+                "The East India Company took over Britain",
+                "India was given to France",
+                "The British government took direct control of India (the Raj)"
+              ],
+              "answer": 3,
+              "tag": "British Empire",
+              "explain": "In 1858, control passed from the Company to the British government, beginning the British Raj, which lasted until 1947."
+            },
+            {
+              "q": "What was the 'Scramble for Africa'?",
+              "options": [
+                "A race between European powers to claim African land",
+                "An African sporting competition",
+                "African countries invading Europe",
+                "A famine in Africa"
+              ],
+              "answer": 0,
+              "tag": "British Empire",
+              "explain": "In the 1880s, European powers rushed to claim almost all of Africa, agreeing rules at the Berlin Conference with no Africans present."
+            },
+            {
+              "q": "Which was NOT a motive for building the British Empire?",
+              "options": [
+                "Trade and profit",
+                "Raw materials for industry",
+                "Giving colonies full democracy and equal rights",
+                "Protecting trade routes"
+              ],
+              "answer": 2,
+              "tag": "British Empire",
+              "explain": "Colonised people were not given equal rights; the empire was based on control. Trade, raw materials and strategy were genuine motives."
+            },
+            {
+              "q": "What happened at Amritsar in 1919?",
+              "options": [
+                "India became independent",
+                "British troops fired on a peaceful crowd, killing hundreds",
+                "Gandhi began the Salt March",
+                "The first Indian railway opened"
+              ],
+              "answer": 1,
+              "tag": "British Empire",
+              "explain": "The massacre at Jallianwala Bagh in Amritsar shocked many people and strengthened support for Indian independence."
+            },
+            {
+              "q": "How did Gandhi campaign for Indian independence?",
+              "options": [
+                "By leading an army",
+                "By moving to Britain",
+                "By supporting British rule",
+                "Through non-violent protest, such as the Salt March"
+              ],
+              "answer": 3,
+              "tag": "British Empire",
+              "explain": "Gandhi led mass non-violent protests, including the 1930 Salt March against the British tax on salt."
+            },
+            {
+              "q": "Which of these is a historian's 'perspective' rather than a fact?",
+              "options": [
+                "India became independent in 1947",
+                "The empire did more harm than good",
+                "Ghana became independent in 1957",
+                "The East India Company was founded in 1600"
+              ],
+              "answer": 1,
+              "tag": "Historical skills",
+              "explain": "Dates are facts. 'More harm than good' is a judgement people argue about using evidence — an interpretation."
+            },
+            {
+              "q": "How many years after India's independence (1947) did Ghana become independent (1957)?",
+              "options": [
+                "7 years",
+                "100 years",
+                "10 years",
+                "17 years"
+              ],
+              "answer": 2,
+              "tag": "Chronology",
+              "explain": "1957 − 1947 = 10 years. Over the following two decades, most of the empire became independent."
+            },
+            {
+              "q": "In 1938 the empire ruled about 458 million people, when the world population was about 2,300 million. Roughly what fraction is that?",
+              "options": [
+                "About a fifth",
+                "About a half",
+                "About a tenth",
+                "About three-quarters"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "458 ÷ 2,300 ≈ 0.2, which is one fifth. Rounding helps: 460 is about 1/5 of 2,300."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Give three reasons why Britain wanted to build an empire.",
+              "marks": 3,
+              "points": [
+                "Trade and profit (goods such as sugar, tea, cotton; markets for British goods)",
+                "Raw materials for industry",
+                "Strategy / protecting trade routes (e.g. Suez Canal, route to India)",
+                "Power and national pride / competition with other countries",
+                "Religion and the 'civilising mission' (based on racist ideas)"
+              ],
+              "model": "1. **Trade and profit**: colonies supplied goods such as sugar and tea, and bought British products. 2. **Raw materials** like cotton fed Britain's factories. 3. **Strategy**: controlling places like the Suez Canal protected the trade route to India. (Also: national pride and competition with rivals; spreading Christianity and a racist belief in a 'civilising mission'.)"
+            },
+            {
+              "q": "'The British Empire did more harm than good.' Give evidence for both sides, then explain your own view.",
+              "marks": 4,
+              "points": [
+                "Evidence of harm (e.g. Amritsar, Bengal famine, land taken, slave trade, Kenya camps, Partition)",
+                "Evidence claimed as good (e.g. railways, schools, legal systems, English language, ending the slave trade later)",
+                "A clear personal judgement",
+                "Judgement supported with a reason, considering the perspective of colonised people"
+              ],
+              "model": "Some argue the empire brought benefits, such as **railways**, schools and the **English language**. However, it caused great **harm**: land and wealth were taken, protest was met with violence such as the **Amritsar massacre** in 1919, and around 3 million people died in the **Bengal famine**. I think it did more harm than good, because the benefits were mostly built to serve **Britain's interests**, and the people who were colonised had **no say** in how they were ruled. *(You could argue either way: the marks come from using evidence for both sides and backing up your judgement.)*"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
