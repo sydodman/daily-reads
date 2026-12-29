@@ -238,7 +238,8 @@
             }
           ]
         }
-      ]
+      ],
+      "week": "2026-12-28"
     },
     {
       "date": "2026-12-30",
@@ -492,7 +493,8 @@
             }
           ]
         }
-      ]
+      ],
+      "week": "2026-12-28"
     },
     {
       "date": "2026-12-31",
@@ -710,7 +712,8 @@
             }
           ]
         }
-      ]
+      ],
+      "week": "2026-12-28"
     },
     {
       "date": "2027-01-01",
@@ -927,7 +930,2280 @@
             }
           ]
         }
+      ],
+      "week": "2026-12-28"
+    },
+    {
+      "date": "2027-01-04",
+      "week": "2027-01-04",
+      "sessions": [
+        {
+          "id": "2027-01-04-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Magnetic fields: drawing them, and the giant one under your feet",
+          "minutes": 20,
+          "read": {
+            "title": "Mapping the invisible",
+            "intro": "You can't see a magnetic field, but you can draw one. Today: fields that meet, and why north won't stay still.",
+            "body": [
+              "In 1831, a British naval officer called **James Clark Ross** stood on a frozen shore in Arctic Canada and watched his compass needle do something odd. It was hung so that it could tilt as well as turn, and it was pointing almost straight **down**. He had found the north magnetic pole. If you went back to that spot today, though, the pole wouldn't be there. It has wandered hundreds of kilometres away. To see why, start with something much smaller: a bar magnet on a desk.",
+              "## Drawing one magnet's field",
+              "A **magnetic field** is the space around a magnet where its force acts. We draw it using **field lines**, and there are three rules. **1.** Arrows go **from north to south** outside the magnet. **2.** Lines **never cross or touch**. **3.** Where the lines are **closer together**, the field is **stronger**.",
+              {
+                "svg": "<svg viewBox=\"0 0 300 200\" role=\"img\" aria-label=\"Field lines curving from the north pole to the south pole of a bar magnet\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"95\" y=\"85\" width=\"110\" height=\"30\" rx=\"3\"/><line x1=\"150.0\" y1=\"85\" x2=\"150.0\" y2=\"115\"/><text x=\"122.5\" y=\"106.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><text x=\"177.5\" y=\"106.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><path d=\"M95 92 C73 47 227 47 205 92\" stroke=\"var(--accent)\"/><path d=\"M148.1 54.2 L155.0 58.2 L148.1 62.2\" stroke=\"var(--accent)\"/><path d=\"M95 92 C40 -3 260 -3 205 92\" stroke=\"var(--accent)\"/><path d=\"M148.1 16.8 L155.0 20.8 L148.1 24.8\" stroke=\"var(--accent)\"/><path d=\"M95 108 C73 153 227 153 205 108\" stroke=\"var(--accent)\"/><path d=\"M148.1 137.8 L155.0 141.8 L148.1 145.8\" stroke=\"var(--accent)\"/><path d=\"M95 108 C40 203 260 203 205 108\" stroke=\"var(--accent)\"/><path d=\"M148.1 175.2 L155.0 179.2 L148.1 183.2\" stroke=\"var(--accent)\"/></svg>",
+                "caption": "The field around a bar magnet. The lines crowd together at the poles, where it is strongest."
+              },
+              "To plot this yourself, put a small **plotting compass** next to the north pole and mark a dot where the needle's tip points. Move the compass so its tail sits on that dot, mark the next dot, and carry on until you reach the south pole. Join the dots, add an arrow, and you've drawn one field line.",
+              "## When two fields meet",
+              "Things get interesting when you put two magnets close together, because their fields **combine** into one new pattern.",
+              {
+                "svg": "<svg viewBox=\"0 0 300 150\" role=\"img\" aria-label=\"Field lines between two unlike poles, running from north to south\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"60\" width=\"90\" height=\"30\" rx=\"3\"/><line x1=\"50.0\" y1=\"60\" x2=\"50.0\" y2=\"90\"/><text x=\"27.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><text x=\"72.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><rect x=\"205\" y=\"60\" width=\"90\" height=\"30\" rx=\"3\"/><line x1=\"250.0\" y1=\"60\" x2=\"250.0\" y2=\"90\"/><text x=\"227.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><text x=\"272.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><path d=\"M95 63 C125 49 175 49 205 63\" stroke=\"var(--accent)\"/><path d=\"M148.1 48.5 L155.0 52.5 L148.1 56.5\" stroke=\"var(--accent)\"/><path d=\"M95 75 C125 75 175 75 205 75\" stroke=\"var(--accent)\"/><path d=\"M148.1 71.0 L155.0 75.0 L148.1 79.0\" stroke=\"var(--accent)\"/><path d=\"M95 87 C125 101 175 101 205 87\" stroke=\"var(--accent)\"/><path d=\"M148.1 93.5 L155.0 97.5 L148.1 101.5\" stroke=\"var(--accent)\"/></svg>",
+                "caption": "Unlike poles attract: the lines run straight across the gap from north to south."
+              },
+              "With a north pole facing a south pole, the lines join the two magnets. The field in the gap is **strong**, and in the middle of the gap it is almost **uniform**, which means the lines are straight, parallel and evenly spaced. The magnets pull together.",
+              {
+                "svg": "<svg viewBox=\"0 0 300 150\" role=\"img\" aria-label=\"Field lines between two north poles, bending away from each other\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"60\" width=\"90\" height=\"30\" rx=\"3\"/><line x1=\"50.0\" y1=\"60\" x2=\"50.0\" y2=\"90\"/><text x=\"27.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><text x=\"72.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><rect x=\"205\" y=\"60\" width=\"90\" height=\"30\" rx=\"3\"/><line x1=\"250.0\" y1=\"60\" x2=\"250.0\" y2=\"90\"/><text x=\"227.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><text x=\"272.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><path d=\"M95 67 C125 67 138 55 140 12\" stroke=\"var(--accent)\"/><path d=\"M136.0 16.9 L140.0 10.0 L144.0 16.9\" stroke=\"var(--accent)\"/><path d=\"M205 67 C175 67 162 55 160 12\" stroke=\"var(--accent)\"/><path d=\"M156.0 16.9 L160.0 10.0 L164.0 16.9\" stroke=\"var(--accent)\"/><path d=\"M95 83 C125 83 138 95 140 138\" stroke=\"var(--accent)\"/><path d=\"M144.0 133.1 L140.0 140.0 L136.0 133.1\" stroke=\"var(--accent)\"/><path d=\"M205 83 C175 83 162 95 160 138\" stroke=\"var(--accent)\"/><path d=\"M164.0 133.1 L160.0 140.0 L156.0 133.1\" stroke=\"var(--accent)\"/><text x=\"150.0\" y=\"82.7\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">×</text></svg>",
+                "caption": "Like poles repel: the lines bend away from each other. × marks the neutral point."
+              },
+              "With two north poles facing each other, the lines from each one bend away. Exactly halfway between two equal magnets, the fields **cancel out**. This spot is called a **neutral point**. A compass there wouldn't feel either magnet. The field is zero, even though there's a strong magnet on both sides.",
+              "## The biggest magnet you'll ever meet",
+              "The Earth has a magnetic field shaped very like a bar magnet's, but there's no bar magnet inside. The centre of the Earth is far too hot for that. Remember the **Curie point** from last week: above about 770 °C, iron loses its magnetism. The core is over 5,000 °C.",
+              "So where does the field come from? The **outer core** is made of **liquid iron and nickel**, slowly churning about 3,000 km beneath you. Moving metal carries electric currents, and **currents create magnetic fields**. The Earth isn't a permanent magnet. It's closer to a giant **electromagnet**.",
+              "## North is on the move",
+              "Because the liquid metal keeps moving, the field keeps changing. The north magnetic pole has drifted from Arctic Canada towards Siberia, in recent years by tens of kilometres a year. Maps and phone navigation systems have to be updated to keep up.",
+              "That means there are two norths. **True north** is the fixed point at the top of the globe. **Magnetic north** is where a compass points. Walkers and pilots have to allow for the difference, which depends on where in the world they are.",
+              "Every so often, something far stranger happens: the whole field **flips**, so that north becomes south. We know because when lava cools, tiny magnetic grains in it line up with the Earth's field and are frozen in place, like a compass set in stone. Layers of old rock show that the field has reversed hundreds of times. The last full flip was about **780,000 years ago**.",
+              "## Why it matters",
+              "Without the field, streams of charged particles from the Sun would hit the Earth much harder, damaging satellites and slowly stripping away the atmosphere. Mars lost its global field billions of years ago, and most of its atmosphere has gone too. The invisible lines you're learning to draw are part of the reason there's air for you to breathe."
+            ],
+            "keywords": [
+              {
+                "term": "Field lines",
+                "def": "Go from north to south, never cross, and are closest where the field is strongest."
+              },
+              {
+                "term": "Uniform field",
+                "def": "A field with the same strength and direction everywhere: straight, parallel, evenly spaced lines."
+              },
+              {
+                "term": "Neutral point",
+                "def": "A place where two magnetic fields cancel out."
+              },
+              {
+                "term": "Outer core",
+                "def": "The layer of liquid iron and nickel whose movement creates the Earth's field."
+              },
+              {
+                "term": "Magnetic north",
+                "def": "Where a compass points. It moves over time."
+              },
+              {
+                "term": "True north",
+                "def": "The fixed point at the top of the globe."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Which of these breaks the rules for drawing field lines?",
+              "options": [
+                "Lines that curve",
+                "Two lines that cross each other",
+                "Lines that are close together near the poles",
+                "Arrows pointing from north to south"
+              ],
+              "answer": 1,
+              "tag": "Magnetic fields",
+              "explain": "Field lines never cross. If they did, a compass at that point would have to point in two directions at once."
+            },
+            {
+              "q": "Look at the field between these magnets. What will happen if you let go of them?",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 150\" role=\"img\" aria-label=\"Field lines between two north poles, bending away from each other\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5\" y=\"60\" width=\"90\" height=\"30\" rx=\"3\"/><line x1=\"50.0\" y1=\"60\" x2=\"50.0\" y2=\"90\"/><text x=\"27.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><text x=\"72.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><rect x=\"205\" y=\"60\" width=\"90\" height=\"30\" rx=\"3\"/><line x1=\"250.0\" y1=\"60\" x2=\"250.0\" y2=\"90\"/><text x=\"227.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">N</text><text x=\"272.5\" y=\"81.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">S</text><path d=\"M95 67 C125 67 138 55 140 12\" stroke=\"var(--accent)\"/><path d=\"M136.0 16.9 L140.0 10.0 L144.0 16.9\" stroke=\"var(--accent)\"/><path d=\"M205 67 C175 67 162 55 160 12\" stroke=\"var(--accent)\"/><path d=\"M156.0 16.9 L160.0 10.0 L164.0 16.9\" stroke=\"var(--accent)\"/><path d=\"M95 83 C125 83 138 95 140 138\" stroke=\"var(--accent)\"/><path d=\"M144.0 133.1 L140.0 140.0 L136.0 133.1\" stroke=\"var(--accent)\"/><path d=\"M205 83 C175 83 162 95 160 138\" stroke=\"var(--accent)\"/><path d=\"M164.0 133.1 L160.0 140.0 L156.0 133.1\" stroke=\"var(--accent)\"/><text x=\"150.0\" y=\"82.7\" font-size=\"22\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">×</text></svg>"
+              },
+              "options": [
+                "They will pull together",
+                "Nothing, because the field is zero everywhere",
+                "They will swap poles",
+                "They will move apart"
+              ],
+              "answer": 3,
+              "tag": "Magnetic fields",
+              "explain": "The lines bend away from each other, which shows two like poles facing. Like poles repel. The field is only zero at the neutral point."
+            },
+            {
+              "q": "What is a neutral point?",
+              "options": [
+                "A place where two magnetic fields cancel out",
+                "The middle of a bar magnet",
+                "The end of a magnet where the field is strongest",
+                "The point where a compass faces true north"
+              ],
+              "answer": 0,
+              "tag": "Magnetic fields",
+              "explain": "At a neutral point, the two fields are equal and opposite, so the total is zero."
+            },
+            {
+              "q": "The field lines between two poles are straight, parallel and evenly spaced. What does this tell you?",
+              "options": [
+                "The field gets weaker in the middle",
+                "There is no field there",
+                "The field is the same strength all the way across",
+                "The two poles are both north"
+              ],
+              "answer": 2,
+              "tag": "Magnetic fields",
+              "explain": "Spacing shows strength. Even spacing means equal strength, so this is a uniform field. You get it between unlike poles."
+            },
+            {
+              "q": "Why can't the Earth's core be a permanent magnet?",
+              "options": [
+                "It is far hotter than iron's Curie point",
+                "It contains no iron",
+                "It is too far from the surface",
+                "It is made of solid rock"
+              ],
+              "answer": 0,
+              "tag": "Earth's magnetic field",
+              "explain": "The core is over 5,000 °C, and iron loses its magnetism above about 770 °C. The field comes from moving liquid metal instead."
+            },
+            {
+              "q": "What creates the Earth's magnetic field?",
+              "options": [
+                "A huge bar magnet at the North Pole",
+                "The pull of the Moon",
+                "Magnetic rocks on the surface",
+                "Electric currents in the moving liquid outer core"
+              ],
+              "answer": 3,
+              "tag": "Earth's magnetic field",
+              "explain": "The outer core is liquid iron and nickel. As it moves it carries currents, and currents make magnetic fields."
+            },
+            {
+              "q": "How do scientists know the Earth's field has flipped in the past?",
+              "options": [
+                "Explorers wrote it down",
+                "Magnetic grains in old lava point the other way",
+                "Old compasses are labelled backwards",
+                "Fossils are found upside down"
+              ],
+              "answer": 1,
+              "tag": "Earth's magnetic field",
+              "explain": "Grains line up with the field while lava is liquid, then are locked in place as it cools. Each layer records which way the field pointed."
+            },
+            {
+              "q": "What is the difference between true north and magnetic north?",
+              "options": [
+                "Magnetic north is fixed, but true north moves",
+                "They are two names for the same place",
+                "True north is fixed, but magnetic north moves",
+                "True north is only used at sea"
+              ],
+              "answer": 2,
+              "tag": "Earth's magnetic field",
+              "explain": "True north is the top of the globe. Magnetic north is where a compass points, and it drifts by tens of kilometres a year."
+            },
+            {
+              "q": "A magnetic pole drifts 45 km every year. How far will it move in 20 years at that speed?",
+              "options": [
+                "65 km",
+                "90 km",
+                "9,000 km",
+                "900 km"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "45 × 20 = 900 km. Do 45 × 2 = 90, then × 10. 65 comes from adding instead of multiplying."
+            },
+            {
+              "q": "Recap: why does heating a magnet make it weaker?",
+              "options": [
+                "Its domains are shaken out of line",
+                "It turns into steel",
+                "Its poles swap over",
+                "Its domains disappear"
+              ],
+              "answer": 0,
+              "tag": "Destroying magnets",
+              "explain": "Heat makes the particles vibrate more, which jumbles the domains, so their effects start to cancel out."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Describe how you would use a plotting compass to draw one field line around a bar magnet.",
+              "marks": 4,
+              "tip": "4 marks = 4 steps **in order**. Imagine giving instructions to someone who has never done it. Where do you start? What do you mark? What do you do next? How do you finish?",
+              "points": [
+                "Put the compass near a pole (e.g. the north) and mark a dot where the needle points",
+                "Move the compass so its tail is on the dot and mark the next one",
+                "Repeat until you reach the other pole",
+                "Join the dots with a smooth line and add an arrow from north to south"
+              ],
+              "model": "**Place the compass** next to the north pole and **mark a dot** where the needle's tip points. **Move the compass** so its tail is on that dot, and mark the next one. **Repeat** until you reach the south pole. **Join the dots** with a smooth curve and add an **arrow from north to south**."
+            },
+            {
+              "q": "Explain why the Earth has a magnetic field, and why magnetic north does not stay in the same place.",
+              "marks": 3,
+              "tip": "3 marks: what the outer core **is made of**, how it **makes a field**, then use **'so…'** to explain why the pole moves.",
+              "points": [
+                "The outer core is liquid iron and nickel, which is moving",
+                "The moving metal carries electric currents, which create a magnetic field",
+                "The liquid keeps moving/changing, so the field and the magnetic pole move too"
+              ],
+              "model": "The Earth's **outer core** is **liquid iron and nickel**, and it is always moving. This creates **electric currents**, which produce a **magnetic field**. The movement of the liquid keeps changing, **so** the field changes too and magnetic north drifts."
+            }
+          ]
+        },
+        {
+          "id": "2027-01-04-pm",
+          "slot": "Afternoon",
+          "subject": "Maths",
+          "topic": "Angles in parallel lines",
+          "minutes": 20,
+          "read": {
+            "title": "One angle, eight answers",
+            "intro": "Cross two parallel lines with a third and you get eight angles. Know one, and you know them all. Paper and pencil ready!",
+            "body": [
+              "Look at a railway track, the lines on a page or the steps of a ladder. They're all **parallel**: they always stay the same distance apart and never meet, however far you extend them. In diagrams, parallel lines are marked with matching **arrowheads**. When you see those arrows, get excited. They're a clue, and they unlock three new rules.",
+              "A line that crosses the parallel lines is called a **transversal**. It makes four angles at each crossing. Because the lines are parallel, the two crossings are exact copies of each other. That's the secret behind everything on this page.",
+              "## Rule 1: corresponding angles are equal",
+              {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines: 65 degrees at the top line and a in the matching position at the bottom line\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"195.7\" y1=\"12.0\" x2=\"104.3\" y2=\"208.0\"/><path d=\"M189.3 60.0 A16 16 0 0 0 180.1 45.5\" stroke=\"var(--accent)\"/><text x=\"203.7\" y=\"46.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">65°</text><path d=\"M142.7 160.0 A16 16 0 0 0 133.4 145.5\" stroke=\"var(--accent)\"/><text x=\"157.0\" y=\"146.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">a</text></svg>",
+                "caption": "Not drawn accurately"
+              },
+              "**Corresponding angles** are in the **same position** at each crossing. Here, both are above the parallel line and to the right of the transversal. Slide the top crossing down the transversal and it lands perfectly on the bottom one. So a = **65°**.",
+              "## Rule 2: alternate angles are equal",
+              {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines: 65 degrees and b on opposite sides of the crossing line, between the parallel lines\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"195.7\" y1=\"12.0\" x2=\"104.3\" y2=\"208.0\"/><path d=\"M157.3 60.0 A16 16 0 0 0 166.6 74.5\" stroke=\"var(--accent)\"/><text x=\"143.0\" y=\"85.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">65°</text><path d=\"M142.7 160.0 A16 16 0 0 0 133.4 145.5\" stroke=\"var(--accent)\"/><text x=\"157.0\" y=\"146.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">b</text></svg>",
+                "caption": "Not drawn accurately"
+              },
+              "**Alternate angles** are **between** the parallel lines, on **opposite sides** of the transversal. They sit in the corners of a Z shape, which may be backwards or stretched. So b = **65°**.",
+              "You can prove this using what you already know. The 65° angle at the top is **vertically opposite** the angle above and to the right of it, so that one is 65° too. That angle **corresponds** to b. So b must be 65°.",
+              "## Rule 3: co-interior angles add up to 180°",
+              {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines: 115 degrees and c on the same side of the crossing line, between the parallel lines\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"195.7\" y1=\"12.0\" x2=\"104.3\" y2=\"208.0\"/><path d=\"M166.6 74.5 A16 16 0 0 0 189.3 60.0\" stroke=\"var(--accent)\"/><text x=\"192.7\" y=\"96.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">115°</text><path d=\"M142.7 160.0 A16 16 0 0 0 133.4 145.5\" stroke=\"var(--accent)\"/><text x=\"157.0\" y=\"146.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">c</text></svg>",
+                "caption": "Not drawn accurately"
+              },
+              "**Co-interior angles** are **between** the parallel lines on the **same side** of the transversal. These are the odd ones out, because they are **not equal**. They **add up to 180°**. So c = 180 − 115 = **65°**.",
+              "The usual mistake is to treat them as equal and write c = 115°. Use your eyes: 115° is obtuse, and c is clearly acute.",
+              "## Use the proper names",
+              "You may hear people talk about F angles, Z angles and C angles. The letters are handy for **spotting** them, but they don't earn marks. In a test, you must write the real names: **corresponding**, **alternate** and **co-interior**.",
+              "To keep them straight: **c**orresponding means they match, like two people sending each other letters. **Alternate** means swapping sides. **Co-interior** means together (*co*) on the inside (*interior*).",
+              "## Two-step problems",
+              "Most questions need more than one rule. Suppose one angle is 70° and the angle you want is at the other crossing, but in a position that doesn't match up straight away. Don't panic. **Find any angle you can**, write it on the diagram, and look again. Usually the next step appears.",
+              "For example: *the angle above the top line, to the right of the transversal, is 70°. Find the angle above the **bottom** line, to the **left**.* Step 1: the matching angle at the bottom, above and to the right, is also 70° (**corresponding angles are equal**). Step 2: the one you want sits next to it on a straight line, so it's 180 − 70 = **110°** (**angles on a straight line add up to 180°**).",
+              "Notice that each step has its own **reason**. If a question says 'give reasons for your answer', one reason per step is what the examiner is counting.",
+              "## Working backwards",
+              "The rules work in reverse too. If a pair of alternate or corresponding angles are equal, or a co-interior pair adds up to 180°, then the lines **must be parallel**. If not, they aren't. Builders use this idea to check that shelves and walls line up without having to measure the whole length.",
+              "## Quick checklist",
+              "**1.** Find the arrowheads. **2.** Find the transversal. **3.** Are the two angles in the **same position** (corresponding), **swapped sides inside** (alternate), or the **same side inside** (co-interior)? **4.** Equal, or add up to 180°? **5.** Write the reason, using the proper name."
+            ],
+            "keywords": [
+              {
+                "term": "Parallel",
+                "def": "Lines that never meet. Shown by matching arrowheads."
+              },
+              {
+                "term": "Transversal",
+                "def": "A line that crosses parallel lines."
+              },
+              {
+                "term": "Corresponding",
+                "def": "Same position at each crossing. Equal."
+              },
+              {
+                "term": "Alternate",
+                "def": "Between the lines, on opposite sides of the transversal. Equal."
+              },
+              {
+                "term": "Co-interior",
+                "def": "Between the lines, on the same side. Add up to 180°."
+              },
+              {
+                "term": "Reason",
+                "def": "Write one full rule for every step."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How are parallel lines shown in a diagram?",
+              "options": [
+                "With small dashes",
+                "With a small square",
+                "With matching arrowheads",
+                "With a dotted line"
+              ],
+              "answer": 2,
+              "tag": "Parallel lines",
+              "explain": "Arrowheads mean parallel. Dashes show equal lengths, and a small square shows a right angle."
+            },
+            {
+              "q": "Find x. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines with 72 degrees and x in matching positions\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"181.8\" y1=\"12.0\" x2=\"118.2\" y2=\"208.0\"/><path d=\"M182.2 60.0 A16 16 0 0 0 171.2 44.8\" stroke=\"var(--accent)\"/><text x=\"195.4\" y=\"44.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">72°</text><path d=\"M149.8 160.0 A16 16 0 0 0 138.7 144.8\" stroke=\"var(--accent)\"/><text x=\"162.9\" y=\"144.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text></svg>"
+              },
+              "options": [
+                "72°",
+                "108°",
+                "18°",
+                "144°"
+              ],
+              "answer": 0,
+              "tag": "Parallel lines",
+              "explain": "The angles are in the same position at each crossing, so they are corresponding and equal: 72°."
+            },
+            {
+              "q": "Find x. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines with 58 degrees and x inside, on opposite sides\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"211.2\" y1=\"12.0\" x2=\"88.8\" y2=\"208.0\"/><path d=\"M165.2 60.0 A16 16 0 0 0 172.8 73.6\" stroke=\"var(--accent)\"/><text x=\"149.8\" y=\"83.4\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">58°</text><path d=\"M134.8 160.0 A16 16 0 0 0 127.2 146.4\" stroke=\"var(--accent)\"/><text x=\"150.2\" y=\"148.5\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text></svg>"
+              },
+              "options": [
+                "122°",
+                "32°",
+                "116°",
+                "58°"
+              ],
+              "answer": 3,
+              "tag": "Parallel lines",
+              "explain": "They're between the parallel lines on opposite sides of the transversal, so they are alternate and equal: 58°."
+            },
+            {
+              "q": "Find x. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines with 110 degrees and x inside, on the same side\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"185.7\" y1=\"12.0\" x2=\"114.3\" y2=\"208.0\"/><path d=\"M162.7 75.0 A16 16 0 0 0 184.2 60.0\" stroke=\"var(--accent)\"/><text x=\"188.8\" y=\"95.4\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">110°</text><path d=\"M147.8 160.0 A16 16 0 0 0 137.3 145.0\" stroke=\"var(--accent)\"/><text x=\"161.3\" y=\"145.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text></svg>"
+              },
+              "options": [
+                "110°",
+                "70°",
+                "80°",
+                "250°"
+              ],
+              "answer": 1,
+              "tag": "Parallel lines",
+              "explain": "They're between the lines on the same side, so they are co-interior and add up to 180°: 180 − 110 = 70°."
+            },
+            {
+              "q": "Which reason would earn the mark for two equal angles, between parallel lines, on opposite sides of the transversal?",
+              "options": [
+                "Z angles are equal",
+                "They look the same size",
+                "Co-interior angles are equal",
+                "Alternate angles are equal"
+              ],
+              "answer": 3,
+              "tag": "Giving reasons",
+              "explain": "Use the proper name. 'Z angles' doesn't earn the mark, and co-interior angles add up to 180° instead."
+            },
+            {
+              "q": "Find x. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines with 48 degrees at the top and x next to the matching angle at the bottom\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"238.2\" y1=\"12.0\" x2=\"61.8\" y2=\"208.0\"/><path d=\"M211.0 60.0 A16 16 0 0 0 205.7 48.1\" stroke=\"var(--accent)\"/><text x=\"227.9\" y=\"51.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">48°</text><path d=\"M115.7 148.1 A16 16 0 0 0 89.0 160.0\" stroke=\"var(--accent)\"/><text x=\"90.3\" y=\"133.1\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text></svg>"
+              },
+              "options": [
+                "132°",
+                "48°",
+                "42°",
+                "312°"
+              ],
+              "answer": 0,
+              "tag": "Multi-step angles",
+              "explain": "Two steps. The matching angle at the bottom is 48° (corresponding). x is next to it on a straight line: 180 − 48 = 132°."
+            },
+            {
+              "q": "Two corresponding angles are 3x and x + 40. What size is each angle?",
+              "options": [
+                "20°",
+                "40°",
+                "60°",
+                "120°"
+              ],
+              "answer": 2,
+              "tag": "Angles and algebra",
+              "explain": "They're equal, so 3x = x + 40, 2x = 40 and x = 20. The question asks for the angle: 3 × 20 = 60°. Check: 20 + 40 = 60."
+            },
+            {
+              "q": "Two co-interior angles measure 104° and 78°. Are the lines parallel?",
+              "options": [
+                "Yes, because they are close to 180°",
+                "No, because they add up to 182°",
+                "Yes, because they are co-interior",
+                "No, because they aren't equal"
+              ],
+              "answer": 1,
+              "tag": "Parallel lines",
+              "explain": "Co-interior angles must add up to exactly 180° for the lines to be parallel. 104 + 78 = 182. They never need to be equal."
+            },
+            {
+              "q": "Find y. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 185\" role=\"img\" aria-label=\"Triangle between two parallel lines, with 50 and 60 degrees at the tip and y at the bottom right\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"40\" x2=\"288\" y2=\"40\"/><path d=\"M268 33 L276 40 L268 47\"/><line x1=\"12\" y1=\"165\" x2=\"288\" y2=\"165\"/><path d=\"M268 158 L276 165 L268 172\"/><path d=\"M45.1 165 L150 40 L195.5 165\"/><path d=\"M130.0 40.0 A20 20 0 0 0 137.1 55.3\" stroke=\"var(--accent)\"/><text x=\"111.9\" y=\"63.7\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">50°</text><path d=\"M137.1 55.3 A20 20 0 0 0 156.8 58.8\" stroke=\"var(--accent)\"/><text x=\"142.7\" y=\"87.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">60°</text><path d=\"M188.7 146.2 A20 20 0 0 0 175.5 165.0\" stroke=\"var(--accent)\"/><text x=\"161.1\" y=\"146.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">y</text></svg>"
+              },
+              "options": [
+                "70°",
+                "60°",
+                "50°",
+                "110°"
+              ],
+              "answer": 0,
+              "tag": "Multi-step angles",
+              "explain": "On the top line, the third angle at the tip is 180 − 50 − 60 = 70°. That is alternate to y, so y = 70°."
+            },
+            {
+              "q": "Recap: a right-angled triangle has another angle of 37°. What is the third angle?",
+              "options": [
+                "143°",
+                "63°",
+                "53°",
+                "47°"
+              ],
+              "answer": 2,
+              "tag": "Angles in a triangle",
+              "explain": "180 − 90 − 37 = 53°. In a right-angled triangle, the other two angles always add up to 90°."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Find the size of angle y. Give a **reason** for each step. (Not drawn accurately)",
+              "marks": 4,
+              "tip": "4 marks = 2 steps × (**calculation + reason**). Find a helpful angle at the bottom crossing first. Use the proper names, not letters like Z or F.",
+              "points": [
+                "The matching angle at the bottom is 118°",
+                "Reason: corresponding angles are equal",
+                "y = 180 − 118 = 62°",
+                "Reason: angles on a straight line add up to 180° (other correct routes accepted)"
+              ],
+              "model": "The angle next to y is **118°**, because **corresponding angles are equal**. Then y = 180 − 118 = **62°**, because **angles on a straight line add up to 180°**.",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Parallel lines with 118 degrees at the top left and y at the bottom right of the crossings\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"15\" y1=\"60\" x2=\"285\" y2=\"60\"/><path d=\"M262 53 L270 60 L262 67\"/><line x1=\"15\" y1=\"160\" x2=\"285\" y2=\"160\"/><path d=\"M262 153 L270 160 L262 167\"/><line x1=\"202.1\" y1=\"12.0\" x2=\"97.9\" y2=\"208.0\"/><path d=\"M184.1 45.9 A16 16 0 0 0 160.6 60.0\" stroke=\"var(--accent)\"/><text x=\"158.0\" y=\"35.1\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">118°</text><path d=\"M139.4 160.0 A16 16 0 0 0 130.9 145.9\" stroke=\"var(--accent)\"/><text x=\"154.3\" y=\"147.4\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">y</text></svg>"
+              }
+            },
+            {
+              "q": "The diagram shows a triangle between two parallel lines. Use it to explain **why** the angles in a triangle (a, b and c) must add up to 180°.",
+              "marks": 4,
+              "tip": "4 marks: this is a **proof**, so don't use numbers. Which angles on the **top line** are equal to a and c? What do the three angles on the top line add up to? So…?",
+              "points": [
+                "The top-left angle equals a (alternate angles)",
+                "The top-right angle equals c (alternate angles)",
+                "The three angles at the tip are on a straight line, so they add up to 180°",
+                "So a + b + c = 180°"
+              ],
+              "model": "The angle to the left of b on the top line equals **a**, and the one to the right equals **c**, because **alternate angles are equal**. Those three angles lie on a **straight line**, so they add up to **180°**. **So** a + b + c = 180°.",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 185\" role=\"img\" aria-label=\"Triangle with its tip on the top parallel line; angles a and c at the base and b at the tip\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"40\" x2=\"288\" y2=\"40\"/><path d=\"M268 33 L276 40 L268 47\"/><line x1=\"12\" y1=\"165\" x2=\"288\" y2=\"165\"/><path d=\"M268 158 L276 165 L268 172\"/><path d=\"M62.5 165 L150 40 L208.3 165\"/><path d=\"M138.5 56.4 A20 20 0 0 0 158.5 58.1\" stroke=\"var(--accent)\"/><text x=\"146.3\" y=\"87.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">b</text><path d=\"M82.5 165.0 A20 20 0 0 0 73.9 148.6\" stroke=\"var(--accent)\"/><text x=\"99.7\" y=\"151.6\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">a</text><path d=\"M199.8 146.9 A20 20 0 0 0 188.3 165.0\" stroke=\"var(--accent)\"/><text x=\"172.9\" y=\"148.4\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">c</text></svg>"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "week": "2027-01-04",
+      "sessions": [
+        {
+          "id": "2027-01-05-am",
+          "slot": "Morning",
+          "subject": "Spanish",
+          "topic": "Films, and what you watched last night",
+          "minutes": 20,
+          "read": {
+            "title": "¡Vamos al cine! Films, plots and last night",
+            "intro": "Last time was music and TV. Now it's films, plus the past tense that makes your answers stand out.",
+            "body": [
+              "It's Friday night, and nobody can agree on a film. Your brother wants explosions, your friend wants to cry, and you'd quite like something with a dragon in it. This session gives you the Spanish to join in the argument, and then to tell someone all about it the next day.",
+              "## What kind of film?",
+              "A film is *una película*, sometimes shortened to *una peli* by friends. The type comes afterwards, usually with **de**: *una película **de acción*** (an action film), *una película **de aventuras*** (an adventure film), *una película **de ciencia ficción***, *una película **de terror*** (a horror film), *una película **de animación***. A few don't need *de*: *una película romántica* and *una comedia*.",
+              "To talk about that type in general, make it plural and add **las**: *Me gustan **las películas** de acción.* It's plural, so it's **gustan**, just like last time.",
+              "## I prefer…",
+              "*Prefiero* means 'I prefer', and it saves you from writing *me gusta* over and over again. ***Prefiero** las comedias porque son graciosas* (I prefer comedies because they're funny). It works like a normal verb, so there's no *gusta/gustan* problem to think about.",
+              "Some new adjectives: *gracioso/a* (funny), *emocionante* (exciting), *triste* (sad), *lento/a* (slow), *infantil* (childish), *aterrador/a* (terrifying). You can turn any of them up or down: ***muy** emocionante* (very exciting), ***bastante** lento* (quite slow), ***un poco** triste* (a bit sad), ***demasiado** infantil* (too childish).",
+              "## What's it about?",
+              "Use ***Trata de…*** (It's about…): *Trata de un chico que vive en Marte* (It's about a boy who lives on Mars). *Trata de una familia que tiene un secreto* (It's about a family that has a secret). The little word *que* means 'who' or 'that', and it lets you build longer sentences without any extra grammar.",
+              "## Last night: the preterite",
+              "Now tell someone what you did. You've met the **preterite** before. It's for finished actions in the past. For the 'I' form, **-ar** verbs end in **-é**, and **-er** and **-ir** verbs end in **-í**.",
+              "*Comprar* → *compré* (I bought). *Tomar* → *tomé* (I had, for food and drink). *Comer* → *comí* (I ate). *Salir* → *salí* (I went out). *Ver* → *vi* (I saw or watched), which has **no accent**. And the most useful irregular verb of all, *ir* → *fui* (I went).",
+              "So: *Anoche **fui** al cine con mis amigos. **Vi** una película de terror. **Compré** palomitas y **comí** demasiado.* (Last night I went to the cinema with my friends. I saw a horror film. I bought popcorn and ate too much.)",
+              "Did you notice *al cine*? In Spanish, **a + el = al**, just as French turns *à + le* into *au*. With a feminine place it stays as two words: *fui **a la** fiesta*.",
+              "Accents matter here. *Compro* is 'I buy', while *compré* is 'I bought'. Leave the accent off *compré* and you've changed the word.",
+              "## Did you like it?",
+              "This is where a lot of people slip up. After a story in the past, *me gusta* sounds wrong, because it means you like it *now*. You need the past: ***Me gustó*** (I liked it, one thing) or ***Me gustaron*** (I liked them, more than one). It's exactly the same idea as *gusta* and *gustan*.",
+              "*Me **gustó** la película porque **fue** emocionante.* (I liked the film because it was exciting.) *Me **gustaron** los efectos especiales.* (I liked the special effects.) For something you loved, *me **encantó***.",
+              "Remember that *fue* does two jobs. It means 'it was' and also 'he or she went'. The rest of the sentence tells you which.",
+              "## Put it together",
+              "*Me gustan las películas de ciencia ficción porque son emocionantes, pero prefiero las comedias. El sábado pasado fui al cine con mi prima. Vi una película de animación que trata de un perro que quiere ser astronauta. Compré palomitas y un refresco. Me gustó mucho porque fue muy graciosa, pero mi prima dice que fue un poco infantil.*",
+              "In six sentences that has the present, the past, a preference, a plot, two opinions with reasons, and somebody else's point of view. Keep the skeleton and change the details: a different film, a different friend, a different snack."
+            ],
+            "keywords": [
+              {
+                "term": "una película de…",
+                "def": "a … film (acción, terror, ciencia ficción, animación)"
+              },
+              {
+                "term": "prefiero",
+                "def": "I prefer"
+              },
+              {
+                "term": "trata de… que…",
+                "def": "it's about… who/that…"
+              },
+              {
+                "term": "fui al cine",
+                "def": "I went to the cinema (a + el = al)"
+              },
+              {
+                "term": "vi / compré / comí",
+                "def": "I saw / I bought / I ate"
+              },
+              {
+                "term": "me gustó / me gustaron",
+                "def": "I liked it / I liked them"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What is 'una película de terror'?",
+              "options": [
+                "A war film",
+                "A sad film",
+                "A film about the Earth",
+                "A horror film"
+              ],
+              "answer": 3,
+              "tag": "Spanish: films",
+              "explain": "Terror means horror. The Earth is la Tierra."
+            },
+            {
+              "q": "Complete the sentence: 'Me ____ las películas de aventuras.'",
+              "options": [
+                "gusta",
+                "gustan",
+                "gusto",
+                "gustó"
+              ],
+              "answer": 1,
+              "tag": "Spanish: gusta/gustan",
+              "explain": "Las películas is plural, so it's gustan."
+            },
+            {
+              "q": "How do you say 'I went to the cinema'?",
+              "options": [
+                "Fui a el cine",
+                "Voy al cine",
+                "Fui al cine",
+                "Fue al cine"
+              ],
+              "answer": 2,
+              "tag": "Spanish: preterite",
+              "explain": "Fui = I went, and a + el joins up to make al. Voy is 'I go' and fue is 'he or she went'."
+            },
+            {
+              "q": "What does 'Trata de una chica que tiene un secreto' mean?",
+              "options": [
+                "It's about a girl who has a secret",
+                "It's a secret film for girls",
+                "She tried to keep a secret",
+                "The girl told me a secret"
+              ],
+              "answer": 0,
+              "tag": "Spanish: films",
+              "explain": "Trata de = it's about, and que = who or that."
+            },
+            {
+              "q": "Which word means 'I bought'?",
+              "options": [
+                "Compro",
+                "Compré",
+                "Compró",
+                "Comprar"
+              ],
+              "answer": 1,
+              "tag": "Spanish: preterite",
+              "explain": "For 'I', -ar verbs end in -é. Compro is 'I buy', and compró is 'he or she bought'."
+            },
+            {
+              "q": "You want to say 'I liked the film' about last night. Which is right?",
+              "options": [
+                "Me gusta la película",
+                "Me gustaron la película",
+                "Me gustó la película",
+                "Me gustan la película"
+              ],
+              "answer": 2,
+              "tag": "Spanish: gusta/gustan",
+              "explain": "One film, in the past: gustó. Gustaron is for more than one thing, and gusta is the present."
+            },
+            {
+              "q": "What does 'demasiado lento' mean?",
+              "options": [
+                "Too slow",
+                "Quite slow",
+                "Very slow",
+                "A bit slow"
+              ],
+              "answer": 0,
+              "tag": "Spanish: adjectives",
+              "explain": "Demasiado = too. Bastante = quite, muy = very, un poco = a bit."
+            },
+            {
+              "q": "Which sentence mixes up its tenses?",
+              "options": [
+                "Anoche vi una comedia y me gustó mucho",
+                "Veo comedias porque me gustan",
+                "Fui al cine y vi una comedia",
+                "Anoche vi una comedia y me gusta mucho"
+              ],
+              "answer": 3,
+              "tag": "Spanish: preterite",
+              "explain": "'Last night I watched a comedy and I like it a lot' jumps from past to present. It should be me gustó."
+            },
+            {
+              "q": "What does 'Prefiero las comedias porque son graciosas' mean?",
+              "options": [
+                "I prefer comedies because they're free",
+                "I prefer comedies because they're funny",
+                "I don't like comedies because they're silly",
+                "I prefer funny people"
+              ],
+              "answer": 1,
+              "tag": "Spanish: films",
+              "explain": "Prefiero = I prefer, and graciosas = funny. Free is gratis."
+            },
+            {
+              "q": "Una entrada (a ticket) costs €8.50 and palomitas cost €4.25. How much is that for two people who each buy both?",
+              "options": [
+                "€12.75",
+                "€21.25",
+                "€24.50",
+                "€25.50"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "One person: 8.50 + 4.25 = €12.75. Two people: 12.75 × 2 = €25.50."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Write four sentences in Spanish about going to the cinema: 1) that you went, and who with; 2) what kind of film you saw; 3) something you bought or ate; 4) whether you liked it, and why.",
+              "marks": 5,
+              "tip": "5 marks: 1 per sentence, plus 1 for the **reason**. Everything here is in the **past**, so check each verb. Is it *fui, vi, compré, comí* and *me **gustó***? Have you put the accents in?",
+              "points": [
+                "Fui al cine con…",
+                "Vi una película de… / una comedia",
+                "Compré / comí / tomé + item, with the correct accent",
+                "Me gustó (or no me gustó), not me gusta",
+                "Reason in the past: porque fue + matching adjective"
+              ],
+              "model": "*El sábado **fui al** cine con mi amiga. **Vi** una película de acción. **Compré** palomitas. Me **gustó** mucho porque **fue** emocionante.*"
+            },
+            {
+              "q": "Explain in English the difference between 'me gusta', 'me gustan' and 'me gustó'. When would you use each one?",
+              "marks": 3,
+              "tip": "3 marks: 1 for each. Use the words **singular**, **plural**, **present** and **past**. A quick example of each makes it clearer.",
+              "points": [
+                "me gusta: present, for one thing (or a verb)",
+                "me gustan: present, for more than one thing (plural)",
+                "me gustó: past, for one thing you liked"
+              ],
+              "model": "**Me gusta** is **present** and **singular**: *me gusta la música*. **Me gustan** is **present** and **plural**: *me gustan las comedias*. **Me gustó** is **past** and singular: *me gustó la película*, for something finished, like last night's film."
+            }
+          ]
+        },
+        {
+          "id": "2027-01-05-pm",
+          "slot": "Afternoon",
+          "subject": "Science",
+          "topic": "Electromagnets at work: saving lives and flying trains",
+          "minutes": 20,
+          "read": {
+            "title": "Four jobs only an electromagnet can do",
+            "intro": "Same simple idea, four very different machines. Look out for what each one needs its magnet to do.",
+            "body": [
+              "In April 2015, a train in Japan reached **603 km/h**. That's faster than a small plane, and for the whole run its wheels weren't touching the track. In the same year, millions of people lay inside hospital scanners while doctors looked at their brains without a single cut. Both machines rely on the same thing you can make with a nail, some wire and a battery: an **electromagnet**.",
+              "## Quick recap",
+              "When a **current** flows through a coil of wire, the coil becomes a magnet. You can make it stronger in three ways: **increase the current**, **add more turns** to the coil, or **put a soft iron core inside it**. It has two big advantages over a permanent magnet: you can **switch it on and off**, and you can **change its strength**.",
+              "## How strength depends on current",
+              "Here are the results from a class experiment. They used the same coil and core every time, and changed only the current.",
+              {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Straight-line graph: paperclips lifted against current\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"106.8\" y1=\"165\" x2=\"106.8\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"106.8\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0.5</text><line x1=\"165.5\" y1=\"165\" x2=\"165.5\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"165.5\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">1</text><line x1=\"224.2\" y1=\"165\" x2=\"224.2\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"224.2\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">1.5</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">12</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">16</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,165.0 283.0,20.0\" stroke=\"var(--accent)\"/><path d=\"M44.0 161.0 l8 8 m0 -8 l-8 8\"/><path d=\"M102.8 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M161.5 88.5 l8 8 m0 -8 l-8 8\"/><path d=\"M220.2 52.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 16.0 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Current (amps)</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>",
+                "caption": "Number of paperclips lifted at different currents"
+              },
+              "The points make a **straight line through zero**. That's a special pattern. It means that if you **double** the current, you **double** the number of paperclips. 0.5 amps lifts 4, and 1 amp lifts 8. Scientists say the two things are **directly proportional**. (In real life the line bends and levels off at high currents, once all the domains in the iron core are lined up. The core is **saturated**.)",
+              "## Job 1: the circuit breaker",
+              "Somewhere in your home is a box of switches called **circuit breakers**. They stop wires overheating and starting a fire. Each one contains an electromagnet, and it works as a chain:",
+              "**1.** A fault makes the **current** much too big. **2.** The bigger current makes the **electromagnet stronger**. **3.** It's now strong enough to **pull an iron catch** out of the way. **4.** A spring **opens the switch**. **5.** The circuit is broken, **so the current stops**, in a tiny fraction of a second.",
+              "With a normal current, the electromagnet is too weak to move the catch, so nothing happens. That's the clever part: the danger itself triggers the switch. Older homes used **fuses**, thin wires that melt and have to be replaced. A circuit breaker can simply be switched back on once the fault is fixed.",
+              "## Job 2: the MRI scanner",
+              "An **MRI scanner** makes detailed pictures of soft parts of the body such as the brain, muscles and knee joints. The patient lies inside a tunnel surrounded by an enormous coil. A typical scanner's field is about **30,000 times stronger than the Earth's**.",
+              "To carry such a huge current without melting, the coil is cooled to about **−269 °C** using liquid helium. At that temperature the wire becomes a **superconductor**: it has no resistance at all, so it doesn't heat up. Nobody may take iron or steel into the room. The magnet could snatch a pair of scissors out of somebody's hand from across the room.",
+              "## Job 3: the maglev train",
+              "**Maglev** is short for **magnetic levitation**. Magnets in the train and the track lift the train until it floats, and more electromagnets pull it forwards. The ones just ahead **attract** the train, and the ones just behind **repel** it. As it passes, the current in each coil is **reversed**, which **swaps its poles**, so that the pull becomes a push at exactly the right moment.",
+              "Because nothing touches, there's no friction between wheels and rails. What's left is **air resistance**, which is why these trains have such long, pointed noses.",
+              "## Job 4: sorting your recycling",
+              "At a recycling centre, cans, bottles and paper all travel along together on a conveyor belt. An electromagnet hanging above lifts out the **steel** cans and carries them to one side. Then the current is switched off and they drop into a skip. **Aluminium** cans aren't magnetic, so they stay on the belt and are sorted another way.",
+              "## Which feature matters?",
+              "When a question asks why an electromagnet is used, don't just write 'because it's magnetic'. So is a fridge magnet. Say which **feature** the job needs. The recycling magnet must **switch off** to drop the cans. The circuit breaker needs its **strength to change with the current**. The maglev train needs its **poles to swap**. The MRI scanner needs a field far **stronger** than any permanent magnet of that size. Feature, then reason: that's the full-mark answer."
+            ],
+            "keywords": [
+              {
+                "term": "Directly proportional",
+                "def": "When one doubles, so does the other. The graph is a straight line through zero."
+              },
+              {
+                "term": "Circuit breaker",
+                "def": "A safety switch opened by an electromagnet when the current is too big."
+              },
+              {
+                "term": "MRI scanner",
+                "def": "Uses a very strong electromagnet to picture the inside of the body."
+              },
+              {
+                "term": "Superconductor",
+                "def": "A material with no electrical resistance when it is extremely cold."
+              },
+              {
+                "term": "Maglev",
+                "def": "Magnetic levitation: a train lifted and moved by magnets."
+              },
+              {
+                "term": "Soft iron core",
+                "def": "Makes an electromagnet stronger and loses its magnetism when switched off."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Which change would make an electromagnet stronger?",
+              "options": [
+                "Adding more turns to the coil",
+                "Reversing the current",
+                "Swapping the iron core for a copper one",
+                "Reducing the current"
+              ],
+              "answer": 0,
+              "tag": "Electromagnets",
+              "explain": "More turns, more current or an iron core all make it stronger. Reversing the current only swaps the poles, and copper isn't magnetic."
+            },
+            {
+              "q": "Use the graph. How many paperclips would you expect at 1.25 amps?",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Straight-line graph: paperclips lifted against current\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"106.8\" y1=\"165\" x2=\"106.8\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"106.8\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0.5</text><line x1=\"165.5\" y1=\"165\" x2=\"165.5\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"165.5\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">1</text><line x1=\"224.2\" y1=\"165\" x2=\"224.2\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"224.2\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">1.5</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">12</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">16</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,165.0 283.0,20.0\" stroke=\"var(--accent)\"/><path d=\"M44.0 161.0 l8 8 m0 -8 l-8 8\"/><path d=\"M102.8 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M161.5 88.5 l8 8 m0 -8 l-8 8\"/><path d=\"M220.2 52.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 16.0 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Current (amps)</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>"
+              },
+              "options": [
+                "8",
+                "12",
+                "10",
+                "5"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "1.25 is halfway between 1 (8 clips) and 1.5 (12 clips), so read off halfway between them: 10."
+            },
+            {
+              "q": "The graph is a straight line through zero. What does that mean?",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Straight-line graph: paperclips lifted against current\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"106.8\" y1=\"165\" x2=\"106.8\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"106.8\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0.5</text><line x1=\"165.5\" y1=\"165\" x2=\"165.5\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"165.5\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">1</text><line x1=\"224.2\" y1=\"165\" x2=\"224.2\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"224.2\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">1.5</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">12</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">16</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,165.0 283.0,20.0\" stroke=\"var(--accent)\"/><path d=\"M44.0 161.0 l8 8 m0 -8 l-8 8\"/><path d=\"M102.8 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M161.5 88.5 l8 8 m0 -8 l-8 8\"/><path d=\"M220.2 52.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 16.0 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Current (amps)</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>"
+              },
+              "options": [
+                "The current has no effect",
+                "Doubling the current doubles the paperclips",
+                "More current means fewer paperclips",
+                "Every extra amp lifts one more paperclip"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "A straight line through zero shows direct proportion. Each extra amp lifts 8 more clips, not 1."
+            },
+            {
+              "q": "What makes the electromagnet in a circuit breaker pull the catch?",
+              "options": [
+                "Someone presses a button",
+                "The wire melts",
+                "The electromagnet switches off",
+                "The current becomes too big, so the electromagnet gets stronger"
+              ],
+              "answer": 3,
+              "tag": "Electromagnets",
+              "explain": "The fault current itself makes the magnet strong enough. A melting wire describes a fuse, not a circuit breaker."
+            },
+            {
+              "q": "What is one advantage of a circuit breaker over a fuse?",
+              "options": [
+                "It lets a bigger current through",
+                "It works without electricity",
+                "It can be switched back on and used again",
+                "It melts more quickly"
+              ],
+              "answer": 2,
+              "tag": "Electromagnets",
+              "explain": "A fuse melts and has to be replaced. A circuit breaker resets once the fault has been fixed."
+            },
+            {
+              "q": "Why must nobody carry steel objects near an MRI scanner?",
+              "options": [
+                "Steel would switch the scanner off",
+                "The very strong magnet could pull them through the air",
+                "Steel makes the room too cold",
+                "Steel would become radioactive"
+              ],
+              "answer": 1,
+              "tag": "Electromagnets",
+              "explain": "Steel is a magnetic material and the field is enormous, so objects can fly towards the scanner. MRI doesn't use radioactivity."
+            },
+            {
+              "q": "In a maglev train, why is the current in the track coils reversed as the train passes?",
+              "options": [
+                "To switch the magnets off",
+                "To make the coils colder",
+                "To make the track heavier",
+                "To swap the poles, so a pull becomes a push"
+              ],
+              "answer": 3,
+              "tag": "Electromagnets",
+              "explain": "Reversing the current swaps north and south. A coil that was attracting the train from ahead then repels it from behind."
+            },
+            {
+              "q": "Why does an electromagnet pick up steel cans but leave aluminium ones?",
+              "options": [
+                "Steel is a magnetic material but aluminium isn't",
+                "Aluminium is heavier",
+                "Aluminium cans are the wrong shape",
+                "Steel conducts electricity but aluminium doesn't"
+              ],
+              "answer": 0,
+              "tag": "Magnetism",
+              "explain": "Steel is mostly iron. Aluminium does conduct electricity, very well in fact, but it isn't magnetic."
+            },
+            {
+              "q": "A train travels at 600 km/h. How far does it go in 10 minutes?",
+              "options": [
+                "60 km",
+                "6,000 km",
+                "100 km",
+                "10 km"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "10 minutes is one sixth of an hour, and 600 ÷ 6 = 100 km."
+            },
+            {
+              "q": "Recap: why are electromagnet cores made of soft iron, not steel?",
+              "options": [
+                "Soft iron is a better insulator",
+                "Soft iron loses its magnetism when the current stops",
+                "Steel is not a magnetic material",
+                "Steel would melt"
+              ],
+              "answer": 1,
+              "tag": "Iron and steel",
+              "explain": "Steel would stay magnetised, so the electromagnet couldn't be switched off properly."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Explain how a circuit breaker uses an electromagnet to stop a fire. Write it as a chain of steps.",
+              "marks": 5,
+              "tip": "5 marks = 5 linked steps. Start with 'A fault makes the current…' and join each step to the next with **'so'** or **'which means'**. Finish with why this prevents a fire.",
+              "points": [
+                "A fault makes the current too big",
+                "So the electromagnet becomes stronger",
+                "So it pulls / attracts the iron catch",
+                "Which opens the switch and breaks the circuit",
+                "So the current stops before the wires can overheat"
+              ],
+              "model": "A fault makes the **current too big**, **so** the **electromagnet gets stronger**. It is now strong enough to **pull the iron catch**, **which** releases a spring and **opens the switch**. The circuit is broken, **so the current stops** before the wires can overheat and start a fire."
+            },
+            {
+              "q": "A recycling centre could use a permanent magnet or an electromagnet to lift steel cans. Which should it choose, and why?",
+              "marks": 2,
+              "tip": "2 marks: **feature, then reason**. Name the feature it needs, then explain what would go wrong without it.",
+              "points": [
+                "Electromagnet, because it can be switched off",
+                "So the cans drop where they are wanted; they would stay stuck to a permanent magnet"
+              ],
+              "model": "It should use an **electromagnet**, because it can be **switched off**. **That means** the cans will drop into the skip. They would stay **stuck** to a permanent magnet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "week": "2027-01-04",
+      "sessions": [
+        {
+          "id": "2027-01-06-am",
+          "slot": "Morning",
+          "subject": "Maths",
+          "topic": "Angles in polygons",
+          "minutes": 20,
+          "read": {
+            "title": "Shapes with more sides: what bees worked out first",
+            "intro": "Triangles add up to 180°. Four-sided shapes add up to 360°. What about shapes with 5, 6 or 100 sides?",
+            "body": [
+              "Look at a honeycomb and you'll see row after row of perfect hexagons, with no gaps anywhere. Bees didn't choose them by accident. Hexagons fit together exactly, and they hold the most honey for the least wax. Pentagons wouldn't work at all. By the end of this session you'll be able to prove why.",
+              "## What is a polygon?",
+              "A **polygon** is any closed shape with straight sides. You should know these names: **pentagon** (5 sides), **hexagon** (6), **heptagon** (7), **octagon** (8), **nonagon** (9) and **decagon** (10). A polygon is **regular** if all its sides **and** all its angles are equal. A 50p coin is close to a regular heptagon, but its sides are slightly curved, so it isn't quite a true polygon.",
+              "## Interior angles: split it into triangles",
+              "**Interior** angles are the ones **inside** the shape. You don't need to remember a different total for every polygon, because there's a trick. Pick one corner and draw straight lines from it to all the corners you can reach.",
+              {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"A hexagon split into four triangles from one corner\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"96.0,188.2 184.0,188.2 228.0,112.0 184.0,35.8 96.0,35.8 52.0,112.0\"/><line x1=\"96.0\" y1=\"188.2\" x2=\"228.0\" y2=\"112.0\" stroke=\"var(--accent)\" stroke-dasharray=\"5 6\"/><line x1=\"96.0\" y1=\"188.2\" x2=\"184.0\" y2=\"35.8\" stroke=\"var(--accent)\" stroke-dasharray=\"5 6\"/><line x1=\"96.0\" y1=\"188.2\" x2=\"96.0\" y2=\"35.8\" stroke=\"var(--accent)\" stroke-dasharray=\"5 6\"/></svg>",
+                "caption": "A hexagon splits into 4 triangles."
+              },
+              "The hexagon has **6 sides** and splits into **4 triangles**. Each triangle's angles add up to 180°, so the hexagon's add up to 4 × 180 = **720°**.",
+              "Try it with a pentagon and you get 3 triangles: 3 × 180 = **540°**. An octagon gives 6 triangles: 6 × 180 = **1,080°**. See the pattern? The number of triangles is always **two fewer** than the number of sides. So:",
+              "**Sum of interior angles = (number of sides − 2) × 180°**",
+              "Check it with a shape you already know. A quadrilateral has 4 sides: (4 − 2) × 180 = 360 ✓.",
+              "## Finding a missing angle",
+              "Four angles of a pentagon are 100°, 110°, 95° and 120°. Find the fifth. **Step 1:** the total for a pentagon is 540°. **Step 2:** add what you've got: 100 + 110 + 95 + 120 = 425. **Step 3:** subtract: 540 − 425 = **115°**.",
+              "## Exterior angles: take a walk",
+              "If you extend one side of a polygon, the angle between the extended line and the next side is an **exterior** angle.",
+              {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"A regular pentagon with its base extended, showing an interior and an exterior angle\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"88.3,183.2 191.7,183.2 223.7,84.8 140.0,24.0 56.3,84.8\"/><path d=\"M197.3 166.1 A18 18 0 0 0 173.7 183.2\" stroke=\"var(--accent)\"/><text x=\"168.2\" y=\"156.8\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">in</text><line x1=\"191.7\" y1=\"183.2\" x2=\"266.7\" y2=\"183.2\"/><path d=\"M215.7 183.2 A24 24 0 0 0 199.1 160.4\" stroke=\"var(--accent)\"/><text x=\"228.9\" y=\"162.1\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">out</text></svg>",
+                "caption": "The interior and exterior angles sit on a straight line."
+              },
+              "Imagine walking all the way round the edge of the shape. At each corner you turn through the **exterior** angle. When you get back to where you started, facing the same way, you've made exactly **one full turn**. So:",
+              "**Exterior angles of any polygon add up to 360°**",
+              "It doesn't matter how many sides there are. And because the interior and exterior angles sit together on a straight line: **interior + exterior = 180°**.",
+              "## Regular polygons: the quick way",
+              "In a **regular** polygon, all the exterior angles are the same, so one of them is **360 ÷ number of sides**. Then subtract from 180 to get the interior angle.",
+              "Regular octagon: exterior = 360 ÷ 8 = **45°**. Interior = 180 − 45 = **135°**. Check using the other method: 1,080 ÷ 8 = 135 ✓.",
+              "You can go **backwards** too. If a regular polygon has an exterior angle of 20°, it has 360 ÷ 20 = **18 sides**. If you're told the **interior** angle, find the exterior one **first**. An interior angle of 150° means the exterior is 30°, and 360 ÷ 30 = **12 sides**. Dividing 360 by 150 is the classic mistake, and the answer, 2.4 sides, should set off alarm bells.",
+              "## Back to the bees",
+              "Shapes that fit together with no gaps are said to **tessellate**. Where the corners meet, the angles must add up to exactly **360°**. A regular hexagon's interior angle is 180 − 60 = **120°**, and three of them make 360° exactly. A regular pentagon's is **108°**. Three make 324°, which leaves a gap. Four make 432°, which overlaps. So pentagons can't do it. The bees were right."
+            ],
+            "keywords": [
+              {
+                "term": "Polygon",
+                "def": "A closed shape with straight sides."
+              },
+              {
+                "term": "Regular",
+                "def": "All sides equal and all angles equal."
+              },
+              {
+                "term": "Interior sum",
+                "def": "(number of sides − 2) × 180°"
+              },
+              {
+                "term": "Exterior sum",
+                "def": "Always 360°, for any polygon."
+              },
+              {
+                "term": "Interior + exterior",
+                "def": "180°, because they lie on a straight line."
+              },
+              {
+                "term": "Tessellate",
+                "def": "Fit together with no gaps or overlaps."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What do the interior angles of a pentagon add up to?",
+              "options": [
+                "360°",
+                "720°",
+                "900°",
+                "540°"
+              ],
+              "answer": 3,
+              "tag": "Polygons",
+              "explain": "(5 − 2) × 180 = 3 × 180 = 540°. If you got 900°, you forgot to subtract 2."
+            },
+            {
+              "q": "How many triangles can you split a hexagon into by drawing lines from one corner?",
+              "options": [
+                "4",
+                "6",
+                "3",
+                "5"
+              ],
+              "answer": 0,
+              "tag": "Polygons",
+              "explain": "Always two fewer than the number of sides: 6 − 2 = 4."
+            },
+            {
+              "q": "Four angles of a pentagon are 90°, 120°, 105° and 115°. What is the fifth?",
+              "options": [
+                "430°",
+                "70°",
+                "110°",
+                "120°"
+              ],
+              "answer": 2,
+              "tag": "Polygons",
+              "explain": "90 + 120 + 105 + 115 = 430, and 540 − 430 = 110°."
+            },
+            {
+              "q": "What do the exterior angles of a 20-sided polygon add up to?",
+              "options": [
+                "3,240°",
+                "360°",
+                "18°",
+                "3,600°"
+              ],
+              "answer": 1,
+              "tag": "Polygons",
+              "explain": "Exterior angles always add up to 360°, however many sides there are. 18° is the size of one of them, if the shape is regular."
+            },
+            {
+              "q": "This pentagon is regular. Find y. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Regular pentagon with its base extended and exterior angle y\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"88.3,183.2 191.7,183.2 223.7,84.8 140.0,24.0 56.3,84.8\"/><line x1=\"191.7\" y1=\"183.2\" x2=\"266.7\" y2=\"183.2\"/><path d=\"M215.7 183.2 A24 24 0 0 0 199.1 160.4\" stroke=\"var(--accent)\"/><text x=\"228.9\" y=\"162.1\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">y</text></svg>"
+              },
+              "options": [
+                "108°",
+                "36°",
+                "72°",
+                "60°"
+              ],
+              "answer": 2,
+              "tag": "Polygons",
+              "explain": "y is an exterior angle: 360 ÷ 5 = 72°. The interior angle is 180 − 72 = 108°."
+            },
+            {
+              "q": "What is the interior angle of a regular hexagon?",
+              "options": [
+                "120°",
+                "60°",
+                "720°",
+                "108°"
+              ],
+              "answer": 0,
+              "tag": "Polygons",
+              "explain": "Exterior = 360 ÷ 6 = 60°, so interior = 180 − 60 = 120°. 720° is the total of all six."
+            },
+            {
+              "q": "A regular polygon has an exterior angle of 30°. How many sides does it have?",
+              "options": [
+                "30",
+                "6",
+                "11",
+                "12"
+              ],
+              "answer": 3,
+              "tag": "Polygons",
+              "explain": "360 ÷ 30 = 12 sides."
+            },
+            {
+              "q": "A regular polygon has an interior angle of 144°. How many sides does it have?",
+              "options": [
+                "2.5",
+                "10",
+                "36",
+                "8"
+              ],
+              "answer": 1,
+              "tag": "Multi-step angles",
+              "explain": "Find the exterior angle first: 180 − 144 = 36°. Then 360 ÷ 36 = 10 sides. 2.5 comes from dividing 360 by 144."
+            },
+            {
+              "q": "Which regular shape tessellates on its own?",
+              "options": [
+                "Hexagon",
+                "Pentagon",
+                "Octagon",
+                "Decagon"
+              ],
+              "answer": 0,
+              "tag": "Polygons",
+              "explain": "Its interior angle must divide exactly into 360. Hexagon: 360 ÷ 120 = 3. The others are 108°, 135° and 144°, and none of them divides exactly."
+            },
+            {
+              "q": "Recap: two alternate angles between parallel lines are 2x and 80°. What is x?",
+              "options": [
+                "50",
+                "80",
+                "100",
+                "40"
+              ],
+              "answer": 3,
+              "tag": "Parallel lines",
+              "explain": "Alternate angles are equal, so 2x = 80 and x = 40. 50 comes from treating them as co-interior."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "A regular polygon has an interior angle of 156°. How many sides does it have? Show your working.",
+              "marks": 4,
+              "tip": "4 marks: you've been given the **interior** angle, so what do you need to find first? Show each calculation and say **which rule** you're using.",
+              "points": [
+                "Interior + exterior = 180° (straight line)",
+                "Exterior = 180 − 156 = 24°",
+                "Exterior angles add up to 360°, so 360 ÷ 24",
+                "15 sides"
+              ],
+              "model": "Interior and exterior angles add up to 180°, so the exterior angle is 180 − 156 = **24°**. Exterior angles add up to 360°, so the number of sides is 360 ÷ 24 = **15**."
+            },
+            {
+              "q": "Explain why regular hexagons fit together with no gaps, but regular pentagons don't.",
+              "marks": 4,
+              "tip": "4 marks: you need the **interior angle of each shape**, what the angles must **add up to where the corners meet**, and a conclusion about each one.",
+              "points": [
+                "Angles where the corners meet must add up to 360°",
+                "Hexagon interior angle is 120°",
+                "3 × 120 = 360, so they fit exactly",
+                "Pentagon interior angle is 108°, which doesn't divide into 360 (3 × 108 = 324), so there is a gap"
+              ],
+              "model": "Where the corners meet, the angles must add up to **360°**. A regular hexagon's interior angle is **120°**, and **3 × 120 = 360**, so they fit exactly. A regular pentagon's is **108°**. Three of them make only **324°**, which leaves a **gap**, and four would overlap."
+            }
+          ]
+        },
+        {
+          "id": "2027-01-06-pm",
+          "slot": "Afternoon",
+          "subject": "English",
+          "topic": "Poetry: 'Ozymandias' by Percy Bysshe Shelley",
+          "minutes": 20,
+          "read": {
+            "title": "The king nobody remembers",
+            "intro": "Fourteen lines, two hundred years old, and still one of the best put-downs ever written. You can reopen the poem while you answer.",
+            "body": [
+              "In 1817, two friends set each other a challenge: write a poem on the same subject and see whose was better. The subject was **Ozymandias**, a Greek name for the Egyptian pharaoh **Ramesses II**, one of the most powerful rulers in history. One friend was called Horace Smith. Hardly anybody reads his version now. The other was **Percy Bysshe Shelley**, and this is his.",
+              "## The poem",
+              "Read it twice. The first time, just get the story. The second time, listen to it in your head.",
+              {
+                "verse": [
+                  "I met a traveller from an antique land,",
+                  "Who said — 'Two vast and trunkless legs of stone",
+                  "Stand in the desert. . . . Near them, on the sand,",
+                  "Half sunk a shattered visage lies, whose frown,",
+                  "And wrinkled lip, and sneer of cold command,",
+                  "Tell that its sculptor well those passions read",
+                  "Which yet survive, stamped on these lifeless things,",
+                  "The hand that mocked them, and the heart that fed;",
+                  "And on the pedestal, these words appear:",
+                  "My name is Ozymandias, King of Kings;",
+                  "Look on my Works, ye Mighty, and despair!",
+                  "Nothing beside remains. Round the decay",
+                  "Of that colossal Wreck, boundless and bare",
+                  "The lone and level sands stretch far away.'"
+                ]
+              },
+              "## What's going on?",
+              "The speaker meets a traveller, who describes a broken statue in the desert. Only the **legs** are standing. The face (*visage*) lies half buried in the sand. You can still see its expression: a **frown** and a **sneer**. The sculptor understood this king's personality very well and carved it into the stone.",
+              "On the base is an inscription. The king is boasting. He tells other rulers to look at everything he has built and *despair*, because they'll never match him. Then comes the punchline: **nothing beside remains**. The city, the palaces, the empire have all gone. There is only sand.",
+              "Two tricky words. *Trunkless* means without a body, because a trunk is the main part of a body. *Mocked* has a double meaning: the sculptor's hand both **copied** the king's face and **made fun** of it.",
+              "## The big idea: irony",
+              "**Irony** is when the real meaning is the opposite of what was intended. Ozymandias meant: 'Despair, because you can never be as great as me!' Now the same words mean something quite different: 'Despair, because even the greatest power ends up like this.' He hasn't changed a word. Time has changed the meaning for him.",
+              "## Zoom in on the words",
+              "You practised zooming in on Owen's poem last term. Do the same here.",
+              "**'sneer of cold command'**: a *sneer* is a look of disrespect, as if everyone else is worthless. *Cold* suggests he had no feelings for his people. The hard **c** sounds in *cold command* are **alliteration**, and they sound harsh, like an order being barked.",
+              "**'King of Kings'**: he doesn't say he's *a* king. He puts himself above every other king. The capital letters and the repetition make him sound arrogant.",
+              "**'boundless and bare'**, **'lone and level'**: two pairs of alliteration, but this time the sounds are soft and slow. The desert seems to go on for ever. The king shouts, and the sand just sits there.",
+              "## Zoom out to the structure",
+              "The poem is a **sonnet**: fourteen lines, with a regular rhythm. Sonnets were traditionally written about love, so it's a clever choice for a man who was mostly in love with himself.",
+              "Look at where the full stops fall. After the king's loud, proud speech comes a very short sentence: *'Nothing beside remains.'* Three words. The shortness is brutal. It's as if Shelley lets him finish boasting and then switches off the microphone. That sudden change of direction is called a **volta**, or turn.",
+              "There's also a story inside a story inside a story. The poet tells us what the traveller said about what the statue says. The great king is so far away now that we only hear of him third-hand.",
+              "## Why did Shelley write it?",
+              "Shelley distrusted kings and powerful governments. When he wrote this, Britain's empire was growing and the French emperor **Napoleon** had only recently been defeated. His message is a warning to anyone with power: it won't last. You studied the end of the British Empire last term. Would Shelley have been surprised by it?",
+              "And one final twist. What **did** survive? Not the king's works, but the sculptor's art, and now this poem. Perhaps Shelley is quietly suggesting that artists last longer than emperors."
+            ],
+            "keywords": [
+              {
+                "term": "Irony",
+                "def": "When the real meaning is the opposite of what was intended."
+              },
+              {
+                "term": "Visage",
+                "def": "Face."
+              },
+              {
+                "term": "Sonnet",
+                "def": "A fourteen-line poem, traditionally about love."
+              },
+              {
+                "term": "Volta",
+                "def": "A turning point in a poem."
+              },
+              {
+                "term": "Alliteration",
+                "def": "Repeated sounds at the start of nearby words."
+              },
+              {
+                "term": "Arrogant",
+                "def": "Believing you are better than everyone else."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "What is left of the statue?",
+              "options": [
+                "Only the head",
+                "Two legs, a broken face and the base",
+                "The whole statue, half buried",
+                "Nothing at all"
+              ],
+              "answer": 1,
+              "tag": "Poetry: understanding",
+              "explain": "'Two vast and trunkless legs', 'a shattered visage' and 'the pedestal'. It's the works around it that have vanished."
+            },
+            {
+              "q": "Who describes the statue to the speaker?",
+              "options": [
+                "The king",
+                "The sculptor",
+                "A traveller",
+                "Shelley's friend"
+              ],
+              "answer": 2,
+              "tag": "Poetry: understanding",
+              "explain": "'I met a traveller from an antique land'. We hear the story second-hand, which makes the king seem even more distant."
+            },
+            {
+              "q": "What does 'shattered visage' mean?",
+              "options": [
+                "A broken face",
+                "A ruined city",
+                "A cracked mirror",
+                "A lost message"
+              ],
+              "answer": 0,
+              "tag": "Poetry: vocabulary",
+              "explain": "Visage means face. The next lines describe its frown, lip and sneer."
+            },
+            {
+              "q": "What does the word 'sneer' suggest about Ozymandias?",
+              "options": [
+                "He was frightened",
+                "He was kind but strict",
+                "He was in pain",
+                "He looked down on other people"
+              ],
+              "answer": 3,
+              "tag": "Poetry: language",
+              "explain": "A sneer shows contempt, as if everyone else is worthless."
+            },
+            {
+              "q": "What did Ozymandias want 'Look on my Works, ye Mighty, and despair!' to mean?",
+              "options": [
+                "Other rulers should give up, because they'd never match him",
+                "Everyone should feel sorry for him",
+                "Visitors should look after his city",
+                "His enemies had destroyed his work"
+              ],
+              "answer": 0,
+              "tag": "Poetry: understanding",
+              "explain": "He was boasting to other powerful rulers ('ye Mighty')."
+            },
+            {
+              "q": "Why are those words ironic now?",
+              "options": [
+                "He was never really a king",
+                "They are written in Greek",
+                "Everything he boasted about has disappeared",
+                "Nobody has ever read them"
+              ],
+              "answer": 2,
+              "tag": "Poetry: irony",
+              "explain": "He's still telling us to look at his works, but there's nothing to see except sand."
+            },
+            {
+              "q": "What technique is used in 'boundless and bare' and 'lone and level'?",
+              "options": [
+                "Simile",
+                "Alliteration",
+                "Personification",
+                "Onomatopoeia"
+              ],
+              "answer": 1,
+              "tag": "Poetry: techniques",
+              "explain": "The first sounds are repeated: b… b… and l… l…. It slows the lines down, like an endless, empty desert."
+            },
+            {
+              "q": "What is the effect of the short sentence 'Nothing beside remains'?",
+              "options": [
+                "It shows the poet had run out of ideas",
+                "It makes the king sound powerful",
+                "It adds a joke about the desert",
+                "It cuts off the king's boasting and shocks the reader"
+              ],
+              "answer": 3,
+              "tag": "Poetry: structure",
+              "explain": "Straight after his loud boast, three plain words show that it was all for nothing. This is the poem's turning point."
+            },
+            {
+              "q": "Which sentence would earn the most marks?",
+              "options": [
+                "Shelley uses alliteration in this line",
+                "The king was not a nice person",
+                "'Cold' suggests the king had no feelings for his people, which makes him seem cruel",
+                "The poem is a sonnet and has fourteen lines"
+              ],
+              "answer": 2,
+              "tag": "Poetry: writing about",
+              "explain": "It zooms in on one word, says what it suggests, and explains the effect. The others only name a feature or make a general comment."
+            },
+            {
+              "q": "What is Shelley's main message?",
+              "options": [
+                "Travelling is dangerous",
+                "Power does not last",
+                "Statues should be repaired",
+                "Kings make good leaders"
+              ],
+              "answer": 1,
+              "tag": "Poetry: understanding",
+              "explain": "However powerful a ruler is, time wins in the end."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "How does Shelley show that Ozymandias was an arrogant ruler? Use **two short quotations**.",
+              "marks": 6,
+              "tip": "6 marks = 2 × (**quotation + zoom in on one word + what it suggests**). Don't stop at naming the technique. After each quotation, write 'The word… suggests…'.",
+              "points": [
+                "First relevant quotation",
+                "Zooms in on a word or technique in it",
+                "Explains what it suggests about him",
+                "Second relevant quotation",
+                "Zooms in on a word or technique in it",
+                "Explains what it suggests or its effect on the reader"
+              ],
+              "model": "Shelley describes the statue's **'sneer of cold command'**. The word **'sneer'** suggests he **looked down on everyone**, and **'cold'** implies that he had no feelings for his people. On the pedestal he calls himself **'King of Kings'**. The **repetition** shows that he believed he was better than **every other ruler**, which makes the reader dislike him and enjoy his downfall."
+            },
+            {
+              "q": "Explain why the words on the pedestal are ironic.",
+              "marks": 3,
+              "tip": "3 marks: what the king **meant**, what the traveller can **actually see**, and how that **changes the meaning**. Use the words 'meant' and 'but now'.",
+              "points": [
+                "He meant other rulers should despair because they could never equal him",
+                "But now everything has gone; only a broken statue and sand are left",
+                "So the words now show that power doesn't last / the powerful should despair because this will happen to them too"
+              ],
+              "model": "Ozymandias **meant** that other rulers should despair because they could **never match him**. **But now** all his works have **disappeared** and there is only sand. **So** the words now mean the opposite: the powerful should despair because **their power will vanish too**."
+            }
+          ],
+          "lookback": [
+            {
+              "verse": [
+                "I met a traveller from an antique land,",
+                "Who said — 'Two vast and trunkless legs of stone",
+                "Stand in the desert. . . . Near them, on the sand,",
+                "Half sunk a shattered visage lies, whose frown,",
+                "And wrinkled lip, and sneer of cold command,",
+                "Tell that its sculptor well those passions read",
+                "Which yet survive, stamped on these lifeless things,",
+                "The hand that mocked them, and the heart that fed;",
+                "And on the pedestal, these words appear:",
+                "My name is Ozymandias, King of Kings;",
+                "Look on my Works, ye Mighty, and despair!",
+                "Nothing beside remains. Round the decay",
+                "Of that colossal Wreck, boundless and bare",
+                "The lone and level sands stretch far away.'"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "week": "2027-01-04",
+      "sessions": [
+        {
+          "id": "2027-01-07-am",
+          "slot": "Morning",
+          "subject": "Science",
+          "topic": "Thinking like a scientist: from results to reasons",
+          "minutes": 20,
+          "read": {
+            "title": "What do your results actually say?",
+            "intro": "You're already good at naming variables. Now for the harder marks: reading curves, judging data, and explaining rather than describing.",
+            "body": [
+              "Two students do the same experiment and get the same results. One gets full marks and the other gets half. How? The first one **explains** what the results mean. The second only says what happened. Today is about closing that gap, using an investigation into how far a magnet's force can reach.",
+              "## The question",
+              "Priya wants to know: **how does distance affect the pull of a magnet?** She tapes a magnet above her desk and holds paperclips up to it. To increase the distance, she adds sheets of card underneath the magnet. More sheets means a bigger gap.",
+              "Quick check on the variables. She **changes** the number of sheets (the **independent variable**). She **measures** the number of paperclips it holds (the **dependent variable**). She **keeps the same** the magnet, the type of card and the size of the paperclips (the **control variables**).",
+              "## Start with a hypothesis",
+              "A **hypothesis** is a prediction **with a scientific reason**. 'I think it will hold fewer clips' is only a guess. 'I think it will hold fewer clips as the distance increases, **because** the magnetic field gets weaker further from the magnet' is a hypothesis. The word *because* does the work.",
+              "## Range and interval",
+              "Before starting, she has to choose her measurements. The **range** is from the smallest value to the largest: she'll go from 0 to 10 sheets. The **interval** is the gap between them: she'll go up in 2s. A good range is wide enough to show the whole pattern. If she had only tested 0, 1 and 2 sheets, she would have missed most of the story.",
+              "## Are the results any good?",
+              "She repeats each test three times. For 4 sheets she gets **8, 8 and 8**. For 2 sheets she gets **13, 5 and 13**. The first set is **repeatable**, because the readings are close together. In the second set, the 5 looks wrong. It's an **anomaly**.",
+              "What should she do with it? Not ignore it, and not quietly delete it. She should try to work out what went wrong (perhaps the card slipped), and **test it again**. If she can't, she leaves it out of the mean and says so. The mean of 13 and 13 is **13**. If she had left the 5 in, the mean would have been about 10.3, and every conclusion she drew from it would have been a bit wrong.",
+              "## Reading the graph",
+              {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Curve falling from 20 paperclips at 0 sheets to 2 at 10 sheets\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"95.0\" y1=\"165\" x2=\"95.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"95.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"142.0\" y1=\"165\" x2=\"142.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"142.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"189.0\" y1=\"165\" x2=\"189.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"189.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">6</text><line x1=\"236.0\" y1=\"165\" x2=\"236.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"236.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">5</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">15</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">20</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,20.0 59.8,35.2 71.5,48.3 83.2,59.9 95.0,70.8 106.8,80.9 118.5,90.3 130.2,99.0 142.0,107.0 165.5,118.6 189.0,128.8 212.5,136.7 236.0,143.2 259.5,147.6 283.0,150.5\" stroke=\"var(--accent)\"/><path d=\"M44.0 16.0 l8 8 m0 -8 l-8 8\"/><path d=\"M91.0 66.8 l8 8 m0 -8 l-8 8\"/><path d=\"M138.0 103.0 l8 8 m0 -8 l-8 8\"/><path d=\"M185.0 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M232.0 139.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 146.5 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Sheets of card</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>",
+                "caption": "How many paperclips the magnet holds through different thicknesses of card"
+              },
+              "This isn't a straight line. It's a **curve** that falls steeply at first and then flattens out. That shape is telling you something important, so look at the numbers.",
+              "From 0 to 2 sheets, it drops by **7** clips (20 to 13). From 8 to 10 sheets, it drops by only **1** (3 to 2). The same change in distance has a much bigger effect **close to the magnet** than further away.",
+              "## Describe, then explain",
+              "Now for the marks. These two command words want completely different things.",
+              "**Describe** means say **what** happens, with numbers. *'As the number of sheets increases, the number of paperclips decreases. It falls quickly at first, from 20 to 13 between 0 and 2 sheets, and then more slowly, from 3 to 2 between 8 and 10 sheets.'*",
+              "**Explain** means say **why**, using science. *'This is because the magnetic field is strongest close to the magnet, where the field lines are closest together. Further away the lines spread out, so the field is weaker and holds fewer clips.'*",
+              "The first answer never says *because*. The second never needs a number. If a question says **'describe and explain'**, you need both.",
+              "## How could it be better?",
+              "'Be more careful' and 'do it again' earn nothing. A good **improvement** names a problem and fixes it. *'Paperclips can only be counted in whole numbers, so small changes don't show up. Using a **force meter** would give a more precise measurement.'* Problem, fix, reason.",
+              "And finally, stay honest about your evidence. Priya's results show what happens from **0 to 10 sheets**. They can't tell her for certain what happens at 50. A sensible scientist says what the evidence shows, and no more."
+            ],
+            "keywords": [
+              {
+                "term": "Hypothesis",
+                "def": "A prediction with a scientific reason."
+              },
+              {
+                "term": "Range",
+                "def": "From the smallest value to the largest."
+              },
+              {
+                "term": "Interval",
+                "def": "The gap between the values you test."
+              },
+              {
+                "term": "Repeatable",
+                "def": "You get similar results when you do the same test again."
+              },
+              {
+                "term": "Anomaly",
+                "def": "A result that doesn't fit the pattern."
+              },
+              {
+                "term": "Describe / explain",
+                "def": "Say what happens, with numbers / say why, using science."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "Which of these is a proper hypothesis?",
+              "options": [
+                "It will hold fewer clips further away, because the field is weaker there",
+                "It will hold fewer clips",
+                "I wonder what will happen",
+                "The magnet held 13 clips"
+              ],
+              "answer": 0,
+              "tag": "Working scientifically",
+              "explain": "A hypothesis needs a prediction and a scientific reason. The last option is a result."
+            },
+            {
+              "q": "Priya tests 0, 2, 4, 6, 8 and 10 sheets. What is the interval?",
+              "options": [
+                "0 to 10 sheets",
+                "10 sheets",
+                "6 sheets",
+                "2 sheets"
+              ],
+              "answer": 3,
+              "tag": "Working scientifically",
+              "explain": "The interval is the gap between values. 0 to 10 is the range, and 6 is how many values she tested."
+            },
+            {
+              "q": "Three readings are 13, 5 and 13. What is the best thing to do?",
+              "options": [
+                "Use the 5, because it is the lowest",
+                "Repeat the test to check the 5",
+                "Change the 5 to a 13",
+                "Add them up without dividing"
+              ],
+              "answer": 1,
+              "tag": "Working scientifically",
+              "explain": "The 5 is an anomaly, so check it by testing again. Never change a result to what you think it should be."
+            },
+            {
+              "q": "What is the mean of 13 and 13, leaving out the anomaly of 5?",
+              "options": [
+                "10.3",
+                "31",
+                "13",
+                "26"
+              ],
+              "answer": 2,
+              "tag": "Data skills",
+              "explain": "(13 + 13) ÷ 2 = 13. If you got 10.3, you included the anomaly: 31 ÷ 3."
+            },
+            {
+              "q": "Use the graph. How many paperclips are held through 6 sheets?",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Curve falling from 20 paperclips at 0 sheets to 2 at 10 sheets\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"95.0\" y1=\"165\" x2=\"95.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"95.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"142.0\" y1=\"165\" x2=\"142.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"142.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"189.0\" y1=\"165\" x2=\"189.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"189.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">6</text><line x1=\"236.0\" y1=\"165\" x2=\"236.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"236.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">5</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">15</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">20</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,20.0 59.8,35.2 71.5,48.3 83.2,59.9 95.0,70.8 106.8,80.9 118.5,90.3 130.2,99.0 142.0,107.0 165.5,118.6 189.0,128.8 212.5,136.7 236.0,143.2 259.5,147.6 283.0,150.5\" stroke=\"var(--accent)\"/><path d=\"M44.0 16.0 l8 8 m0 -8 l-8 8\"/><path d=\"M91.0 66.8 l8 8 m0 -8 l-8 8\"/><path d=\"M138.0 103.0 l8 8 m0 -8 l-8 8\"/><path d=\"M185.0 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M232.0 139.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 146.5 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Sheets of card</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>"
+              },
+              "options": [
+                "8",
+                "3",
+                "6",
+                "5"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "Go up from 6 on the bottom axis to the curve, then across to the side: 5 clips."
+            },
+            {
+              "q": "Between which two points does the number of paperclips fall fastest?",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Curve falling from 20 paperclips at 0 sheets to 2 at 10 sheets\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"95.0\" y1=\"165\" x2=\"95.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"95.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"142.0\" y1=\"165\" x2=\"142.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"142.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"189.0\" y1=\"165\" x2=\"189.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"189.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">6</text><line x1=\"236.0\" y1=\"165\" x2=\"236.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"236.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">5</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">15</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">20</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,20.0 59.8,35.2 71.5,48.3 83.2,59.9 95.0,70.8 106.8,80.9 118.5,90.3 130.2,99.0 142.0,107.0 165.5,118.6 189.0,128.8 212.5,136.7 236.0,143.2 259.5,147.6 283.0,150.5\" stroke=\"var(--accent)\"/><path d=\"M44.0 16.0 l8 8 m0 -8 l-8 8\"/><path d=\"M91.0 66.8 l8 8 m0 -8 l-8 8\"/><path d=\"M138.0 103.0 l8 8 m0 -8 l-8 8\"/><path d=\"M185.0 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M232.0 139.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 146.5 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Sheets of card</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>"
+              },
+              "options": [
+                "4 and 6 sheets",
+                "0 and 2 sheets",
+                "8 and 10 sheets",
+                "It falls at the same rate all the way"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "It falls by 7 clips between 0 and 2, by 3 between 4 and 6, and by only 1 between 8 and 10. The curve is steepest at the start."
+            },
+            {
+              "q": "A question says 'Describe the pattern'. Which answer fits best?",
+              "options": [
+                "The number of clips falls from 20 to 2 as the sheets increase from 0 to 10",
+                "The field gets weaker because the lines spread out",
+                "Magnets are stronger close up",
+                "The experiment was a fair test"
+              ],
+              "answer": 0,
+              "tag": "Working scientifically",
+              "explain": "Describe means say what happens, using numbers. The second answer is a good one for an 'explain' question."
+            },
+            {
+              "q": "Which is the best improvement to this experiment?",
+              "options": [
+                "Be more careful",
+                "Use a different magnet for each test",
+                "Use a force meter, which gives a more precise measurement than counting clips",
+                "Do it more quickly"
+              ],
+              "answer": 2,
+              "tag": "Working scientifically",
+              "explain": "It names what to change and why it helps. Changing the magnet each time would make the test unfair."
+            },
+            {
+              "q": "Why does the magnet hold fewer clips through more card?",
+              "options": [
+                "Card is magnetic and blocks the field",
+                "The card makes the clips heavier",
+                "The magnet runs out of magnetism",
+                "The clips are further away, where the field is weaker"
+              ],
+              "answer": 3,
+              "tag": "Magnetic fields",
+              "explain": "Card isn't magnetic, so it doesn't block the field. It simply increases the distance."
+            },
+            {
+              "q": "Can Priya use these results to say exactly what happens with 50 sheets?",
+              "options": [
+                "Yes, because the pattern never changes",
+                "Yes, because she repeated her tests",
+                "No, because she only tested up to 10 sheets",
+                "No, because the magnet would break"
+              ],
+              "answer": 2,
+              "tag": "Working scientifically",
+              "explain": "50 is far outside her range. She could predict that it would hold very few or none, but she has no evidence for it."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "**Describe** the pattern shown by the graph. Use numbers from it.",
+              "marks": 3,
+              "tip": "DESCRIBE = **what** happens. 3 marks: the overall pattern, how its **steepness changes**, and at least **two numbers** from the graph. Don't say why yet!",
+              "points": [
+                "As the number of sheets/distance increases, the number of clips decreases",
+                "It falls quickly at first, then more slowly (a curve)",
+                "Quotes data, e.g. 20 to 13 between 0 and 2 sheets; 3 to 2 between 8 and 10"
+              ],
+              "model": "As the number of sheets increases, the number of paperclips **decreases**. It falls **quickly at first**, from **20 to 13** between 0 and 2 sheets, and then **more slowly**, from **3 to 2** between 8 and 10 sheets.",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Curve falling from 20 paperclips at 0 sheets to 2 at 10 sheets\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"48.0\" y1=\"165\" x2=\"48.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"48.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"95.0\" y1=\"165\" x2=\"95.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"95.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">2</text><line x1=\"142.0\" y1=\"165\" x2=\"142.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"142.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">4</text><line x1=\"189.0\" y1=\"165\" x2=\"189.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"189.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">6</text><line x1=\"236.0\" y1=\"165\" x2=\"236.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"236.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">8</text><line x1=\"283.0\" y1=\"165\" x2=\"283.0\" y2=\"20\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"283.0\" y=\"183.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"165.0\" x2=\"283\" y2=\"165.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"169.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">0</text><line x1=\"48\" y1=\"128.8\" x2=\"283\" y2=\"128.8\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"133.3\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">5</text><line x1=\"48\" y1=\"92.5\" x2=\"283\" y2=\"92.5\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"97.0\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">10</text><line x1=\"48\" y1=\"56.2\" x2=\"283\" y2=\"56.2\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"60.8\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">15</text><line x1=\"48\" y1=\"20.0\" x2=\"283\" y2=\"20.0\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"34.0\" y=\"24.6\" font-size=\"13\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">20</text><path d=\"M48 20 V165 H283\"/><polyline points=\"48.0,20.0 59.8,35.2 71.5,48.3 83.2,59.9 95.0,70.8 106.8,80.9 118.5,90.3 130.2,99.0 142.0,107.0 165.5,118.6 189.0,128.8 212.5,136.7 236.0,143.2 259.5,147.6 283.0,150.5\" stroke=\"var(--accent)\"/><path d=\"M44.0 16.0 l8 8 m0 -8 l-8 8\"/><path d=\"M91.0 66.8 l8 8 m0 -8 l-8 8\"/><path d=\"M138.0 103.0 l8 8 m0 -8 l-8 8\"/><path d=\"M185.0 124.8 l8 8 m0 -8 l-8 8\"/><path d=\"M232.0 139.2 l8 8 m0 -8 l-8 8\"/><path d=\"M279.0 146.5 l8 8 m0 -8 l-8 8\"/><text x=\"165.5\" y=\"202.9\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Sheets of card</text><g transform=\"rotate(-90 12 92.5)\"><text x=\"12.0\" y=\"97.4\" font-size=\"14\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">Paperclips</text></g></svg>"
+              }
+            },
+            {
+              "q": "Now **explain** why the pattern looks like this. Use the words 'field' and 'field lines'.",
+              "marks": 3,
+              "tip": "EXPLAIN = **why**. You'll need the word **'because'**. Compare the field close to the magnet with the field further away, then link it to the number of clips.",
+              "points": [
+                "The magnetic field is strongest close to the magnet",
+                "The field lines are closer together there and spread out further away",
+                "So the force is weaker further away and it can hold fewer clips"
+              ],
+              "model": "This is **because** the magnetic **field** is **strongest close to the magnet**, where the **field lines** are close together. Further away the lines **spread out**, **so** the force is weaker and the magnet holds fewer clips."
+            }
+          ]
+        },
+        {
+          "id": "2027-01-07-pm",
+          "slot": "Afternoon",
+          "subject": "English",
+          "topic": "Comprehension: 'The Clock Shop'",
+          "minutes": 20,
+          "read": {
+            "title": "The Clock Shop",
+            "intro": "A short mystery. The writer never tells you the most important thing, so you'll have to work it out. You can reopen the story while you answer.",
+            "body": [
+              "Good readers are a bit like detectives. Some answers are lying in plain sight, and others are hidden in tiny details that the writer has planted on purpose. Before you read the story, here's how to spot which is which.",
+              "## Three kinds of question",
+              "**Retrieval** questions ask you to **find** something that's written down. The answer is there in black and white, so go back and look. Don't trust your memory.",
+              "**Inference** questions ask you to **work something out** from clues. The writer doesn't say it directly. If a character slams a door, nobody has written 'she was angry', but you know. A good inference always has **evidence**: *I know this because it says…*",
+              "**Language** questions ask **how** the writer creates an effect. Why this word and not another? Why such a short sentence?",
+              "The paragraphs are numbered to help you find your way around. Read the whole story once, just to enjoy it. Then read it again and look for clues.",
+              "## The story",
+              "**1** The shop had been shut for eleven years, but the bell above the door still worked. It gave a single flat clank as Nell pushed her way in, like something that had forgotten how to be cheerful.",
+              "**2** 'Hello?' she said, and felt silly at once. Nobody had said hello in here since Grandad.",
+              "**3** Clocks covered every wall. Tall ones, squat ones, clocks with painted moons and clocks with missing hands. Every one of them had stopped, and no two agreed on when. It was ten past four, and half past nine, and noon, all at once. Dust lay over everything like a second, softer floor.",
+              "**4** Mum had given her an hour. 'Choose one thing to keep,' she'd said in the car, gripping the steering wheel although the engine was off. 'The van's coming at three.' She hadn't come in herself. She had phone calls to make, she said. But when Nell had looked back from the doorway, the phone was still lying on the dashboard.",
+              "**5** Nell picked her way between the tables. A carriage clock was too heavy. A cuckoo clock had jammed with its bird halfway out, as if it had changed its mind. She tried to remember Grandad's face and got his hands instead: brown and careful, smelling of oil, lifting a cog no bigger than a ladybird. *You don't fix a clock,* he used to say. *You listen to it until it tells you what's wrong.*",
+              "**6** She stood still and listened.",
+              "**7** Tick.",
+              "**8** Nell held her breath. Eleven years. Tick. Tick. It was coming from under the counter. She knelt in the dust and felt along the shelf until her fingers met cold metal, and she drew out a small brass travelling clock, polished so brightly that her own startled eye stared back at her. Its hands said five to three. She checked her phone. Five to three.",
+              "**9** There was no dust on it at all.",
+              "**10** A paper label was tied to the handle, and she knew the writing. It wasn't Grandad's, all sharp points and capitals. It was round and hurried, the same writing that appeared on shopping lists, and birthday cards, and notes in her lunch box. *Wound Sunday.*",
+              "**11** Behind it hung another label, and another, dozens of them, threaded on a string like keys. *Wound Sunday. Wound Sunday. Wound Sunday.*",
+              "**12** Outside, a van growled to a halt. Nell wrapped the clock in her scarf and went back to the car. Mum was staring straight ahead.",
+              "**13** 'Did you find something to keep?' Mum asked.",
+              "**14** 'No,' said Nell gently, and she put the clock in her mother's lap. 'I think you did.'",
+              "## Hints for your answers",
+              "When a question asks what a character **feels**, look at what they **do**. Writers often show feelings through hands, eyes and silences. That's called **show, don't tell**.",
+              "When you quote, keep it **short**. A few well-chosen words are better than three lines, because then you can zoom in on them.",
+              "And when something in a story seems odd, stop and ask why. Why is one clock clean when everything else is covered in dust? Writers rarely put in a strange detail by accident."
+            ],
+            "keywords": [
+              {
+                "term": "Retrieval",
+                "def": "Finding information that is stated in the text."
+              },
+              {
+                "term": "Inference",
+                "def": "Working something out from clues."
+              },
+              {
+                "term": "Evidence",
+                "def": "Words from the text that support your idea."
+              },
+              {
+                "term": "Simile",
+                "def": "A comparison using 'like' or 'as'."
+              },
+              {
+                "term": "Show, don't tell",
+                "def": "Revealing feelings through actions instead of stating them."
+              },
+              {
+                "term": "Wound",
+                "def": "The past tense of 'wind': turning a key to keep a clock going (it rhymes with 'sound')."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How long has the shop been shut?",
+              "options": [
+                "Eleven months",
+                "An hour",
+                "Eleven years",
+                "Since last Sunday"
+              ],
+              "answer": 2,
+              "tag": "Comprehension: retrieval",
+              "explain": "Paragraph 1: 'The shop had been shut for eleven years.'"
+            },
+            {
+              "q": "In paragraph 3, what does 'squat' mean?",
+              "options": [
+                "Tall and thin",
+                "Short and wide",
+                "Broken",
+                "Very old"
+              ],
+              "answer": 1,
+              "tag": "Comprehension: vocabulary",
+              "explain": "It's set against 'tall ones', so it must describe the opposite shape: short and wide."
+            },
+            {
+              "q": "How can we tell that Mum's reason for staying in the car isn't true?",
+              "options": [
+                "She drives away",
+                "She tells Nell she is lying",
+                "The engine is running",
+                "Her phone is still lying on the dashboard"
+              ],
+              "answer": 3,
+              "tag": "Comprehension: inference",
+              "explain": "She says she has phone calls to make, but she isn't holding her phone. The engine is off, too."
+            },
+            {
+              "q": "What does Mum 'gripping the steering wheel although the engine was off' suggest?",
+              "options": [
+                "She is tense and upset",
+                "She is in a hurry to drive off",
+                "She is a careful driver",
+                "She is cold"
+              ],
+              "answer": 0,
+              "tag": "Comprehension: inference",
+              "explain": "There's no reason to hold the wheel of a parked car. The writer shows her feelings through her hands."
+            },
+            {
+              "q": "The cuckoo had stopped 'halfway out, as if it had changed its mind'. Which technique is this?",
+              "options": [
+                "Alliteration",
+                "Personification",
+                "Onomatopoeia",
+                "Rhyme"
+              ],
+              "answer": 1,
+              "tag": "Comprehension: language",
+              "explain": "A wooden bird can't change its mind. Giving it a human thought is personification."
+            },
+            {
+              "q": "Why has the writer put 'Tick.' in a paragraph all by itself?",
+              "options": [
+                "To show the clock is broken",
+                "Because there was no room on the line above",
+                "To show that Nell is bored",
+                "To make the sound stand out in the silence and build suspense"
+              ],
+              "answer": 3,
+              "tag": "Comprehension: language",
+              "explain": "Every clock in the shop has stopped, so one tick is a shock. Setting it alone makes the reader stop and listen, just like Nell."
+            },
+            {
+              "q": "Why is it important that there was 'no dust on it at all'?",
+              "options": [
+                "The clock is brand new",
+                "Nell cleaned it herself",
+                "Someone has been looking after it recently",
+                "The shop is cleaned every week"
+              ],
+              "answer": 2,
+              "tag": "Comprehension: inference",
+              "explain": "Everything else is thick with dust, so somebody must have been handling this one clock."
+            },
+            {
+              "q": "Whose writing is on the labels?",
+              "options": [
+                "Mum's",
+                "Grandad's",
+                "Nell's",
+                "The van driver's"
+              ],
+              "answer": 0,
+              "tag": "Comprehension: inference",
+              "explain": "It's the writing on 'shopping lists, and birthday cards, and notes in her lunch box'. The text says it wasn't Grandad's."
+            },
+            {
+              "q": "What has Mum secretly been doing?",
+              "options": [
+                "Selling the clocks one by one",
+                "Coming to the shop every Sunday to wind the clock",
+                "Running the shop at weekends",
+                "Looking for a new home for the van"
+              ],
+              "answer": 1,
+              "tag": "Comprehension: inference",
+              "explain": "Dozens of labels all say 'Wound Sunday', in her writing. She has kept one of Grandad's clocks going all this time."
+            },
+            {
+              "q": "If Mum wound the clock every Sunday for eleven years, roughly how many times is that?",
+              "options": [
+                "About 570",
+                "About 130",
+                "About 77",
+                "About 4,000"
+              ],
+              "answer": 0,
+              "tag": "Data skills",
+              "explain": "There are 52 weeks in a year, and 52 × 11 = 572. 4,000 would be nearly every day."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "How does Mum feel about Grandad and the shop? Use **evidence** from the story.",
+              "marks": 6,
+              "tip": "6 marks = 2 ideas × (**feeling + short quotation + explain how it shows it**). Look at what she **does** in paragraph 4, and what the labels tell you in paragraphs 10 and 11.",
+              "points": [
+                "A feeling, e.g. sad / grieving / finds it painful to go in",
+                "Quotation, e.g. 'gripping the steering wheel' or the phone 'lying on the dashboard'",
+                "Explains how it shows the feeling",
+                "A second feeling, e.g. she still loves / misses him, or can't let go",
+                "Quotation, e.g. 'Wound Sunday' or 'dozens of them'",
+                "Explains how it shows the feeling (e.g. secretly keeping his clock going for years)"
+              ],
+              "model": "Mum finds the shop **painful**. She is **'gripping the steering wheel although the engine was off'**, which shows she is **tense and upset**, and she pretends to have phone calls to make so that she doesn't have to go in. She also still **loves and misses** Grandad. There are **'dozens'** of labels saying **'Wound Sunday'**, **which means** she has been coming back in secret to keep one of his clocks alive, as if she can't let him go."
+            },
+            {
+              "q": "How does the writer make the shop seem mysterious? Choose **one** short quotation and zoom in on it.",
+              "marks": 3,
+              "tip": "3 marks: a short quotation, the **word or technique** you're zooming in on, and its **effect on the reader**. Finish the sentence 'This makes the reader…'.",
+              "points": [
+                "Short, relevant quotation",
+                "Names a technique or zooms in on a word",
+                "Explains the effect: how it creates mystery or makes the reader want to know more"
+              ],
+              "model": "The writer says it was **'ten past four, and half past nine, and noon, all at once'**. The **list** of different times makes it seem as if **time has gone wrong** inside the shop. **This makes the reader** feel that something strange is happening, and want to know what."
+            }
+          ],
+          "lookback": [
+            "**1** The shop had been shut for eleven years, but the bell above the door still worked. It gave a single flat clank as Nell pushed her way in, like something that had forgotten how to be cheerful.",
+            "**2** 'Hello?' she said, and felt silly at once. Nobody had said hello in here since Grandad.",
+            "**3** Clocks covered every wall. Tall ones, squat ones, clocks with painted moons and clocks with missing hands. Every one of them had stopped, and no two agreed on when. It was ten past four, and half past nine, and noon, all at once. Dust lay over everything like a second, softer floor.",
+            "**4** Mum had given her an hour. 'Choose one thing to keep,' she'd said in the car, gripping the steering wheel although the engine was off. 'The van's coming at three.' She hadn't come in herself. She had phone calls to make, she said. But when Nell had looked back from the doorway, the phone was still lying on the dashboard.",
+            "**5** Nell picked her way between the tables. A carriage clock was too heavy. A cuckoo clock had jammed with its bird halfway out, as if it had changed its mind. She tried to remember Grandad's face and got his hands instead: brown and careful, smelling of oil, lifting a cog no bigger than a ladybird. *You don't fix a clock,* he used to say. *You listen to it until it tells you what's wrong.*",
+            "**6** She stood still and listened.",
+            "**7** Tick.",
+            "**8** Nell held her breath. Eleven years. Tick. Tick. It was coming from under the counter. She knelt in the dust and felt along the shelf until her fingers met cold metal, and she drew out a small brass travelling clock, polished so brightly that her own startled eye stared back at her. Its hands said five to three. She checked her phone. Five to three.",
+            "**9** There was no dust on it at all.",
+            "**10** A paper label was tied to the handle, and she knew the writing. It wasn't Grandad's, all sharp points and capitals. It was round and hurried, the same writing that appeared on shopping lists, and birthday cards, and notes in her lunch box. *Wound Sunday.*",
+            "**11** Behind it hung another label, and another, dozens of them, threaded on a string like keys. *Wound Sunday. Wound Sunday. Wound Sunday.*",
+            "**12** Outside, a van growled to a halt. Nell wrapped the clock in her scarf and went back to the car. Mum was staring straight ahead.",
+            "**13** 'Did you find something to keep?' Mum asked.",
+            "**14** 'No,' said Nell gently, and she put the clock in her mother's lap. 'I think you did.'"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-08",
+      "week": "2027-01-04",
+      "sessions": [
+        {
+          "id": "2027-01-08-am",
+          "slot": "Morning",
+          "subject": "French",
+          "topic": "What you do on holiday (and a first look at the past)",
+          "minutes": 20,
+          "read": {
+            "title": "Que fais-tu en vacances ?",
+            "intro": "Last time you booked the trip. Now fill it with things to do, and learn the trick for saying what you did.",
+            "body": [
+              "You've arrived. The sun's out, the suitcases are in the hotel, and somebody asks: *Que fais-tu en vacances ?* (What do you do on holiday?) 'I swim' is fine. 'I usually swim, but when it rains I play cards with my cousin' is a lot better, and it takes only a few more words. This session shows you which ones.",
+              "## The engine: -er verbs",
+              "Most French verbs end in **-er**, and they all follow the same pattern, so learn one and you've learned hundreds. Take off the *-er* and add: *je nag**e**, tu nag**es**, il/elle/on nag**e**, nous nag**eons**, vous nag**ez**, ils/elles nag**ent***. (*Nager* keeps an extra *e* in the *nous* form to keep the *g* soft. Most verbs just add *-ons*: *nous jouons*.)",
+              "Useful holiday ones: *nager* (to swim), *bronzer* (to sunbathe), *visiter* (to visit a place), *manger* (to eat), *acheter* (to buy), *danser*, *jouer* (to play), *rencontrer* (to meet).",
+              "## Faire: the verb that does everything",
+              "For lots of activities, French uses **faire** (to do), where English says 'go'. The parts are: *je fais, tu fais, il/elle/on fait, nous faisons, vous faites, ils/elles font*.",
+              "After *faire* you need **du, de la, de l'** or **des**, depending on the gender: *je fais **du** ski, **du** vélo, **du** shopping* (masculine); *je fais **de la** voile* (sailing), ***de la** natation* (swimming, feminine); *je fais **de l'**équitation* (horse riding, before a vowel); *je fais **des** promenades* (walks, plural).",
+              "This is the same *du / de la* pattern you met with *à côté **du** parc* last term. Master it once and it pays off everywhere. And after a negative it shrinks to **de**: *je **ne** fais **pas de** ski*. That's the same rule as *il n'y a pas **de** piscine*.",
+              "For sports and games you **play**, use *jouer **à***: *je joue **au** tennis, **au** foot, **aux** cartes*.",
+              "## How often?",
+              "*D'habitude* (usually), *toujours* (always), *souvent* (often), *parfois* (sometimes), *tous les jours* (every day). *D'habitude* and *parfois* are easy to put at the **start** of a sentence: ***D'habitude**, je bronze sur la plage.* *Souvent* and *toujours* go straight **after the verb**: *Je nage **souvent** dans la mer.*",
+              "And don't forget *ne… **jamais*** (never), which wraps round the verb like *ne… pas*: *Je **ne** fais **jamais** de camping.*",
+              "## On: the friendly 'we'",
+              "French people use **on** all the time to mean 'we', especially when they're speaking. It uses the same verb form as *il* and *elle*, which makes it easier than *nous*: ***On mange** au restaurant. **On visite** des châteaux. **On fait** du vélo.*",
+              "## A first look at the past",
+              "To say what you **did**, French builds the verb out of two pieces. For most verbs, that's **j'ai + past participle**. To make the past participle of an *-er* verb, change *-er* to **-é**.",
+              "*visiter* → *j'ai visit**é*** (I visited). *manger* → *j'ai mang**é*** (I ate). *nager* → *j'ai nag**é*** (I swam). *jouer* → *j'ai jou**é*** (I played). *Faire* has its own form: *j'ai **fait*** (I did). This tense is called the **perfect tense**, or *le passé composé*.",
+              "Two pieces, and you need **both**. *Je mangé* is missing the first one, a bit like saying 'I eaten' in English.",
+              "One verb is different and it's worth learning by heart, because you'll use it constantly: ***je suis allé(e)*** (I went). It uses *suis* instead of *ai*, and a girl adds an extra **-e**: *je suis allé**e***. For your opinion, use ***c'était*** (it was): *c'était super, c'était nul, c'était fatigant* (tiring).",
+              "## Now, usually and then",
+              "Compare the three things you can now say. **Present:** *Je visite un château.* (I visit a castle.) **Future:** *Je vais visiter un château.* (I'm going to visit a castle.) **Past:** *J'ai visité un château.* (I visited a castle.) One verb, three times, and each one is only a word or two away from the others. Using all three in one paragraph is what lifts an answer to the next level.",
+              "## Put it together",
+              "*D'habitude, en vacances, je vais au bord de la mer avec ma famille. On nage tous les jours et je fais souvent de la voile. Je ne fais jamais de camping parce que c'est fatigant ! L'année dernière, je suis allée en Espagne. J'ai visité un château et j'ai mangé une paella énorme. C'était génial. Cette année, je vais visiter la Grèce.*",
+              "Look for the three time zones: *d'habitude…* (present), *l'année dernière…* (past) and *cette année…* (future). Those little phrases tell the reader which tense is coming."
+            ],
+            "keywords": [
+              {
+                "term": "je fais du / de la / de l' / des",
+                "def": "I do, I go (+ activity): je fais de la voile"
+              },
+              {
+                "term": "je ne fais pas de…",
+                "def": "I don't do… (du, de la and des become de)"
+              },
+              {
+                "term": "d'habitude / souvent / parfois",
+                "def": "usually / often / sometimes"
+              },
+              {
+                "term": "on + verb",
+                "def": "we (same form as il and elle): on mange"
+              },
+              {
+                "term": "j'ai + -é",
+                "def": "I did something: j'ai visité, j'ai mangé"
+              },
+              {
+                "term": "je suis allé(e) / c'était",
+                "def": "I went / it was"
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "How do you say 'I go sailing'? (la voile)",
+              "options": [
+                "Je fais du voile",
+                "Je vais la voile",
+                "Je joue à la voile",
+                "Je fais de la voile"
+              ],
+              "answer": 3,
+              "tag": "French: gender",
+              "explain": "Activities with 'go' use faire. Voile is feminine, so it's de la."
+            },
+            {
+              "q": "Make this negative: 'Je fais du ski.'",
+              "options": [
+                "Je ne fais pas du ski",
+                "Je fais ne pas ski",
+                "Je ne fais pas de ski",
+                "Je ne pas fais de ski"
+              ],
+              "answer": 2,
+              "tag": "French: negatives",
+              "explain": "Ne… pas goes round the verb, and du becomes de after a negative."
+            },
+            {
+              "q": "What does 'On mange au restaurant' mean?",
+              "options": [
+                "We eat at the restaurant",
+                "You ate at the restaurant",
+                "One restaurant is open",
+                "They work at the restaurant"
+              ],
+              "answer": 0,
+              "tag": "French: holidays",
+              "explain": "On is the everyday word for 'we'. It takes the same verb form as il and elle."
+            },
+            {
+              "q": "How do you say 'I visited a museum'?",
+              "options": [
+                "Je visité un musée",
+                "J'ai visité un musée",
+                "Je vais visiter un musée",
+                "J'ai visiter un musée"
+              ],
+              "answer": 1,
+              "tag": "French: perfect tense",
+              "explain": "You need both parts: j'ai, and the past participle ending in -é. Je vais visiter is the future."
+            },
+            {
+              "q": "Where does 'souvent' go in a sentence?",
+              "options": [
+                "Before the verb: Je souvent nage",
+                "Between je and ne",
+                "It can only be used on its own",
+                "Straight after the verb: Je nage souvent"
+              ],
+              "answer": 3,
+              "tag": "French: how often",
+              "explain": "Souvent and toujours follow the verb. English is different: 'I often swim'."
+            },
+            {
+              "q": "What does 'd'habitude' mean?",
+              "options": [
+                "Usually",
+                "Never",
+                "Last year",
+                "Suddenly"
+              ],
+              "answer": 0,
+              "tag": "French: how often",
+              "explain": "D'habitude = usually, so expect the present tense. Last year is l'année dernière."
+            },
+            {
+              "q": "Which sentence is about the past?",
+              "options": [
+                "Je joue aux cartes",
+                "J'ai joué aux cartes",
+                "Je vais jouer aux cartes",
+                "On joue aux cartes"
+              ],
+              "answer": 1,
+              "tag": "French: perfect tense",
+              "explain": "J'ai + joué is the perfect tense. The others are present, future and present."
+            },
+            {
+              "q": "A girl writes 'I went to Italy'. Which is correct?",
+              "options": [
+                "J'ai allé en Italie",
+                "Je suis allée au Italie",
+                "Je suis allée en Italie",
+                "Je vais en Italie"
+              ],
+              "answer": 2,
+              "tag": "French: perfect tense",
+              "explain": "Aller uses suis, not ai, and a girl adds an extra -e. Italy is feminine, so it's en Italie."
+            },
+            {
+              "q": "What does 'C'était fatigant' mean?",
+              "options": [
+                "It was tiring",
+                "It is fantastic",
+                "It was boring",
+                "I'm tired"
+              ],
+              "answer": 0,
+              "tag": "French: holidays",
+              "explain": "C'était = it was, and fatigant = tiring."
+            },
+            {
+              "q": "In a survey of 40 French pupils, 35% say 'Je fais du camping'. How many pupils is that?",
+              "options": [
+                "35",
+                "26",
+                "12",
+                "14"
+              ],
+              "answer": 3,
+              "tag": "Data skills",
+              "explain": "10% of 40 is 4, so 30% is 12 and 5% is 2. 12 + 2 = 14. 26 is the number who don't."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Translate into French: 1) I often swim in the sea. 2) I don't go horse riding. 3) I visited a castle. 4) It was great.",
+              "marks": 4,
+              "tip": "1 mark each. 1) Where does **souvent** go? 2) What happens to *de l'* after a **negative**? 3) Past tense needs **two** parts. 4) 'It was', not 'it is'.",
+              "points": [
+                "Je nage souvent dans la mer",
+                "Je ne fais pas d'équitation",
+                "J'ai visité un château",
+                "C'était super / génial"
+              ],
+              "model": "1) *Je nage **souvent** dans la mer.* 2) *Je ne fais pas **d'**équitation.* 3) *J'**ai** visit**é** un château.* 4) *C'**était** génial.*"
+            },
+            {
+              "q": "Write three sentences in French about holidays: one about what you **usually** do, one about something you **did**, and one about something you're **going to do**.",
+              "marks": 6,
+              "tip": "2 marks per sentence: 1 for the right **tense**, 1 for correct details. Start them with *D'habitude…*, *L'année dernière…* and *Cette année…* to get into the right time zone.",
+              "points": [
+                "Present tense used correctly",
+                "Correct details (gender, du/de la, preposition)",
+                "Perfect tense: j'ai + -é, or je suis allé(e)",
+                "Correct details",
+                "Near future: je vais + infinitive",
+                "Correct details"
+              ],
+              "model": "*D'habitude, je **fais du** vélo à la campagne. L'année dernière, **j'ai mangé** des glaces tous les jours. Cette année, je **vais visiter** Paris.*"
+            }
+          ]
+        },
+        {
+          "id": "2027-01-08-pm",
+          "slot": "Afternoon",
+          "subject": "Maths",
+          "topic": "Mixed angle problems",
+          "minutes": 20,
+          "read": {
+            "title": "Which rule do I need?",
+            "intro": "You now have every rule you need. The skill today is choosing the right one, and spotting when you need two.",
+            "body": [
+              "Imagine a toolbox. Last week you put four tools in it, and this week you added more. Knowing what a spanner does is easy. The real skill is looking at a broken bike and knowing it's a spanner you need, not a hammer. Test questions never tell you which rule to use. This session is about working that out for yourself.",
+              "## Your toolbox",
+              "**Add up to 180°:** angles on a straight line; angles in a triangle; co-interior angles.",
+              "**Add up to 360°:** angles around a point; angles in a quadrilateral; exterior angles of any polygon.",
+              "**Equal:** vertically opposite angles; corresponding angles; alternate angles; the base angles of an isosceles triangle.",
+              "**Polygons:** the interior angles add up to (sides − 2) × 180°.",
+              "That's all of it. Every question in this topic uses something from those four lines.",
+              "## Look for clues",
+              "A diagram is full of hints. **Arrowheads** on lines mean **parallel**, so think corresponding, alternate or co-interior. **Dashes** on sides mean **equal lengths**, so think isosceles or equilateral. A **small square** means **90°**. Two lines **crossing** means vertically opposite angles. The word **'regular'** means every angle is the same.",
+              "If a clue is in the diagram, you'll almost certainly need it. Finished without using the dashes? Go back and look again.",
+              "## Worked example 1: two steps",
+              {
+                "svg": "<svg viewBox=\"0 0 300 195\" role=\"img\" aria-label=\"Isosceles triangle with its base extended\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60.0,175.0 165.6,175.0 112.8,30.0\"/><line x1=\"165.5513679371987\" y1=\"175\" x2=\"280\" y2=\"175\"/><path d=\"M187.6 175.0 A22 22 0 0 0 158.0 154.3\" stroke=\"var(--accent)\"/><text x=\"194.2\" y=\"140.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">110°</text><line x1=\"79.8\" y1=\"100.1\" x2=\"93.0\" y2=\"104.9\"/><line x1=\"145.7\" y1=\"100.1\" x2=\"132.6\" y2=\"104.9\"/><text x=\"94.4\" y=\"156.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\"></text><text x=\"131.1\" y=\"156.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\"></text><text x=\"112.8\" y=\"77.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text></svg>",
+                "caption": "Not drawn accurately"
+              },
+              "Find x. What clues are there? The dashes show an **isosceles** triangle, and the base has been **extended** to make a straight line.",
+              "**Step 1:** the bottom right angle inside the triangle is 180 − 110 = **70°** (angles on a straight line add up to 180°). **Step 2:** the bottom left angle is also **70°** (base angles of an isosceles triangle are equal). **Step 3:** x = 180 − 70 − 70 = **40°** (angles in a triangle add up to 180°).",
+              "Nobody could jump straight to 40. The trick is to **write every angle you find on the diagram**, because each new one can unlock the next.",
+              "## Worked example 2: with algebra",
+              "The angles in a quadrilateral are **x, x, 2x** and **2x**. Find the **largest** angle.",
+              "They add up to 360, so 6x = 360 and x = 60. Finished? Not yet. The question wants the **largest** angle, which is 2x = **120°**. Check: 60 + 60 + 120 + 120 = 360 ✓.",
+              "Read the last line of a question **twice**: once before you start, and once before you write your answer.",
+              "## Angles in real life",
+              "The hands of a clock make angles. There are 12 hours in a full turn, so each hour is 360 ÷ 12 = **30°**. At 4 o'clock the angle between the hands is 4 × 30 = **120°**.",
+              "**Pie charts** are angles too. The whole circle, 360°, stands for everybody. If 40 pupils are shown, then each pupil gets 360 ÷ 40 = **9°**. A slice for 10 pupils would be 90°, which is exactly a quarter.",
+              "## When you're stuck",
+              "**1.** Write in every angle you can find, even if you don't see how it helps. **2.** Look for a clue you haven't used. **3.** Ask what you'd need to know in order to get the answer, and work backwards from there. **4.** Look at your answer. Is an obtuse angle coming out as 35°? Then something has slipped.",
+              "And one habit that's worth marks every time: **one reason for every step**. A page of numbers with no words loses marks even when the answer is right."
+            ],
+            "keywords": [
+              {
+                "term": "Total 180°",
+                "def": "Straight line, triangle, co-interior angles."
+              },
+              {
+                "term": "Total 360°",
+                "def": "Around a point, quadrilateral, exterior angles of a polygon."
+              },
+              {
+                "term": "Equal angles",
+                "def": "Vertically opposite, corresponding, alternate, isosceles base angles."
+              },
+              {
+                "term": "Arrowheads",
+                "def": "Clue: parallel lines."
+              },
+              {
+                "term": "Dashes",
+                "def": "Clue: equal sides, so look for an isosceles triangle."
+              },
+              {
+                "term": "'Regular'",
+                "def": "Clue: every angle is the same size."
+              }
+            ]
+          },
+          "questions": [
+            {
+              "q": "A diagram has small dashes on two sides of a triangle. What should you think of first?",
+              "options": [
+                "Its sides are parallel",
+                "Two of its angles are equal",
+                "It has a right angle",
+                "It is a regular polygon"
+              ],
+              "answer": 1,
+              "tag": "Choosing a rule",
+              "explain": "Dashes show equal sides, so it's isosceles, with equal base angles. Parallel lines are shown with arrowheads."
+            },
+            {
+              "q": "Find x. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 195\" role=\"img\" aria-label=\"Isosceles triangle with its base extended\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><polygon points=\"60.0,175.0 137.7,175.0 98.9,30.0\"/><line x1=\"137.7052658050256\" y1=\"175\" x2=\"280\" y2=\"175\"/><path d=\"M159.7 175.0 A22 22 0 0 0 132.0 153.7\" stroke=\"var(--accent)\"/><text x=\"168.1\" y=\"141.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">105°</text><line x1=\"72.7\" y1=\"100.7\" x2=\"86.2\" y2=\"104.3\"/><line x1=\"125.0\" y1=\"100.7\" x2=\"111.5\" y2=\"104.3\"/><text x=\"93.3\" y=\"155.4\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\"></text><text x=\"104.4\" y=\"155.4\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\"></text><text x=\"98.9\" y=\"77.9\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text></svg>"
+              },
+              "options": [
+                "30°",
+                "105°",
+                "75°",
+                "52.5°"
+              ],
+              "answer": 0,
+              "tag": "Multi-step angles",
+              "explain": "Bottom right inside: 180 − 105 = 75°. Bottom left is 75° too (isosceles). So x = 180 − 75 − 75 = 30°."
+            },
+            {
+              "q": "The angles in a quadrilateral are x, x, 4x and 4x. What is the largest angle?",
+              "options": [
+                "36°",
+                "90°",
+                "144°",
+                "160°"
+              ],
+              "answer": 2,
+              "tag": "Angles and algebra",
+              "explain": "10x = 360, so x = 36. The largest is 4 × 36 = 144°. 36° is x, which isn't what the question asked for."
+            },
+            {
+              "q": "Two straight lines cross. One angle is 75° and the angle opposite is 3x. What is x?",
+              "options": [
+                "35",
+                "75",
+                "225",
+                "25"
+              ],
+              "answer": 3,
+              "tag": "Vertically opposite angles",
+              "explain": "Vertically opposite angles are equal, so 3x = 75 and x = 25. 35 comes from making them add up to 180."
+            },
+            {
+              "q": "What is the angle between the hands of a clock at 5 o'clock?",
+              "options": [
+                "150°",
+                "120°",
+                "50°",
+                "175°"
+              ],
+              "answer": 0,
+              "tag": "Angles in real life",
+              "explain": "Each hour is 360 ÷ 12 = 30°, and 5 × 30 = 150°."
+            },
+            {
+              "q": "Two co-interior angles are x and x + 40. What is x?",
+              "options": [
+                "110",
+                "70",
+                "40",
+                "140"
+              ],
+              "answer": 1,
+              "tag": "Parallel lines",
+              "explain": "They add up to 180: 2x + 40 = 180, so x = 70. The other angle is 110. Check: 70 + 110 = 180."
+            },
+            {
+              "q": "A corner of a square, a corner of an equilateral triangle and angle x meet at a point and fill it completely. What is x?",
+              "options": [
+                "150°",
+                "30°",
+                "120°",
+                "210°"
+              ],
+              "answer": 3,
+              "tag": "Angles around a point",
+              "explain": "Square 90°, equilateral triangle 60°. 360 − 90 − 60 = 210°."
+            },
+            {
+              "q": "Which pair of angles could make a straight line?",
+              "options": [
+                "125° and 65°",
+                "90° and 80°",
+                "118° and 62°",
+                "140° and 60°"
+              ],
+              "answer": 2,
+              "tag": "Angles on a line",
+              "explain": "They must add up to exactly 180. 118 + 62 = 180. The others make 190, 170 and 200."
+            },
+            {
+              "q": "In a pie chart, a 72° slice stands for 8 pupils. How many pupils are there altogether?",
+              "options": [
+                "5",
+                "40",
+                "80",
+                "45"
+              ],
+              "answer": 1,
+              "tag": "Data skills",
+              "explain": "360 ÷ 72 = 5, so the slice is one fifth of everyone. 5 × 8 = 40 pupils."
+            },
+            {
+              "q": "Find x. (Not drawn accurately)",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 185\" role=\"img\" aria-label=\"Isosceles triangle between parallel lines with 50 degrees to the left of the tip and x at the tip\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"40\" x2=\"288\" y2=\"40\"/><path d=\"M268 33 L276 40 L268 47\"/><line x1=\"12\" y1=\"165\" x2=\"288\" y2=\"165\"/><path d=\"M268 158 L276 165 L268 172\"/><path d=\"M45.1 165 L150 40 L254.9 165\"/><path d=\"M130.0 40.0 A20 20 0 0 0 137.1 55.3\" stroke=\"var(--accent)\"/><text x=\"111.9\" y=\"63.7\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">50°</text><path d=\"M137.1 55.3 A20 20 0 0 0 162.9 55.3\" stroke=\"var(--accent)\"/><text x=\"150.0\" y=\"88.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text><line x1=\"92.2\" y1=\"98.0\" x2=\"102.9\" y2=\"107.0\"/><line x1=\"207.8\" y1=\"98.0\" x2=\"197.1\" y2=\"107.0\"/></svg>"
+              },
+              "options": [
+                "50°",
+                "100°",
+                "80°",
+                "130°"
+              ],
+              "answer": 2,
+              "tag": "Multi-step angles",
+              "explain": "Bottom left is 50° (alternate). The dashes show an isosceles triangle, so bottom right is 50° too. x = 180 − 50 − 50 = 80°."
+            }
+          ],
+          "reflect": [
+            {
+              "q": "Find angle x. Give a **reason** for every step. (Not drawn accurately)",
+              "marks": 5,
+              "tip": "5 marks. Two clues to use: the **arrowheads** and the **dashes**. Find both angles at the bottom of the triangle first, with a reason for each. Then find x.",
+              "points": [
+                "Bottom-left angle = 55°",
+                "Reason: alternate angles are equal",
+                "Bottom-right angle = 55°, because base angles of an isosceles triangle are equal",
+                "x = 180 − 55 − 55, because angles in a triangle add up to 180°",
+                "x = 70°"
+              ],
+              "model": "The bottom-left angle is **55°**, because **alternate angles are equal**. The bottom-right angle is also **55°**, because the **base angles of an isosceles triangle are equal**. So x = 180 − 55 − 55 = **70°**, because **angles in a triangle add up to 180°**.",
+              "fig": {
+                "svg": "<svg viewBox=\"0 0 300 185\" role=\"img\" aria-label=\"Isosceles triangle between parallel lines with 55 degrees to the left of the tip and x at the tip\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><line x1=\"12\" y1=\"40\" x2=\"288\" y2=\"40\"/><path d=\"M268 33 L276 40 L268 47\"/><line x1=\"12\" y1=\"165\" x2=\"288\" y2=\"165\"/><path d=\"M268 158 L276 165 L268 172\"/><path d=\"M62.5 165 L150 40 L237.5 165\"/><path d=\"M130.0 40.0 A20 20 0 0 0 138.5 56.4\" stroke=\"var(--accent)\"/><text x=\"112.7\" y=\"65.3\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">55°</text><path d=\"M138.5 56.4 A20 20 0 0 0 161.5 56.4\" stroke=\"var(--accent)\"/><text x=\"150.0\" y=\"88.0\" font-size=\"17\" text-anchor=\"middle\" fill=\"currentColor\" stroke=\"none\" font-family=\"sans-serif\">x</text><line x1=\"100.5\" y1=\"98.5\" x2=\"112.0\" y2=\"106.5\"/><line x1=\"199.5\" y1=\"98.5\" x2=\"188.0\" y2=\"106.5\"/></svg>"
+              }
+            },
+            {
+              "q": "The angles in a triangle are x, 2x and 30°. Leo writes: 'x + 2x + 30 = 360, so 3x = 330 and x = 110.' Find Leo's mistake, then work out the correct **three angles**.",
+              "marks": 4,
+              "tip": "4 marks: say **what** Leo got wrong and **why** it's wrong, then solve it correctly. Finish by giving **all three angles**.",
+              "points": [
+                "Mistake: he used 360 instead of 180",
+                "Because angles in a triangle add up to 180° (360° is for quadrilaterals or around a point)",
+                "3x + 30 = 180, so x = 50",
+                "Angles are 50°, 100° and 30°"
+              ],
+              "model": "Leo used **360**, but angles in a **triangle** add up to **180°**. It should be x + 2x + 30 = 180, so 3x = 150 and **x = 50**. The angles are **50°**, **100°** and **30°**. Check: 50 + 100 + 30 = 180 ✓"
+            }
+          ]
+        }
       ]
     }
-  ]
+  ],
+  "titles": {
+    "2026-12-28": "New term, week 1",
+    "2027-01-04": "New term, week 2"
+  }
 }

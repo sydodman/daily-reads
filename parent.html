@@ -74,7 +74,10 @@
     const sessions = (data.sessions||[]).filter(s=>day(s)>=start), answers = (data.answers||[]).filter(a=>day(a)>=start);
     const past = (data.sessions||[]).filter(s=>day(s)<start).sort((a,b)=>day(a)<day(b)?1:-1);
     const byId = {}; sessions.forEach(s=>byId[s.sessionId]=s);
-    const planned = []; if (pack) (pack.days||[]).forEach(d=>(d.sessions||[]).forEach(s=>planned.push(Object.assign({date:d.date},s))));
+    const planned = []; if (pack) (pack.days||[]).forEach(d=>(d.sessions||[]).forEach(s=>planned.push(Object.assign({date:d.date,week:d.week||pack.week},s))));
+    // week.json can hold next week as well: show the latest week that has started.
+    const weeks = [...new Set(planned.map(p=>p.week))].sort(), week = weeks.filter(w=>w<=today).pop()||weeks[0];
+    for (let i=planned.length-1;i>=0;i--) if (planned[i].week!==week) planned.splice(i,1);
     const wk = planned.map(p=>byId[p.id]).filter(Boolean);
     const due = planned.filter(p=>p.date<=today);
     const avgPct = wk.length? Math.round(wk.reduce((a,s)=>a+Number(s.pct||0),0)/wk.length):null;
@@ -82,7 +85,7 @@
     const totMin = Math.round(wk.reduce((a,s)=>a+Number(s.activeMin||0),0));
 
     let h = '<div class="topbar"><h1>Daily Reads</h1><button class="link" id="refresh">Refresh</button></div>';
-    h += '<p class="muted">'+(pack?(pack.term?esc(pack.term.name)+' · ':'')+esc(pack.title||"This week")+' · week of '+esc(nice(pack.week||planned[0]?.date||today)):"No content pack found")+'</p>';
+    h += '<p class="muted">'+(pack?(pack.term?esc(pack.term.name)+' · ':'')+esc((pack.titles||{})[week]||pack.title||"This week")+' · week of '+esc(nice(week||today)):"No content pack found")+'</p>';
     h += '<div class="tiles">'+
       tile(wk.length+"/"+due.length, "sessions done (so far)")+
       tile(avgPct==null?"–":avgPct+"%", "average score")+
@@ -141,7 +144,7 @@
     document.getElementById("copy").onclick = async (e)=>{
       const missed = planned.filter(p=>p.date<today && !byId[p.id]).map(p=>p.id);
       const wrong = answers.filter(a=>planned.some(p=>p.id===a.sessionId) && !(a.ok===true||a.ok==="TRUE")).map(a=>({s:a.sessionId,tag:a.tag,q:a.question,chose:a.chosen,correct:a.correct}));
-      const txt = "Daily Reads summary — "+(pack&&pack.week||"")+"\n"+JSON.stringify({
+      const txt = "Daily Reads summary — "+(week||"")+"\n"+JSON.stringify({
         sessions: wk.map(s=>({id:s.sessionId,subject:s.subject,topic:s.topic,score:s.score+"/"+s.total,min:s.activeMin,away:s.awayCount,reflection:s.reflection})),
         missed, weakTags: tagList.filter(t=>t.pct<70).map(t=>t.subject+": "+t.tag+" "+t.ok+"/"+t.n), wrongAnswers: wrong }, null, 1);
       try { await navigator.clipboard.writeText(txt); e.target.textContent="Copied ✓"; } catch(err){ prompt("Copy this:", txt); }

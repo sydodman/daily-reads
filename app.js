@@ -21,6 +21,7 @@
   const figure = (f) => '<figure class="fig">' + f.svg + (f.caption ? "<figcaption>" + inline(f.caption) + "</figcaption>" : "") + "</figure>";
   function para(text) {
     if (text && text.svg) return figure(text);
+    if (text && text.verse) return '<p class="verse">' + text.verse.map((l) => "<span>" + inline(l) + "</span>").join("") + "</p>";
     if (text.startsWith("## ")) return "<h3>" + inline(text.slice(3)) + "</h3>";
     return "<p>" + inline(text) + "</p>";
   }
@@ -60,8 +61,13 @@
   function allSessions() {
     if (!pack) return [];
     const out = [];
-    (pack.days || []).forEach((day) => (day.sessions || []).forEach((s) => out.push(Object.assign({ date: day.date }, s))));
+    (pack.days || []).forEach((day) => (day.sessions || []).forEach((s) => out.push(Object.assign({ date: day.date, week: day.week || pack.week || "" }, s))));
     return out;
+  }
+  // week.json can hold next week as well: show the latest week that has started.
+  function currentWeek() {
+    const weeks = [...new Set(allSessions().map((s) => s.week))].sort();
+    return weeks.filter((w) => w <= todayStr()).pop() || weeks[0] || "";
   }
   const findSession = (id) => allSessions().find((s) => s.id === id);
 
@@ -118,11 +124,13 @@
     const todays = sessions.filter((s) => s.date === today);
     const catchup = sessions.filter((s) => s.date < today && !done[s.id]);
     const outbox = store.get("outbox", []).length;
+    const week = currentWeek(), thisWeek = sessions.filter((s) => s.week === week);
+    const title = pack && ((pack.titles || {})[week] || pack.title);
     const resume = store.get("inprogress", null);
     const name = store.get("name", "");
 
     let h = '<div class="topbar"><h1>' + (name ? "Hi " + esc(name) : "Daily Reads") + "</h1></div>";
-    h += '<p class="muted">' + niceDate(today) + (pack && pack.title ? " · " + esc(pack.title) : "") + "</p>";
+    h += '<p class="muted">' + niceDate(today) + (title ? " · " + esc(title) : "") + "</p>";
     if (!pack) h += '<div class="banner">No lessons loaded yet. Open the app once with signal to download this week.</div>';
     if (outbox) h += '<div class="banner">' + outbox + " result" + (outbox > 1 ? "s" : "") + " waiting to send — they'll go when you have signal.</div>";
 
@@ -142,10 +150,10 @@
     h += todays.length ? todays.map((s) => card(s, !!done[s.id])).join("") : '<p class="muted">Nothing scheduled today' + (catchup.length ? " — catch up on one below." : ". Enjoy the day off.") + "</p>";
     if (catchup.length) h += "<h2>Catch up</h2>" + catchup.map((s) => card(s, false)).join("");
 
-    if (sessions.length) {
+    if (thisWeek.length) {
       h += '<h2>This week</h2><div class="card"><div class="dots">' +
-        sessions.map((s) => '<span class="' + (done[s.id] ? "done" : "") + '" title="' + esc(s.date + " " + (s.slot || "")) + '"></span>').join("") +
-        '</div><p class="small muted" style="margin:8px 0 0">' + sessions.filter((s) => done[s.id]).length + " of " + sessions.length + " done</p></div>";
+        thisWeek.map((s) => '<span class="' + (done[s.id] ? "done" : "") + '" title="' + esc(s.date + " " + (s.slot || "")) + '"></span>').join("") +
+        '</div><p class="small muted" style="margin:8px 0 0">' + thisWeek.filter((s) => done[s.id]).length + " of " + thisWeek.length + " done</p></div>";
     }
     h += '<p class="small muted" style="margin-top:24px"><button class="link" id="setname">' + (name ? "Change name" : "Set your name") + "</button></p>";
     app.innerHTML = h;
@@ -189,11 +197,13 @@
       '<div><span class="pill ' + esc(s.subject) + '">' + esc(s.subject) + '</span><span class="small muted">' + esc(label) + "</span></div>" +
       '<div class="progress"><i style="width:' + Math.round(frac * 100) + '%"></i></div>';
   }
+  // For poems and passages: lets her reread the text while answering.
+  const lookback = (s) => s.lookback ? '<details class="card lookback"><summary>Look back at the text</summary><div class="reading">' + s.lookback.map(para).join("") + "</div></details>" : "";
   function wireBack() { document.getElementById("back").addEventListener("click", () => { bankTime(); visibleSince = null; run = null; renderHome(); }); }
 
   function renderRead(s) {
     const rd = s.read || {};
-    const words = (rd.body || []).filter((b) => typeof b === "string").join(" ").split(/\s+/).length;
+    const words = (rd.body || []).map((b) => typeof b === "string" ? b : (b.verse || []).join(" ")).join(" ").split(/\s+/).length;
     const minRead = Math.round(words / 250 * 60); // floor at a steady pace, so skipping straight to questions isn't possible
     let h = header(s, "Read", 0.05) + '<h1>' + esc(rd.title || s.topic) + "</h1>";
     if (rd.intro) h += '<p class="muted">' + inline(rd.intro) + "</p>";
@@ -219,7 +229,7 @@
   function renderQuestion(s) {
     const i = run.q, qq = s.questions[i], prev = run.answers[i];
     let h = header(s, "Question " + (i + 1) + " of " + s.questions.length, 0.1 + 0.8 * (i / s.questions.length));
-    h += '<p class="q">' + inline(qq.q) + "</p>" + (qq.fig ? figure(qq.fig) : "");
+    h += '<p class="q">' + inline(qq.q) + "</p>" + (qq.fig ? figure(qq.fig) : "") + lookback(s);
     h += qq.options.map((o, k) => {
       let cls = "opt";
       if (prev) { if (k === qq.answer) cls += " right"; else if (k === prev.chosen) cls += " wrong"; }
@@ -250,11 +260,11 @@
   function renderReflect(s) {
     const ps = prompts(s), required = Array.isArray(s.reflect);
     if (!Array.isArray(run.reflections)) run.reflections = ps.map((_, k) => (k === 0 && run.reflection) || "");
-    let h = header(s, "In your own words", 0.95);
+    let h = header(s, "In your own words", 0.95) + lookback(s);
     h += ps.map((p, k) => (p.tip ? '<div class="tip"><strong>Before you write:</strong> ' + inline(p.tip) + "</div>" : "") +
       '<p class="q">' + (ps.length > 1 ? (k + 1) + ". " : "") + inline(promptText(p)) +
       (isMarked(p) ? ' <span class="marks">(' + marksLabel(p) + ")</span>" : "") +
-      '</p><textarea data-k="' + k + '" placeholder="' + (isMarked(p) ? "Aim for one clear point per mark…" : "A few sentences is plenty…") + '">' + esc(run.reflections[k] || "") + "</textarea>" +
+      '</p>' + (p.fig ? figure(p.fig) : "") + '<textarea data-k="' + k + '" placeholder="' + (isMarked(p) ? "Aim for one clear point per mark…" : "A few sentences is plenty…") + '">' + esc(run.reflections[k] || "") + "</textarea>" +
       (required ? '<p class="small muted" id="wc' + k + '"></p>' : "")).join("");
     h += '<button class="btn" id="fin">Finish ›</button>';
     app.innerHTML = h; wireBack();
@@ -284,7 +294,7 @@
     bankTime(); visibleSince = null; clearInterval(ticker);
     const score = run.answers.filter((a) => a && a.ok).length;
     const result = {
-      type: "session", key: CFG.WRITE_KEY, deviceId, sessionId: s.id, week: pack.week || "", date: s.date, slot: s.slot || "",
+      type: "session", key: CFG.WRITE_KEY, deviceId, sessionId: s.id, week: s.week, date: s.date, slot: s.slot || "",
       subject: s.subject, topic: s.topic, startedAt: run.startedAt, finishedAt: new Date().toISOString(),
       readSec: Math.round(run.readSec), quizSec: Math.round(run.quizSec), activeSec: Math.round(run.readSec + run.quizSec),
       awayCount: run.awayCount || 0, score, total: s.questions.length, reflection: run.reflection || "",

@@ -62,4 +62,7 @@ textarea{width:100%;min-height:120px;font:inherit;padding:12px;border-radius:12p
 .fig{margin:14px 0;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:12px;text-align:center}
 .fig svg{display:block;margin:0 auto;width:100%;max-width:320px;height:auto;color:var(--ink)}
 .fig figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
+.verse{padding-left:14px;border-left:3px solid var(--line);font-size:.98em;line-height:1.6}
+.verse span{display:block;padding-left:1.4em;text-indent:-1.4em}
+.lookback summary{cursor:pointer;font-weight:600;color:var(--accent)} .lookback .reading{margin-top:10px;font-size:1rem}
 .timer{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.9rem}

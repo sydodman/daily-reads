@@ -43,3 +43,5 @@ Open `https://<your-username>.github.io/daily-reads/parent.html?key=<READ_KEY>` 
 - Copy the finished `content/week.json` files into `content/archive/<term>/` (without their `feedback` card).
 - Set `"term": { "name": "Spring term", "start": "YYYY-MM-DD" }` in the new `week.json`. The dashboard then counts only results from that date; older ones stay in the Sheet and appear under "Earlier results".
 - Diagrams: an item in `read.body`, or a question's `fig`, can be `{ "svg": "<svg …>", "caption": "…" }`.
+- `week.json` can hold next week too: give each day a `week` (its Monday) and add a `titles` map. The app and dashboard switch over on that Monday.
+- A poem is `{ "verse": ["line", …] }` in `read.body`. A session's `lookback` (same format as `read.body`) can be reopened while answering.
